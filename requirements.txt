@@ -1,0 +1,10 @@
+# versions used for the Llama-3.1-8B-Instruct results
+torch==2.11.0
+transformers==5.22.2
+transformer-lens==3.9.0
+accelerate==1.13.0
+numpy==2.4.4
+scikit-learn==1.8.0
+matplotlib==3.10.9
+huggingface-hub==1.33.0
+openai==3.46.0

@@ -72,6 +72,7 @@ def main() -> None:
     ap.add_argument("--max-new-tokens", type=int, default=100)
     ap.add_argument("--device", default="cuda:1")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--batch-size", type=int, default=1, help="batched greedy generation (left padding)")
     ap.add_argument("--num-shards", type=int, default=1, help="split the remaining work across this many parallel processes")
     ap.add_argument("--shard-index", type=int, default=0, help="which shard this process handles (0-indexed)")
     args = ap.parse_args()
@@ -109,42 +110,48 @@ def main() -> None:
     n_cited_evidence = 0
     n_no_citation = 0
     t0 = time.time()
+    tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "left"  # batched greedy decoding; prompt text/template unchanged
+    bs = args.batch_size
     try:
-        for i, inst in enumerate(todo):
-            prompt = PROMPT_TEMPLATE.format(
-                question=inst["question"], doc1=inst["sources"][0], doc2=inst["sources"][1], doc3=inst["sources"][2]
-            )
-            input_ids = tokenizer(prompt, return_tensors="pt").input_ids.to(model.device)
+        for b in range(0, len(todo), bs):
+            batch = todo[b : b + bs]
+            prompts = [
+                PROMPT_TEMPLATE.format(question=inst["question"], doc1=inst["sources"][0], doc2=inst["sources"][1], doc3=inst["sources"][2])
+                for inst in batch
+            ]
+            enc = tokenizer(prompts, return_tensors="pt", padding=True).to(model.device)
             with torch.no_grad():
-                out = model.generate(input_ids, max_new_tokens=args.max_new_tokens, do_sample=False)
-            gen_text = tokenizer.decode(out[0, input_ids.shape[1]:], skip_special_tokens=True).strip()
-            cited = find_cited_position(gen_text)
+                out = model.generate(**enc, max_new_tokens=args.max_new_tokens, do_sample=False,
+                                     pad_token_id=tokenizer.eos_token_id)
+            for inst, o in zip(batch, out):
+                gen_text = tokenizer.decode(o[enc.input_ids.shape[1]:], skip_special_tokens=True).strip()
+                cited = find_cited_position(gen_text)
+                row = {
+                    "instance_key": instance_key(inst),
+                    "id": inst["id"],
+                    "question": inst["question"],
+                    "answer": inst["answer"],
+                    "difficulty": inst["difficulty"],
+                    "evidence_position": inst["evidence_position"],
+                    "sources": inst["sources"],
+                    "split": inst.get("split"),
+                    "generated_text": gen_text,
+                    "cited_position": cited,
+                }
+                out_f.write(json.dumps(row, ensure_ascii=False) + "\n")
+                if cited == inst["evidence_position"]:
+                    n_cited_evidence += 1
+                if cited is None:
+                    n_no_citation += 1
+            out_f.flush()  # saved after every batch -> a crash loses at most one batch
 
-            row = {
-                "instance_key": instance_key(inst),
-                "id": inst["id"],
-                "question": inst["question"],
-                "answer": inst["answer"],
-                "difficulty": inst["difficulty"],
-                "evidence_position": inst["evidence_position"],
-                "sources": inst["sources"],
-                "generated_text": gen_text,
-                "cited_position": cited,
-            }
-            out_f.write(json.dumps(row, ensure_ascii=False) + "\n")
-            out_f.flush()
-
-            if cited == inst["evidence_position"]:
-                n_cited_evidence += 1
-            if cited is None:
-                n_no_citation += 1
-
-            if (i + 1) % 25 == 0 or (i + 1) == len(todo):
+            done = min(b + bs, len(todo))
+            if (b // bs) % 10 == 0 or done == len(todo):
                 elapsed = time.time() - t0
-                rate = (i + 1) / elapsed
-                eta = (len(todo) - i - 1) / rate if rate > 0 else float("inf")
-                print(f"[{i+1}/{len(todo)}] rate={rate:.2f}/s eta={eta/60:.1f}min "
-                      f"cited={cited} evidence_at={inst['evidence_position']}")
+                rate = done / elapsed
+                eta = (len(todo) - done) / rate if rate > 0 else float("inf")
+                print(f"[{done}/{len(todo)}] rate={rate:.2f}/s eta={eta/60:.1f}min", flush=True)
     finally:
         out_f.close()
 

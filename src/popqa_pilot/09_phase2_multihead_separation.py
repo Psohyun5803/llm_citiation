@@ -252,7 +252,7 @@ def main() -> None:
 
     # (2) all 15 heads combined (30-dim): logistic regression, QDA (regularized), random forest
     log_acc, log_std = cv_acc(LogisticRegression(max_iter=2000, class_weight="balanced", C=0.1), X_err_z, y_err)
-    qda_all_acc, qda_all_std = cv_acc(QuadraticDiscriminantAnalysis(reg_param=0.5), X_err_z, y_err)
+    qda_all_acc, qda_all_std = cv_acc(QuadraticDiscriminantAnalysis(solver="eigen", shrinkage="auto"), X_err_z, y_err)
     rf_acc, rf_std = cv_acc(
         RandomForestClassifier(n_estimators=300, max_depth=4, class_weight="balanced", random_state=0), X_err, y_err
     )

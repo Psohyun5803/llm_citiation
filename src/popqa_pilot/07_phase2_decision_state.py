@@ -40,7 +40,16 @@ import torch
 from transformer_lens import HookedTransformer
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"
+# Model under study. Every TransformerLens script that calls load_model() reads it from here,
+# so another model is selected with the CITE_MODEL_ID environment variable.
+MODEL_ID = os.environ.get("CITE_MODEL_ID", "meta-llama/Llama-3.1-8B-Instruct")
+
+
+def model_dtype(model_id: str = MODEL_ID):
+    """fp16 for Llama (as in all Llama results); bf16 for Qwen, whose activations overflow in fp16.
+    Override with CITE_DTYPE=float16|bfloat16."""
+    name = os.environ.get("CITE_DTYPE") or ("bfloat16" if "qwen" in model_id.lower() else "float16")
+    return getattr(torch, name)
 
 PROMPT_TEMPLATE = """You are given a question and a set of candidate sources.
 Question: {question}
@@ -56,7 +65,7 @@ OUTCOMES = ["CORRECT", "MISATTRIBUTION", "FABRICATION"]
 
 
 def load_model(device: str):
-    model = HookedTransformer.from_pretrained_no_processing(MODEL_ID, dtype=torch.float16, device=device)
+    model = HookedTransformer.from_pretrained_no_processing(MODEL_ID, dtype=model_dtype(), device=device)
     model.eval()
     return model
 
