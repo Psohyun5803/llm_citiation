@@ -127,6 +127,10 @@ def build_instance(tokenizer, row):
         tok_start = next(i for i, (s, e) in enumerate(prompt_offsets) if s <= start_char < e)
         tok_end = next((i for i, (s, e) in enumerate(prompt_offsets) if s >= end_char), len(prompt_enc["input_ids"]))
         spans[k] = (tok_start, tok_end)
+    # boundary token shared by two spans (e.g. "  [") belongs to the next source only (it carries "[k]")
+    for k in (1, 2):
+        if spans[k][1] > spans[k + 1][0]:
+            spans[k] = (spans[k][0], spans[k + 1][0])
 
     return {
         "ids": ids,
