@@ -11,8 +11,8 @@ same gpt-4o-mini judge (05b -> 05c), same question-level train/test split.
 
 ## Setup
 ```bash
-git clone https://github.com/Psohyun5803/llm_citiation.git && cd llm_citiation
-git checkout qwen-pipeline
+# from the transfer archive (or: git clone ... && git checkout qwen-pipeline)
+mkdir -p llm_citation && tar -xzf llm_citation_qwen.tar.gz -C llm_citation && cd llm_citation
 python3 -m venv venv && venv/bin/pip install -r requirements.txt
 # HF access to the model, and an OpenAI key for the judge:
 echo 'OPENAI_API_KEY=sk-...' > .env          # read by the pipeline, never printed
