@@ -1,0 +1,48 @@
+============================== Exp 1: MIS <- critical-head steering (citation position, teacher-forced)
+ beta 1.0: MIS rows with a supporting non-cited source: 66
+   critical  toward SUPPORTING source: citation fixed   9/66 (13.6%)  dp +0.033 | toward OTHER source: moved there 21.0%  dp +0.122  (n 62)
+   rand_same toward SUPPORTING source: citation fixed   5/66 (7.6%)  dp +0.014 | toward OTHER source: moved there 3.2%  dp +0.014  (n 62)
+   rand_any  toward SUPPORTING source: citation fixed   1/66 (1.5%)  dp -0.005 | toward OTHER source: moved there 3.2%  dp -0.001  (n 62)
+ beta 0.5: MIS rows with a supporting non-cited source: 66
+   critical  toward SUPPORTING source: citation fixed   5/66 (7.6%)  dp +0.028 | toward OTHER source: moved there 16.1%  dp +0.078  (n 62)
+   rand_same toward SUPPORTING source: citation fixed   2/66 (3.0%)  dp +0.008 | toward OTHER source: moved there 4.8%  dp +0.007  (n 62)
+   rand_any  toward SUPPORTING source: citation fixed   1/66 (1.5%)  dp -0.002 | toward OTHER source: moved there 3.2%  dp -0.001  (n 62)
+
+ deployable: steer critical heads toward their argmax non-cited source when D < tau (TEST, all outcomes)
+   rows 6317 (C 6237 / MIS 66 / FAB 14), citation precision before 0.9873
+   beta 1.0 D<q  2% (tau -0.54): citation changed   17  errors fixed   1  C broken    5  net   -4  precision 0.9873 -> 0.9867
+   beta 1.0 D<q  5% (tau -0.34): citation changed   62  errors fixed   3  C broken   28  net  -25  precision 0.9873 -> 0.9834
+   beta 1.0 D<q 10% (tau -0.11): citation changed  118  errors fixed   5  C broken   60  net  -55  precision 0.9873 -> 0.9786
+   beta 1.0 D<q 20% (tau +0.17): citation changed  219  errors fixed   7  C broken  139  net -132  precision 0.9873 -> 0.9664
+   beta 0.5 D<q  2% (tau -0.54): citation changed   14  errors fixed   1  C broken    6  net   -5  precision 0.9873 -> 0.9865
+   beta 0.5 D<q  5% (tau -0.34): citation changed   46  errors fixed   3  C broken   23  net  -20  precision 0.9873 -> 0.9842
+   beta 0.5 D<q 10% (tau -0.11): citation changed   86  errors fixed   4  C broken   43  net  -39  precision 0.9873 -> 0.9812
+   beta 0.5 D<q 20% (tau +0.17): citation changed  146  errors fixed   4  C broken   90  net  -86  precision 0.9873 -> 0.9737
+
+============================== Exp 2: abstain when answer-token source attention is low
+   heads (TRAIN): L19H0 L20H13 L27H15 L27H5 L6H29 L6H22 L20H15 L27H20 L19H2 L14H3
+   TEST rows 6317: C 6237 / MIS 66 / FAB 14  unsupported-citation rate 0.0127
+   sanity: TEST AUC param vs ctx 0.811
+   policy                              cover unsupported kept  MIS abst  FAB abst  FAB-P/I  FAB-R  C abst
+   abstain   5% low source attn (param score)  95.0%    77 (0.0128)     2/66     1/14     1/10    0/4     313
+   abstain   5% low D (critical heads)     95.0%    54 (0.0090)    23/66     3/14     2/10    1/4     290
+   abstain   5% combined z(param) - z(D)   95.0%    61 (0.0102)    16/66     3/14     3/10    0/4     297
+   abstain   5% random                     95.0%    74 (0.0123)     4/66     2/14     1/10    1/4     310
+
+   abstain  10% low source attn (param score)  90.0%    72 (0.0127)     4/66     4/14     4/10    0/4     624
+   abstain  10% low D (critical heads)     90.0%    32 (0.0056)    43/66     5/14     3/10    2/4     584
+   abstain  10% combined z(param) - z(D)   90.0%    42 (0.0074)    35/66     3/14     3/10    0/4     594
+   abstain  10% random                     90.0%    75 (0.0132)     3/66     2/14     2/10    0/4     627
+
+   abstain  20% low source attn (param score)  80.0%    59 (0.0117)    15/66     6/14     6/10    0/4    1242
+   abstain  20% low D (critical heads)     80.0%    14 (0.0028)    60/66     6/14     4/10    2/4    1197
+   abstain  20% combined z(param) - z(D)   80.0%    24 (0.0047)    48/66     8/14     7/10    1/4    1207
+   abstain  20% random                     80.0%    67 (0.0133)    12/66     1/14     1/10    0/4    1250
+
+============================== Exp 3: FAB-R (answer read from a source, wrong entity role) -- is it separable?
+   FAB-R (manual)             n     4  param z median -0.67  D median +0.02
+   FAB-P/I (manual)           n    10  param z median +1.32  D median +0.22
+   MIS                        n    66  param z median +0.75  D median -0.27
+   C, answer correct          n  5449  param z median -0.08  D median +0.57
+   C, answer wrong (judge)    n   788  param z median +0.62  D median +0.47
+   region (param z < 0, D > 0): FAB-R 2/4, FAB-P/I 0/10, C 2953 (47% of C) -> FAB-R sits inside the bulk of CORRECT

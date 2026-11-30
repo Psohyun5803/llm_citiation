@@ -1,0 +1,67 @@
+[2026. 11. 17. (화) 15:56:01 KST] llama cite-first train
+[2026. 11. 17. (화) 15:56:01 KST] qwen train
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:01, 145.63it/s]Loading weights:  17%|█▋        | 49/291 [00:00<00:00, 251.14it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  29%|██▊       | 83/291 [00:00<00:00, 285.66it/s]Loading weights:  52%|█████▏    | 176/339 [00:00<00:00, 1756.71it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 2577.33it/s]
+Loading weights:  40%|████      | 117/291 [00:00<00:00, 301.69it/s]Loading weights:  54%|█████▍    | 157/291 [00:00<00:00, 320.37it/s]Loading weights:  66%|██████▋   | 193/291 [00:00<00:00, 330.19it/s]Loading weights:  79%|███████▊  | 229/291 [00:00<00:00, 338.60it/s]Loading weights:  91%|█████████ | 265/291 [00:00<00:00, 337.20it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 324.36it/s]
+Loaded pretrained model meta-llama/Llama-3.1-8B-Instruct into HookedTransformer
+3187 instances (22164 dropped); no answer tokens: 353
+  2/3187  1s
+Loaded pretrained model Qwen/Qwen2.5-7B-Instruct into HookedTransformer
+21155 instances (0 dropped); no answer tokens: 73
+  4/21155  1s
+  402/3187  96s
+  804/21155  86s
+  1604/21155  173s
+  802/3187  197s
+  2404/21155  262s
+  1202/3187  297s
+  3204/21155  351s
+  1602/3187  405s
+  4004/21155  442s
+  2002/3187  504s
+  4804/21155  533s
+  2402/3187  611s
+  5604/21155  625s
+  2802/3187  719s
+  6404/21155  717s
+wrote results/llama31_8b_fixed/answer_features/af_train_cf.npz in 825s
+[2026. 11. 17. (화) 16:11:05 KST] llama cite-first test
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:16, 17.87it/s]Loading weights:  17%|█▋        | 49/291 [00:00<00:00, 253.85it/s]Loading weights:  29%|██▉       | 85/291 [00:00<00:00, 293.58it/s]Loading weights:  42%|████▏     | 121/291 [00:00<00:00, 315.91it/s]Loading weights:  54%|█████▍    | 157/291 [00:00<00:00, 323.66it/s]Loading weights:  66%|██████▋   | 193/291 [00:00<00:00, 325.81it/s]Loading weights:  79%|███████▊  | 229/291 [00:00<00:00, 332.10it/s]Loading weights:  91%|█████████ | 265/291 [00:00<00:00, 331.98it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 318.31it/s]
+  7204/21155  810s
+Loaded pretrained model meta-llama/Llama-3.1-8B-Instruct into HookedTransformer
+770 instances (5547 dropped); no answer tokens: 79
+  2/770  1s
+  8004/21155  903s
+  402/770  103s
+  8804/21155  996s
+wrote results/llama31_8b_fixed/answer_features/af_test_cf.npz in 202s
+[2026. 11. 17. (화) 16:15:12 KST] llama cite-first done
+  9604/21155  1090s
+  10404/21155  1185s
+  11204/21155  1279s
+  12004/21155  1375s
+  12804/21155  1471s
+  13604/21155  1567s
+  14404/21155  1664s
+  15204/21155  1764s
+  16004/21155  1865s
+  16804/21155  1966s
+  17604/21155  2069s
+  18404/21155  2174s
+  19204/21155  2280s
+  20004/21155  2387s
+  20804/21155  2498s
+wrote results/qwen25_7b/answer_features/af_train.npz in 2556s
+[2026. 11. 17. (화) 16:40:18 KST] qwen test
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5651.51it/s]
+Loaded pretrained model Qwen/Qwen2.5-7B-Instruct into HookedTransformer
+5188 instances (0 dropped); no answer tokens: 13
+  4/5188  1s
+  804/5188  88s
+  1604/5188  180s
+  2404/5188  273s
+  3204/5188  369s
+  4004/5188  467s
+  4804/5188  571s
+wrote results/qwen25_7b/answer_features/af_test.npz in 626s
+[2026. 11. 17. (화) 16:51:35 KST] qwen done
+[2026. 11. 17. (화) 16:51:35 KST] all done

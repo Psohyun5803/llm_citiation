@@ -1,0 +1,45 @@
+Answer-token features vs FAB/MIS, Llama-3.1-8B-Instruct (TRAIN-selected, TEST evaluated)
+TRAIN n {'CORR': 24946, 'MISA': 209, 'FABR': 52}  TEST n {'CORR': 6193, 'MISA': 62, 'FABR': 14}
+no answer tokens (NaN): train 3234 test 772
+retrieval heads (TRAIN CORRECT copy): ['L15H30', 'L20H14', 'L16H20', 'L24H27', 'L27H5', 'L26H15', 'L27H7', 'L16H1', 'L27H6', 'L2H22']
+sup heads src_mass: ['L10H18', 'L5H31', 'L29H30', 'L0H16', 'L16H9', 'L8H11', 'L16H18', 'L11H3', 'L15H1', 'L11H18']
+sup heads copy: ['L28H27', 'L5H31', 'L24H20', 'L18H8', 'L17H29', 'L24H22', 'L15H1', 'L4H16', 'L2H22', 'L20H20']
+
+AUC (oriented on TRAIN so >0.5 = TRAIN direction); TEST with bootstrap 95% CI
+feature                    FvM train            FvM test [CI]  FvC test  MvC test   medians TEST C / MIS / FAB
+D (citation)                   0.725     0.710 [0.537,0.865]     0.778     0.892   +0.563 / -0.245 / +0.222
+lex overlap                    0.527     0.390 [0.179,0.612]     0.631     0.557   +0.824 / +0.718 / +0.617
+lp_open                        0.667     0.544 [0.362,0.733]     0.630     0.606   -0.348 / -0.392 / -0.410
+entropy                        0.726     0.558 [0.375,0.733]     0.704     0.656   +0.802 / +0.973 / +1.121
+PMI                            0.740     0.760 [0.602,0.894]     0.769     0.508   +1.286 / +1.290 / +0.762
+DLA attn                       0.657     0.544 [0.375,0.696]     0.772     0.701   +11.863 / +10.740 / +10.287
+DLA mlp                        0.674     0.556 [0.360,0.748]     0.516     0.552   +12.697 / +13.106 / +13.052
+DLA mlp fraction               0.549     0.512 [0.325,0.710]     0.640     0.643   +0.517 / +0.536 / +0.555
+src_mass all heads             0.557     0.237 [0.104,0.398]     0.769     0.570   +0.168 / +0.159 / +0.142
+src_mass retrieval top10       0.600     0.842 [0.725,0.937]     0.845     0.569   +0.409 / +0.330 / +0.221
+src_mass sup top10             0.866     0.708 [0.537,0.869]     0.717     0.518   +0.018 / +0.026 / +0.062
+copy all heads                 0.620     0.706 [0.512,0.865]     0.739     0.585   +0.010 / +0.007 / +0.003
+copy retrieval top10           0.672     0.769 [0.615,0.896]     0.817     0.602   +0.182 / +0.104 / +0.036
+copy sup top10                 0.803     0.769 [0.608,0.904]     0.783     0.550   -0.031 / -0.021 / -0.007
+
+2D 3-class (multinomial logistic, balanced, TRAIN-fit): D alone vs D + other axes ('src_mass sup top10' = best TRAIN FvM)
+  features ['D (citation)']
+    CORRECT         CORR  4672  MISA   592  FABR   929 | recall 0.75
+    MISATTRIBUTION  CORR     5  MISA    41  FABR    16 | recall 0.66
+    FABRICATION     CORR     7  MISA     5  FABR     2 | recall 0.14
+  features ['D (citation)', 'src_mass sup top10']
+    CORRECT         CORR  4849  MISA   804  FABR   540 | recall 0.78
+    MISATTRIBUTION  CORR     6  MISA    46  FABR    10 | recall 0.74
+    FABRICATION     CORR     6  MISA     4  FABR     4 | recall 0.29
+  features ['D (citation)', 'PMI']
+    CORRECT         CORR  4618  MISA   680  FABR   895 | recall 0.75
+    MISATTRIBUTION  CORR     7  MISA    45  FABR    10 | recall 0.73
+    FABRICATION     CORR     4  MISA     5  FABR     5 | recall 0.36
+  features ['D (citation)', 'copy retrieval top10']
+    CORRECT         CORR  4674  MISA   617  FABR   902 | recall 0.75
+    MISATTRIBUTION  CORR     7  MISA    41  FABR    14 | recall 0.66
+    FABRICATION     CORR     4  MISA     5  FABR     5 | recall 0.36
+  features ['D (citation)', 'PMI', 'copy retrieval top10', 'DLA mlp fraction', 'entropy']
+    CORRECT         CORR  4704  MISA   740  FABR   749 | recall 0.76
+    MISATTRIBUTION  CORR     5  MISA    45  FABR    12 | recall 0.73
+    FABRICATION     CORR     5  MISA     5  FABR     4 | recall 0.29

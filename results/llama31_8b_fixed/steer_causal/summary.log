@@ -1,0 +1,27 @@
+RQ1 attention steering, llama31_8b_fixed: rows with baseline argmax == cited: 6268
+critical heads: [[13, 18], [17, 24], [13, 1]]
+
+== ALL (n rows 6268, n row x target 12536)
+  beta 1.0: critical  move 0.084  change 0.113  dp +0.0821  |  rand_same move 0.012  change 0.020  dp +0.0071  |  rand_any  move 0.004  change 0.007  dp -0.0008
+      critical - rand_same: move +0.072 [+0.067,+0.077]  dp +0.0750 [+0.0726,+0.0772]   dp ratio crit/rand_same 11.6x
+  beta 0.5: critical  move 0.036  change 0.049  dp +0.0411  |  rand_same move 0.005  change 0.009  dp +0.0029  |  rand_any  move 0.002  change 0.003  dp -0.0004
+      critical - rand_same: move +0.031 [+0.028,+0.034]  dp +0.0381 [+0.0367,+0.0395]   dp ratio crit/rand_same 14.0x
+
+== CORRECT (n rows 6192, n row x target 12384)
+  beta 1.0: critical  move 0.083  change 0.112  dp +0.0821  |  rand_same move 0.011  change 0.020  dp +0.0070  |  rand_any  move 0.004  change 0.007  dp -0.0007
+      critical - rand_same: move +0.072 [+0.067,+0.077]  dp +0.0751 [+0.0727,+0.0773]   dp ratio crit/rand_same 11.7x
+  beta 0.5: critical  move 0.036  change 0.048  dp +0.0409  |  rand_same move 0.005  change 0.009  dp +0.0029  |  rand_any  move 0.002  change 0.003  dp -0.0004
+      critical - rand_same: move +0.031 [+0.027,+0.034]  dp +0.0381 [+0.0368,+0.0394]   dp ratio crit/rand_same 14.2x
+
+== MISATTRIBUTION (n rows 62, n row x target 124)
+  beta 1.0: critical  move 0.145  change 0.218  dp +0.0773  |  rand_same move 0.032  change 0.065  dp +0.0161  |  rand_any  move 0.000  change 0.000  dp -0.0038
+      critical - rand_same: move +0.113 [+0.048,+0.185]  dp +0.0611 [+0.0396,+0.0829]   dp ratio crit/rand_same 4.8x
+  beta 0.5: critical  move 0.081  change 0.105  dp +0.0531  |  rand_same move 0.008  change 0.016  dp +0.0085  |  rand_any  move 0.000  change 0.000  dp -0.0020
+      critical - rand_same: move +0.073 [+0.024,+0.121]  dp +0.0445 [+0.0306,+0.0578]   dp ratio crit/rand_same 6.2x
+
+== FABRICATION (n rows 14, n row x target 28)
+  beta 1.0: critical  move 0.143  change 0.214  dp +0.0963  |  rand_same move 0.036  change 0.071  dp +0.0098  |  rand_any  move 0.036  change 0.071  dp +0.0024
+      critical - rand_same: move +0.107 [+0.000,+0.214]  dp +0.0865 [+0.0455,+0.1359]   dp ratio crit/rand_same 9.9x
+  beta 0.5: critical  move 0.107  change 0.143  dp +0.0445  |  rand_same move 0.036  change 0.036  dp +0.0035  |  rand_any  move 0.036  change 0.071  dp +0.0010
+      critical - rand_same: move +0.071 [+0.000,+0.179]  dp +0.0411 [+0.0228,+0.0617]   dp ratio crit/rand_same 12.9x
+

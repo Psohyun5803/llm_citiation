@@ -1,0 +1,39 @@
+model: 32 layers x 32 heads | train {'CORRECT': 24946, 'MISATTRIBUTION': 209, 'FABRICATION': 52} | test {'CORRECT': 6193, 'MISATTRIBUTION': 62, 'FABRICATION': 14} | dropped {'train': 144, 'test': 48}
+
+TV top-15 (head, TV, z, tracking on train CORRECT):
+  L13H18   TV 0.1732  z 11.38  track 0.83  <- critical
+  L15H8    TV 0.0847  z  5.14  track 0.67
+  L10H2    TV 0.0821  z  4.95  track 0.35
+  L31H14   TV 0.0821  z  4.95  track 0.35
+  L4H16    TV 0.0741  z  4.38  track 0.36
+  L1H20    TV 0.0739  z  4.37  track 0.36
+  L17H24   TV 0.0728  z  4.29  track 0.87  <- critical
+  L0H2     TV 0.0715  z  4.20  track 0.33
+  L5H13    TV 0.0676  z  3.93  track 0.40
+  L8H11    TV 0.0652  z  3.76  track 0.36
+  L16H22   TV 0.0617  z  3.51  track 0.63
+  L13H1    TV 0.0612  z  3.48  track 0.83  <- critical
+  L12H13   TV 0.0581  z  3.26  track 0.53
+  L12H12   TV 0.0546  z  3.01  track 0.40
+  L5H5     TV 0.0512  z  2.77  track 0.38
+critical heads: ['L13H18', 'L17H24', 'L13H1']
+
+dominance median  train: CORR +0.565  MISA -0.303  FABR -0.014 | test: CORR +0.563  MISA -0.245  FABR +0.222
+
+TEST AUC [95% CI]   (lower dominance / margin = more error-like; FAB vs MIS: higher = FAB)
+  dominance      err_vs_C 0.871 [0.83,0.90]  MIS_vs_C 0.892 [0.85,0.92]  FAB_vs_C 0.778 [0.68,0.87]  FAB_vs_MIS 0.710 [0.54,0.88]
+  output_margin  err_vs_C 0.835 [0.79,0.87]  MIS_vs_C 0.844 [0.80,0.88]  FAB_vs_C 0.797 [0.70,0.90]  FAB_vs_MIS 0.550 [0.35,0.75]
+  paired AUC difference (dominance - margin), error vs C: +0.035 [-0.000, +0.073]
+
+3-class (train order low->high ['MISA', 'FABR', 'CORR'], cuts [-0.1589999943971634, 0.2759999930858612]), TEST rows = true:
+  CORRECT         CORR  4635  MISA   535  FABR  1023 | recall 0.75
+  MISATTRIBUTION  CORR     4  MISA    39  FABR    19 | recall 0.63
+  FABRICATION     CORR     7  MISA     5  FABR     2 | recall 0.14
+
+binary error detection (error if D < tau, tau = train quantile); flagged citations abstained:
+  train   5% (tau -0.338): flag 5.1%  recall 32.9%  precision 7.9%  citation precision 0.9879 -> 0.9914
+  train  10% (tau -0.114): flag 10.4%  recall 61.8%  precision 7.2%  citation precision 0.9879 -> 0.9948
+  train  20% (tau +0.175): flag 20.3%  recall 82.9%  precision 5.0%  citation precision 0.9879 -> 0.9974
+
+MIS: head-attended non-cited source == evidence source: 75.8%
+Wrote results/llama31_8b_fixed/dominance_eval.json

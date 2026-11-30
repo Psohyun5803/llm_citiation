@@ -1,0 +1,75 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:01, 236.60it/s]Loading weights:  21%|██        | 60/291 [00:00<00:00, 308.07it/s]Loading weights:  32%|███▏      | 94/291 [00:00<00:00, 322.19it/s]Loading weights:  44%|████▍     | 129/291 [00:00<00:00, 332.25it/s]Loading weights:  56%|█████▌    | 163/291 [00:00<00:00, 334.23it/s]Loading weights:  68%|██████▊   | 197/291 [00:00<00:00, 325.80it/s]Loading weights:  82%|████████▏ | 238/291 [00:00<00:00, 339.99it/s]Loading weights:  94%|█████████▍| 274/291 [00:00<00:00, 345.76it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 340.71it/s]
+Loaded pretrained model meta-llama/Llama-3.1-8B-Instruct into HookedTransformer
+71 conditions total; this shard 71; to do 71
+[22:26:04] base: 137s  citation changed 0.0%
+  base sanity: argmax agrees with the extraction pass on 100.0% of rows
+[22:28:21] amp_crit_a1: 137s  citation changed 11.6%
+[22:30:37] amp_random0_a1: 137s  citation changed 1.5%
+[22:32:54] amp_random1_a1: 137s  citation changed 0.1%
+[22:35:11] amp_random2_a1: 137s  citation changed 0.5%
+[22:37:28] amp_crit_a2: 137s  citation changed 21.7%
+[22:39:45] amp_random0_a2: 137s  citation changed 3.5%
+[22:42:01] amp_random1_a2: 137s  citation changed 0.4%
+[22:44:18] amp_random2_a2: 137s  citation changed 0.9%
+[22:46:35] amp_crit_a4: 137s  citation changed 33.5%
+[22:48:52] amp_random0_a4: 137s  citation changed 8.9%
+[22:51:09] amp_random1_a4: 137s  citation changed 0.5%
+[22:53:26] amp_random2_a4: 137s  citation changed 1.9%
+[22:55:42] sup_mis_heads_b0.5: 137s  citation changed 1.4%
+[22:57:59] sup_fab_heads_b0.5: 137s  citation changed 1.0%
+[23:00:16] sup_random0_b0.5: 137s  citation changed 1.0%
+[23:02:33] sup_random1_b0.5: 137s  citation changed 0.0%
+[23:04:50] sup_random2_b0.5: 137s  citation changed 0.1%
+[23:07:07] sup_mis_heads_b1: 137s  citation changed 4.4%
+[23:09:23] sup_fab_heads_b1: 137s  citation changed 3.3%
+[23:11:40] sup_random0_b1: 137s  citation changed 1.7%
+[23:13:57] sup_random1_b1: 137s  citation changed 0.0%
+[23:16:14] sup_random2_b1: 137s  citation changed 0.1%
+[23:18:31] steer_err_early_a1: 137s  citation changed 0.9%
+[23:20:48] steer_err_early_a2: 137s  citation changed 2.0%
+[23:23:04] steer_err_early_a4: 137s  citation changed 4.2%
+[23:25:21] steer_err_mid_a1: 137s  citation changed 3.6%
+[23:27:38] steer_err_mid_a2: 137s  citation changed 6.4%
+[23:29:55] steer_err_mid_a4: 137s  citation changed 10.3%
+[23:32:12] steer_err_late_a1: 137s  citation changed 2.1%
+[23:34:29] steer_err_late_a2: 137s  citation changed 3.3%
+[23:36:45] steer_err_late_a4: 137s  citation changed 6.5%
+[23:39:02] steer_err_all3_a1: 137s  citation changed 5.2%
+[23:41:19] steer_err_all3_a2: 137s  citation changed 8.3%
+[23:43:36] steer_err_all3_a4: 137s  citation changed 12.8%
+[23:45:52] steer_mis_early_a1: 137s  citation changed 1.1%
+[23:48:09] steer_mis_early_a2: 137s  citation changed 2.5%
+[23:50:26] steer_mis_early_a4: 137s  citation changed 5.4%
+[23:52:43] steer_mis_mid_a1: 137s  citation changed 3.7%
+[23:54:59] steer_mis_mid_a2: 137s  citation changed 6.0%
+[23:57:16] steer_mis_mid_a4: 137s  citation changed 9.4%
+[23:59:33] steer_mis_late_a1: 137s  citation changed 3.2%
+[00:01:50] steer_mis_late_a2: 137s  citation changed 5.9%
+[00:04:06] steer_mis_late_a4: 137s  citation changed 9.8%
+[00:06:23] steer_mis_all3_a1: 137s  citation changed 6.1%
+[00:08:40] steer_mis_all3_a2: 137s  citation changed 10.2%
+[00:10:57] steer_mis_all3_a4: 137s  citation changed 13.2%
+[00:13:14] steer_fab_early_a1: 137s  citation changed 1.7%
+[00:15:30] steer_fab_early_a2: 136s  citation changed 4.0%
+[00:17:46] steer_fab_early_a4: 136s  citation changed 7.0%
+[00:20:03] steer_fab_mid_a1: 136s  citation changed 5.4%
+[00:22:19] steer_fab_mid_a2: 136s  citation changed 10.5%
+[00:24:35] steer_fab_mid_a4: 136s  citation changed 16.0%
+[00:26:51] steer_fab_late_a1: 136s  citation changed 0.6%
+[00:29:08] steer_fab_late_a2: 136s  citation changed 2.4%
+[00:31:24] steer_fab_late_a4: 136s  citation changed 5.1%
+[00:33:40] steer_fab_all3_a1: 136s  citation changed 6.5%
+[00:35:56] steer_fab_all3_a2: 136s  citation changed 12.1%
+[00:38:12] steer_fab_all3_a4: 136s  citation changed 19.4%
+[00:40:28] amp_band_early_a1: 136s  citation changed 0.4%
+[00:42:45] amp_band_early_a2: 136s  citation changed 1.4%
+[00:45:01] amp_band_early_a4: 136s  citation changed 2.9%
+[00:47:17] amp_band_mid_a1: 136s  citation changed 1.9%
+[00:49:33] amp_band_mid_a2: 136s  citation changed 5.6%
+[00:51:49] amp_band_mid_a4: 136s  citation changed 10.6%
+[00:54:05] amp_band_late_a1: 136s  citation changed 3.3%
+[00:56:21] amp_band_late_a2: 136s  citation changed 6.8%
+[00:58:38] amp_band_late_a4: 136s  citation changed 9.0%
+[01:00:54] adapt_crit_k2: 136s  citation changed 12.3%
+[01:03:10] adapt_crit_k4: 136s  citation changed 18.7%
+[01:05:26] adapt_crit_k8: 136s  citation changed 23.5%

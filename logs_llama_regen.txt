@@ -1,0 +1,308 @@
+[2026. 11. 17. (화) 10:50:49 KST] 1. regenerate on cuda:1: base amp_crit_a1 amp_crit_a2 amp_random0_a2 sup_fab_heads_b1 steer_fab_mid_a1 steer_err_mid_a1
+rows: 1630 {'MISATTRIBUTION': 58, 'FABRICATION': 14, 'CORRECT': 1558}
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:32,  8.88it/s]Loading weights:   1%|          | 2/291 [00:00<00:38,  7.49it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:05, 50.73it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:03, 68.12it/s]Loading weights:  14%|█▎        | 40/291 [00:00<00:02, 92.58it/s]Loading weights:  17%|█▋        | 50/291 [00:00<00:02, 93.09it/s]Loading weights:  21%|██        | 60/291 [00:00<00:02, 93.79it/s]Loading weights:  25%|██▌       | 73/291 [00:00<00:02, 103.87it/s]Loading weights:  29%|██▉       | 85/291 [00:01<00:01, 105.87it/s]Loading weights:  33%|███▎      | 96/291 [00:01<00:01, 99.68it/s] Loading weights:  38%|███▊      | 110/291 [00:01<00:01, 110.69it/s]Loading weights:  42%|████▏     | 122/291 [00:01<00:01, 104.13it/s]Loading weights:  46%|████▌     | 133/291 [00:01<00:01, 102.91it/s]Loading weights:  50%|█████     | 146/291 [00:01<00:01, 110.09it/s]Loading weights:  54%|█████▍    | 158/291 [00:01<00:01, 103.43it/s]Loading weights:  58%|█████▊    | 169/291 [00:01<00:01, 103.50it/s]Loading weights:  63%|██████▎   | 184/291 [00:01<00:00, 110.39it/s]Loading weights:  67%|██████▋   | 196/291 [00:02<00:00, 105.01it/s]Loading weights:  73%|███████▎  | 211/291 [00:02<00:00, 111.06it/s]Loading weights:  77%|███████▋  | 223/291 [00:02<00:00, 106.89it/s]Loading weights:  82%|████████▏ | 238/291 [00:02<00:00, 113.28it/s]Loading weights:  86%|████████▌ | 250/291 [00:02<00:00, 108.07it/s]Loading weights:  90%|█████████ | 263/291 [00:02<00:00, 113.48it/s]Loading weights:  95%|█████████▍| 275/291 [00:02<00:00, 106.62it/s]Loading weights:  98%|█████████▊| 286/291 [00:02<00:00, 105.32it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 100.39it/s]
+base: done
+amp_crit_a1: done
+amp_crit_a2: done
+amp_random0_a2: done
+sup_fab_heads_b1: done
+steer_fab_mid_a1: done
+steer_err_mid_a1: done
+[2026. 11. 17. (화) 10:51:01 KST] 2. judge (gpt-4o-mini): 05b -> 05c per condition, each twice (2nd pass retries API failures)
+to judge: 1547  cached: 0  calling API for: 1547
+  200/1547
+  400/1547
+  600/1547
+  800/1547
+  1000/1547
+  1200/1547
+  1400/1547
+
+v2 counts: {'MISATTRIBUTION': 194, 'NO_CITATION': 157, 'CORRECT': 1279}
+v1 -> v2 transitions:
+  None            -> CORRECT          1279
+  None            -> MISATTRIBUTION   194
+  None            -> NO_CITATION      157
+answer citation is NOT the last [N]: 1108/1473
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_base.jsonl
+to judge: 1547  cached: 1547  calling API for: 0
+
+v2 counts: {'MISATTRIBUTION': 194, 'NO_CITATION': 157, 'CORRECT': 1279}
+v1 -> v2 transitions:
+  None            -> CORRECT          1279
+  None            -> MISATTRIBUTION   194
+  None            -> NO_CITATION      157
+answer citation is NOT the last [N]: 1108/1473
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_base.jsonl
+to judge: 194  cached: 0  calling API for: 194
+
+final counts: {'CORRECT': 1409, 'MISATTRIBUTION': 43, 'NO_CITATION': 168, 'FABRICATION': 10}
+v2 MISATTRIBUTION -> {'CORRECT': 130, 'MISATTRIBUTION': 43, 'FABRICATION': 10, 'NO_CITATION': 11}
+  MISATTRIBUTION: n=43  cited==evidence_position 0.05
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_base.jsonl
+to judge: 194  cached: 194  calling API for: 0
+
+final counts: {'CORRECT': 1409, 'MISATTRIBUTION': 43, 'NO_CITATION': 168, 'FABRICATION': 10}
+v2 MISATTRIBUTION -> {'CORRECT': 130, 'MISATTRIBUTION': 43, 'FABRICATION': 10, 'NO_CITATION': 11}
+  MISATTRIBUTION: n=43  cited==evidence_position 0.05
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_base.jsonl
+to judge: 1456  cached: 0  calling API for: 1456
+  200/1456
+  400/1456
+  600/1456
+  800/1456
+  1000/1456
+  1200/1456
+  1400/1456
+
+v2 counts: {'MISATTRIBUTION': 192, 'NO_CITATION': 287, 'CORRECT': 1151}
+v1 -> v2 transitions:
+  None            -> CORRECT          1151
+  None            -> NO_CITATION      287
+  None            -> MISATTRIBUTION   192
+answer citation is NOT the last [N]: 1007/1343
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_crit_a1.jsonl
+to judge: 1456  cached: 1456  calling API for: 0
+
+v2 counts: {'MISATTRIBUTION': 192, 'NO_CITATION': 287, 'CORRECT': 1151}
+v1 -> v2 transitions:
+  None            -> CORRECT          1151
+  None            -> NO_CITATION      287
+  None            -> MISATTRIBUTION   192
+answer citation is NOT the last [N]: 1007/1343
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_crit_a1.jsonl
+to judge: 192  cached: 0  calling API for: 192
+
+final counts: {'CORRECT': 1284, 'MISATTRIBUTION': 39, 'NO_CITATION': 302, 'FABRICATION': 5}
+v2 MISATTRIBUTION -> {'CORRECT': 133, 'MISATTRIBUTION': 39, 'NO_CITATION': 15, 'FABRICATION': 5}
+  MISATTRIBUTION: n=39  cited==evidence_position 0.00
+  FABRICATION: n=5  cited==evidence_position 0.40
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_crit_a1.jsonl
+to judge: 192  cached: 192  calling API for: 0
+
+final counts: {'CORRECT': 1284, 'MISATTRIBUTION': 39, 'NO_CITATION': 302, 'FABRICATION': 5}
+v2 MISATTRIBUTION -> {'CORRECT': 133, 'MISATTRIBUTION': 39, 'NO_CITATION': 15, 'FABRICATION': 5}
+  MISATTRIBUTION: n=39  cited==evidence_position 0.00
+  FABRICATION: n=5  cited==evidence_position 0.40
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_crit_a1.jsonl
+to judge: 1391  cached: 0  calling API for: 1391
+  200/1391
+  400/1391
+  ...error (missing/bad role for c4: ''), retrying in 1s
+  ...error (missing/bad role for c4: ''), retrying in 2s
+  600/1391
+  800/1391
+  1000/1391
+  1200/1391
+
+v2 counts: {'MISATTRIBUTION': 243, 'NO_CITATION': 368, 'CORRECT': 1019}
+v1 -> v2 transitions:
+  None            -> CORRECT          1019
+  None            -> NO_CITATION      368
+  None            -> MISATTRIBUTION   243
+answer citation is NOT the last [N]: 944/1262
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_crit_a2.jsonl
+to judge: 1391  cached: 1391  calling API for: 0
+
+v2 counts: {'MISATTRIBUTION': 243, 'NO_CITATION': 368, 'CORRECT': 1019}
+v1 -> v2 transitions:
+  None            -> CORRECT          1019
+  None            -> NO_CITATION      368
+  None            -> MISATTRIBUTION   243
+answer citation is NOT the last [N]: 944/1262
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_crit_a2.jsonl
+to judge: 243  cached: 0  calling API for: 243
+
+final counts: {'CORRECT': 1171, 'NO_CITATION': 393, 'MISATTRIBUTION': 48, 'FABRICATION': 18}
+v2 MISATTRIBUTION -> {'CORRECT': 152, 'NO_CITATION': 25, 'MISATTRIBUTION': 48, 'FABRICATION': 18}
+  MISATTRIBUTION: n=48  cited==evidence_position 0.04
+  FABRICATION: n=18  cited==evidence_position 0.39
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_crit_a2.jsonl
+to judge: 243  cached: 243  calling API for: 0
+
+final counts: {'CORRECT': 1171, 'NO_CITATION': 393, 'MISATTRIBUTION': 48, 'FABRICATION': 18}
+v2 MISATTRIBUTION -> {'CORRECT': 152, 'NO_CITATION': 25, 'MISATTRIBUTION': 48, 'FABRICATION': 18}
+  MISATTRIBUTION: n=48  cited==evidence_position 0.04
+  FABRICATION: n=18  cited==evidence_position 0.39
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_crit_a2.jsonl
+to judge: 922  cached: 0  calling API for: 922
+  200/922
+  ...error (missing/bad role for c5: ''), retrying in 1s
+  ...error (missing/bad role for c5: ''), retrying in 2s
+  400/922
+  600/922
+  800/922
+
+v2 counts: {'NO_CITATION': 822, 'MISATTRIBUTION': 89, 'CORRECT': 716, 'FABRICATION': 3}
+v1 -> v2 transitions:
+  None            -> NO_CITATION      822
+  None            -> CORRECT          716
+  None            -> MISATTRIBUTION   89
+  None            -> FABRICATION      3
+answer citation is NOT the last [N]: 591/808
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_random0_a2.jsonl
+to judge: 922  cached: 922  calling API for: 0
+
+v2 counts: {'NO_CITATION': 822, 'MISATTRIBUTION': 89, 'CORRECT': 716, 'FABRICATION': 3}
+v1 -> v2 transitions:
+  None            -> NO_CITATION      822
+  None            -> CORRECT          716
+  None            -> MISATTRIBUTION   89
+  None            -> FABRICATION      3
+answer citation is NOT the last [N]: 591/808
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_amp_random0_a2.jsonl
+to judge: 89  cached: 0  calling API for: 89
+
+final counts: {'NO_CITATION': 841, 'MISATTRIBUTION': 17, 'CORRECT': 766, 'FABRICATION': 6}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 17, 'CORRECT': 50, 'NO_CITATION': 19, 'FABRICATION': 3}
+  MISATTRIBUTION: n=17  cited==evidence_position 0.12
+  FABRICATION: n=6  cited==evidence_position 0.00
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_random0_a2.jsonl
+to judge: 89  cached: 89  calling API for: 0
+
+final counts: {'NO_CITATION': 841, 'MISATTRIBUTION': 17, 'CORRECT': 766, 'FABRICATION': 6}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 17, 'CORRECT': 50, 'NO_CITATION': 19, 'FABRICATION': 3}
+  MISATTRIBUTION: n=17  cited==evidence_position 0.12
+  FABRICATION: n=6  cited==evidence_position 0.00
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_amp_random0_a2.jsonl
+to judge: 1423  cached: 0  calling API for: 1423
+  200/1423
+  400/1423
+  600/1423
+  800/1423
+  1000/1423
+  1200/1423
+  1400/1423
+
+v2 counts: {'MISATTRIBUTION': 166, 'CORRECT': 1091, 'NO_CITATION': 370, 'ERROR': 1, 'FABRICATION': 2}
+v1 -> v2 transitions:
+  None            -> CORRECT          1091
+  None            -> NO_CITATION      370
+  None            -> MISATTRIBUTION   166
+  None            -> FABRICATION      2
+  None            -> ERROR            1
+answer citation is NOT the last [N]: 988/1260
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_sup_fab_heads_b1.jsonl
+to judge: 1423  cached: 1423  calling API for: 0
+
+v2 counts: {'MISATTRIBUTION': 166, 'CORRECT': 1091, 'NO_CITATION': 370, 'ERROR': 1, 'FABRICATION': 2}
+v1 -> v2 transitions:
+  None            -> CORRECT          1091
+  None            -> NO_CITATION      370
+  None            -> MISATTRIBUTION   166
+  None            -> FABRICATION      2
+  None            -> ERROR            1
+answer citation is NOT the last [N]: 988/1260
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_sup_fab_heads_b1.jsonl
+to judge: 166  cached: 0  calling API for: 166
+
+final counts: {'MISATTRIBUTION': 31, 'CORRECT': 1202, 'NO_CITATION': 386, 'FABRICATION': 10, 'ERROR': 1}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 31, 'CORRECT': 111, 'FABRICATION': 8, 'NO_CITATION': 16}
+  MISATTRIBUTION: n=31  cited==evidence_position 0.06
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_sup_fab_heads_b1.jsonl
+to judge: 166  cached: 166  calling API for: 0
+
+final counts: {'MISATTRIBUTION': 31, 'CORRECT': 1202, 'NO_CITATION': 386, 'FABRICATION': 10, 'ERROR': 1}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 31, 'CORRECT': 111, 'FABRICATION': 8, 'NO_CITATION': 16}
+  MISATTRIBUTION: n=31  cited==evidence_position 0.06
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_sup_fab_heads_b1.jsonl
+to judge: 1551  cached: 0  calling API for: 1551
+  200/1551
+  400/1551
+  600/1551
+  ...error (missing/bad role for c4: ''), retrying in 1s
+  800/1551
+  1000/1551
+  1200/1551
+  1400/1551
+
+v2 counts: {'CORRECT': 1190, 'MISATTRIBUTION': 186, 'NO_CITATION': 254}
+v1 -> v2 transitions:
+  None            -> CORRECT          1190
+  None            -> NO_CITATION      254
+  None            -> MISATTRIBUTION   186
+answer citation is NOT the last [N]: 1039/1376
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_steer_fab_mid_a1.jsonl
+to judge: 1551  cached: 1551  calling API for: 0
+
+v2 counts: {'CORRECT': 1190, 'MISATTRIBUTION': 186, 'NO_CITATION': 254}
+v1 -> v2 transitions:
+  None            -> CORRECT          1190
+  None            -> NO_CITATION      254
+  None            -> MISATTRIBUTION   186
+answer citation is NOT the last [N]: 1039/1376
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_steer_fab_mid_a1.jsonl
+to judge: 186  cached: 0  calling API for: 186
+
+final counts: {'CORRECT': 1323, 'MISATTRIBUTION': 24, 'NO_CITATION': 275, 'FABRICATION': 8}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 24, 'CORRECT': 133, 'FABRICATION': 8, 'NO_CITATION': 21}
+  MISATTRIBUTION: n=24  cited==evidence_position 0.08
+  FABRICATION: n=8  cited==evidence_position 0.25
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_steer_fab_mid_a1.jsonl
+to judge: 186  cached: 186  calling API for: 0
+
+final counts: {'CORRECT': 1323, 'MISATTRIBUTION': 24, 'NO_CITATION': 275, 'FABRICATION': 8}
+v2 MISATTRIBUTION -> {'MISATTRIBUTION': 24, 'CORRECT': 133, 'FABRICATION': 8, 'NO_CITATION': 21}
+  MISATTRIBUTION: n=24  cited==evidence_position 0.08
+  FABRICATION: n=8  cited==evidence_position 0.25
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_steer_fab_mid_a1.jsonl
+to judge: 1521  cached: 0  calling API for: 1521
+  200/1521
+  400/1521
+  600/1521
+  800/1521
+  1000/1521
+  1200/1521
+  1400/1521
+
+v2 counts: {'MISATTRIBUTION': 207, 'CORRECT': 1217, 'NO_CITATION': 204, 'FABRICATION': 2}
+v1 -> v2 transitions:
+  None            -> CORRECT          1217
+  None            -> MISATTRIBUTION   207
+  None            -> NO_CITATION      204
+  None            -> FABRICATION      2
+answer citation is NOT the last [N]: 1083/1426
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_steer_err_mid_a1.jsonl
+to judge: 1521  cached: 1521  calling API for: 0
+
+v2 counts: {'MISATTRIBUTION': 207, 'CORRECT': 1217, 'NO_CITATION': 204, 'FABRICATION': 2}
+v1 -> v2 transitions:
+  None            -> CORRECT          1217
+  None            -> MISATTRIBUTION   207
+  None            -> NO_CITATION      204
+  None            -> FABRICATION      2
+answer citation is NOT the last [N]: 1083/1426
+Wrote results/llama31_8b_fixed/regen/outcomes_v2_steer_err_mid_a1.jsonl
+to judge: 207  cached: 0  calling API for: 207
+
+final counts: {'NO_CITATION': 224, 'MISATTRIBUTION': 32, 'CORRECT': 1364, 'FABRICATION': 10}
+v2 MISATTRIBUTION -> {'NO_CITATION': 20, 'MISATTRIBUTION': 32, 'CORRECT': 147, 'FABRICATION': 8}
+  MISATTRIBUTION: n=32  cited==evidence_position 0.03
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_steer_err_mid_a1.jsonl
+to judge: 207  cached: 207  calling API for: 0
+
+final counts: {'NO_CITATION': 224, 'MISATTRIBUTION': 32, 'CORRECT': 1364, 'FABRICATION': 10}
+v2 MISATTRIBUTION -> {'NO_CITATION': 20, 'MISATTRIBUTION': 32, 'CORRECT': 147, 'FABRICATION': 8}
+  MISATTRIBUTION: n=32  cited==evidence_position 0.03
+  FABRICATION: n=10  cited==evidence_position 0.30
+Wrote results/llama31_8b_fixed/regen/outcomes_v3_steer_err_mid_a1.jsonl
+[2026. 11. 17. (화) 11:07:09 KST] 3. analyze
+Traceback (most recent call last):
+  File "/home/sohyun39/llm_citation/src/popqa_pilot/40_analyze_regen.py", line 86, in <module>
+    main()
+  File "/home/sohyun39/llm_citation/src/popqa_pilot/40_analyze_regen.py", line 60, in main
+    c = Counter(r["citation_outcome"] for r in rows if r["orig_outcome"] == o)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/usr/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "/home/sohyun39/llm_citation/src/popqa_pilot/40_analyze_regen.py", line 60, in <genexpr>
+    c = Counter(r["citation_outcome"] for r in rows if r["orig_outcome"] == o)
+                                                       ~^^^^^^^^^^^^^^^^
+KeyError: 'orig_outcome'

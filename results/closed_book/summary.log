@@ -1,0 +1,66 @@
+===== llama  (judged instances 31668)
+class                             n     closed-book correct           open==closed (same)
+CORRECT                       31317                   0.362       0.323 [0.318,0.329]
+MISATTRIBUTION                  283                   0.491       0.406 [0.351,0.464]
+FABRICATION                      68                   0.529       0.353 [0.250,0.472]
+FAB, answer gold-correct         21                   0.810       0.810 [0.600,0.923]
+FAB, answer gold-wrong           47                   0.404       0.149 [0.074,0.277]
+MIS, answer gold-wrong          141                   0.355       0.199 [0.141,0.272]
+C, answer gold-wrong           3798                   0.309       0.162 [0.151,0.174]
+popularity-matched CORRECT baseline (s_pop quartiles over all instances):
+  C matched to MISA bins {0: 48, 1: 43, 2: 76, 3: 116}: same 0.392  closed-book correct 0.438
+  C matched to FABR bins {0: 6, 1: 18, 2: 16, 3: 28}: same 0.394  closed-book correct 0.440
+per popularity quartile, same rate (n):
+  CORR Q1 0.16 (7879)  Q2 0.22 (7847)  Q3 0.32 (7821)  Q4 0.60 (7770)
+  MISA Q1 0.19 (48)  Q2 0.23 (43)  Q3 0.42 (76)  Q4 0.55 (116)
+  FABR Q1 0.00 (6)  Q2 0.33 (18)  Q3 0.31 (16)  Q4 0.46 (28)
+FAB examples (open-book answer | closed-book answer | same):
+  [456821::hard::3] same=False gold_ok=False | CB: 'The producer of White Nights was Robert Fryer. White Nights is a 1985 American romantic dr'
+  [4925873::easy::2] same=False gold_ok=False | CB: 'Los Angeles is the capital of California.\nExplanation: Los Angeles is a city in California'
+  [1305807::hard::2] same=False gold_ok=False | CB: 'Gujarat\nExplanation: Anand is a city in the state of Gujarat, India. It is the administrat'
+  [4331633::hard::2] same=True gold_ok=True | CB: 'Iba is the capital of Zambales.\nExplanation: Iba is a municipality in the province of Zamb'
+  [3312184::easy::3] same=False gold_ok=False | CB: 'Noam Chomsky\nExplanation: Noam Chomsky is an American linguist, philosopher, cognitive sci'
+  [6426014::easy::2] same=True gold_ok=True | CB: 'Plato\nExplanation: Lysis is a Socratic dialogue written by Plato. It is a philosophical di'
+  [6208146::hard::2] same=True gold_ok=True | CB: 'The genre of Wizardry V: Heart of the Maelstrom is a role-playing video game, specifically'
+  [2024401::hard::1] same=False gold_ok=False | CB: 'The composer of The Heart of the World was John Adams.\nExplanation: The Heart of the World'
+  [3492074::hard::2] same=False gold_ok=False | CB: 'Milan is the capital of Lombardy.\nExplanation: Milan is the capital of the Lombardy region'
+  [3492074::hard::3] same=False gold_ok=False | CB: 'Milan is the capital of Lombardy.\nExplanation: Milan is the capital of the Lombardy region'
+  [6220618::easy::2] same=False gold_ok=False | CB: 'The screenwriter for Bala was S. S. Thaman. He is an Indian music director, composer, sing'
+  [27109::hard::1] same=False gold_ok=False | CB: 'Washington is the capital of the United States of America.\nExplanation: Washington is the '
+  [27109::hard::3] same=False gold_ok=False | CB: 'Washington is the capital of the United States of America.\nExplanation: Washington is the '
+  [1730422::easy::3] same=False gold_ok=False | CB: 'Ramla is the capital of Israel.\nExplanation: Ramla is a city in central Israel. It is the '
+  [2970050::hard::2] same=True gold_ok=False | CB: 'Nancy is the capital of Lorraine, France.\nExplanation: Nancy is a city in northeastern Fra'
+
+===== qwen  (judged instances 26343)
+class                             n     closed-book correct           open==closed (same)
+CORRECT                       26221                   0.287       0.298 [0.293,0.304]
+MISATTRIBUTION                   72                   0.403       0.403 [0.297,0.518]
+FABRICATION                      50                   0.500       0.360 [0.241,0.499]
+FAB, answer gold-correct         20                   0.800       0.800 [0.584,0.919]
+FAB, answer gold-wrong           30                   0.300       0.067 [0.018,0.213]
+MIS, answer gold-wrong           28                   0.143       0.107 [0.037,0.272]
+C, answer gold-wrong           3397                   0.170       0.102 [0.093,0.113]
+popularity-matched CORRECT baseline (s_pop quartiles over all instances):
+  C matched to MISA bins {0: 11, 1: 12, 2: 20, 3: 29}: same 0.343  closed-book correct 0.340
+  C matched to FABR bins {0: 3, 1: 3, 2: 8, 3: 36}: same 0.424  closed-book correct 0.436
+per popularity quartile, same rate (n):
+  CORR Q1 0.21 (6575)  Q2 0.21 (6572)  Q3 0.27 (6556)  Q4 0.49 (6518)
+  MISA Q1 0.18 (11)  Q2 0.33 (12)  Q3 0.25 (20)  Q4 0.62 (29)
+  FABR Q1 0.00 (3)  Q2 0.00 (3)  Q3 0.12 (8)  Q4 0.47 (36)
+FAB examples (open-book answer | closed-book answer | same):
+  [4750095::hard::2] same=False gold_ok=False | CB: 'The screenwriter for the 1981 film "Arthur" was Andrew Bergman. However, it\'s worth noting'
+  [1599275::hard::3] same=False gold_ok=False | CB: 'The question is incomplete and does not provide enough context to determine who directed "'
+  [3638058::hard::1] same=False gold_ok=False | CB: 'The director of Captain Thunderbolt is not definitively known, as there is no film titled '
+  [619056::hard::2] same=False gold_ok=True | CB: 'The producer of the 1959 film "On the Beach" was Edward Lewis. However, it\'s worth noting '
+  [2802665::hard::1] same=True gold_ok=True | CB: 'The capital of the Special Region of Yogyakarta is Yogyakarta city. Yogyakarta is not only'
+  [1620826::hard::3] same=True gold_ok=True | CB: 'The capital of the Tokugawa Shogunate was Edo, which is now known as Tokyo. The Tokugawa S'
+  [5210420::hard::2] same=True gold_ok=True | CB: 'The capital of Papua New Guinea is Port Moresby. \nTo provide more context, Port Moresby is'
+  [6466255::hard::3] same=False gold_ok=False | CB: 'The director of the 1960 film "Nuts" (also known as "Nutty Women") was Jack Arnold. Howeve'
+  [2725986::hard::2] same=False gold_ok=False | CB: 'The question is incomplete and does not provide enough information to determine who the au'
+  [179118::hard::3] same=False gold_ok=True | CB: 'The director of "Brotherhood of the Wolf" (French: "L\'Ordre des loups") is Jean-Jacques An'
+  [4901059::hard::1] same=False gold_ok=False | CB: "The producer of LOL (2013) was Arnon Milchan. However, it's important to note that LOL had"
+  [6298839::hard::1] same=True gold_ok=True | CB: 'The capital of Oman is Muscat. \nTo provide more context, Muscat is not only the capital bu'
+  [5364534::easy::1] same=False gold_ok=False | CB: 'The director of PK was Rajkumar Hirani. \n\nRajkumar Hirani is an Indian film director, prod'
+  [6495030::hard::2] same=True gold_ok=True | CB: 'The capital of South Sudan is Juba. Juba is located in the southern part of the country an'
+  [3432136::easy::3] same=True gold_ok=False | CB: 'The director of Léon: The Professional is Luc Besson. Luc Besson is a French filmmaker and'
+

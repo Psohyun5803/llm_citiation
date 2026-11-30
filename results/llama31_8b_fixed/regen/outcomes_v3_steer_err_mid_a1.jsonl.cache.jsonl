@@ -1,0 +1,207 @@
+{"model": "gpt-4o-mini", "instance_key": "364870::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4510178::hard::2", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "1728025::hard::1", "judge": {"refusal": false, "supported_by": [1, 2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "2871596::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3064464::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "155031::easy::2", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "191775::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "759407::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "3268437::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2562576::hard::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "3497460::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1195400::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5516019::hard::2", "judge": {"refusal": true, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2948822::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2939610::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "16600::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6430975::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "5892840::hard::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "561496::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1342774::easy::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "4970240::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5294177::hard::1", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "3846993::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2712847::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1445718::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "239099::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2578545::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6206193::easy::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "3034032::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "5234599::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "3527521::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "201590::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5360349::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4938904::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2839774::hard::3", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "1791523::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "406821::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5013533::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4898142::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2953318::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2280871::easy::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "14319::hard::1", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2225727::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2630371::hard::2", "judge": {"refusal": false, "supported_by": [1, 2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "4066277::hard::1", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "1782282::hard::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2313663::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6522136::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3174085::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2758759::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "342711::hard::1", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "276747::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "3757861::easy::3", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2419704::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1829990::easy::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "185487::easy::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "3285260::hard::2", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "2867838::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3318185::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4660856::hard::2", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "1071652::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "58348::hard::3", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "5748717::hard::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "5360349::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3371131::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "998693::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2939190::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "6334551::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1874323::hard::2", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "4244253::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6273545::easy::1", "judge": {"refusal": true, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6296761::hard::3", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2377516::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "4072528::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "5358173::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2761782::easy::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2523490::hard::2", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3019182::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1495784::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3083621::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5949012::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6329413::hard::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "4573623::hard::3", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "6454624::hard::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "1754590::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "308893::hard::3", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "3776765::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1495784::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6207039::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "16599::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "3827302::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "76438::easy::2", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "152564::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1001325::easy::2", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2297768::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "4724499::hard::1", "judge": {"refusal": false, "supported_by": [1, 2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "2901842::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1504173::easy::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "1722402::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1767677::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1466601::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4724499::hard::3", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "4525298::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4898142::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1001325::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "908494::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "283234::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3174085::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3310513::hard::2", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1886277::hard::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "6454624::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "4379008::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "980083::hard::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "5277275::easy::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1211753::hard::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "6416078::hard::2", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2658183::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3577069::hard::3", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "2901842::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "5936243::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2583406::hard::3", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "2758759::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "5370728::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "657321::hard::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3006731::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6529863::hard::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2054179::hard::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2333790::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "908494::hard::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1820482::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1970569::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1680078::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1029324::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2213220::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2419704::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3024339::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5926194::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1334076::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1495784::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "2284615::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3422185::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3845086::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4685415::hard::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2288782::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3065444::easy::1", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "5546992::hard::3", "judge": {"refusal": false, "supported_by": [1, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "3363132::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "569615::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "5646991::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2141674::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2858408::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2003646::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4299590::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "3404796::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "5221630::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2340704::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "129320::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "980083::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2055647::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4570604::hard::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "145561::hard::1", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "2498086::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "5918515::hard::2", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "5262087::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "76438::easy::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "4724499::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "273713::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2143296::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6522136::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4780419::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "185033::hard::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "356006::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3010921::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "5892841::hard::1", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2612246::hard::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1014963::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1021937::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "6405800::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "310380::hard::1", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4820440::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "2961232::hard::3", "judge": {"refusal": false, "supported_by": [1, 2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "3082450::hard::3", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "2836122::easy::2", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "445032::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "3453821::easy::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "58348::hard::2", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "5646991::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3188740::hard::2", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6310879::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "1649068::easy::3", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "1198239::easy::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1211753::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3827302::hard::2", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "2263930::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "4970468::hard::3", "judge": {"refusal": false, "supported_by": [3]}}
+{"model": "gpt-4o-mini", "instance_key": "690254::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "3371131::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "240570::hard::3", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "6328028::hard::3", "judge": {"refusal": false, "supported_by": [2, 3]}}
+{"model": "gpt-4o-mini", "instance_key": "3019182::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "4442437::hard::2", "judge": {"refusal": false, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "5634223::easy::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "6286838::hard::1", "judge": {"refusal": false, "supported_by": [1]}}
+{"model": "gpt-4o-mini", "instance_key": "2225727::hard::2", "judge": {"refusal": false, "supported_by": [2]}}
+{"model": "gpt-4o-mini", "instance_key": "1495784::hard::2", "judge": {"refusal": false, "supported_by": [1, 2]}}
+{"model": "gpt-4o-mini", "instance_key": "2198171::easy::3", "judge": {"refusal": true, "supported_by": []}}
+{"model": "gpt-4o-mini", "instance_key": "1781921::easy::2", "judge": {"refusal": false, "supported_by": [1]}}

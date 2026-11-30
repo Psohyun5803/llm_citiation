@@ -1,0 +1,922 @@
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195400::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5892840::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2948822::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3064464::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "561496::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "364870::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2871596::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4970240::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "29990::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "315908::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2578545::hard::2", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2712847::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5729698::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4510178::hard::2", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1756417::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5996489::hard::2", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2459192::easy::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "201590::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3034032::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1791523::easy::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5234599::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1445718::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4026364::hard::2", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1188844::hard::2", "judge": {"roles": ["answer", "mention", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4066277::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "411147::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2953318::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2839774::hard::3", "judge": {"roles": ["mention", "mention", "mention", "mention", "answer"], "answer_citation": 5, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4522740::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2376142::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2376142::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6296761::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "129320::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3321354::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6165746::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2765775::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1924737::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1150596::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846993::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2630371::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6207039::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "391688::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "185033::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5678047::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2336919::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1580390::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4807954::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1791523::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1775656::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "804820::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1980848::hard::1", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195587::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2236245::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "858984::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "14319::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4073456::hard::2", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1698723::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2901842::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2610554::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1834634::hard::1", "judge": {"roles": ["mention", "answer", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "203437::hard::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6290227::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "371120::hard::1", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2766800::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4500149::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6092302::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "802964::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1942871::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "312498::easy::1", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5278471::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2630371::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4901606::hard::2", "judge": {"roles": ["answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4821146::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6529863::easy::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2331069::hard::3", "judge": {"roles": ["answer", "mention", "answer", "answer", "mention", "answer", "answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4010675::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "772488::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1376403::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2313044::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6432413::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "285768::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6039129::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2758759::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6366035::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6455757::easy::3", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5323730::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4111766::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5705555::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3318185::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1135201::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1967974::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5940624::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3174085::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6165746::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1829990::easy::2", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "553274::hard::1", "judge": {"roles": ["mention", "mention", "mention", "answer", "answer"], "answer_citation": 4, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "288741::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2621584::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2702620::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "658945::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4948723::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "342711::hard::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "276747::hard::3", "judge": {"roles": ["mention", "answer", "answer", "answer", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2089220::hard::2", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2141674::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "592188::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1666339::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6259248::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722403::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1999019::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4427910::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2280871::hard::1", "judge": {"roles": ["mention", "mention", "mention", "answer", "mention", "answer", "mention", "mention"], "answer_citation": 4, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1251042::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1112330::hard::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1049747::hard::3", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4953132::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2837807::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1049747::hard::2", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6153218::hard::2", "judge": {"roles": ["mention", "answer", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6281798::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "906564::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4427910::hard::2", "judge": {"roles": ["answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722402::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2133567::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3285260::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3148564::hard::2", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6312474::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5934799::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "315908::hard::2", "judge": {"roles": ["answer", "answer", "answer", "answer", "answer", "answer", "answer", "answer", "answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6297091::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "124096::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6466516::hard::2", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3010921::easy::3", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "486119::hard::1", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5294177::hard::2", "judge": {"roles": ["answer", "mention", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6310879::hard::2", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "610178::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2376793::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "776896::hard::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6296761::easy::1", "judge": {"roles": ["mention", "mention", "answer", "mention"], "answer_citation": 3, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "58348::hard::3", "judge": {"roles": ["answer", "mention", "answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3832962::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2091113::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4673212::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3126179::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3113424::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4570604::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4953132::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2966183::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5780410::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836122::hard::2", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1735139::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1859830::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2281843::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6153218::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4740505::easy::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2225456::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2147070::easy::2", "judge": {"roles": ["answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "783368::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "406821::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2431203::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6455757::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2966183::hard::2", "judge": {"roles": ["answer", "mention", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2939190::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2645553::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "310314::hard::2", "judge": {"roles": ["answer", "mention", "mention", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "971044::hard::1", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6312474::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1673764::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1001108::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2240375::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1069546::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4724499::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2847200::easy::2", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3670959::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "403996::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4948723::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5911887::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2969054::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6259525::hard::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3182527::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2777708::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "516959::hard::1", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2268833::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1886277::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1044970::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2591131::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3963198::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3073298::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1999019::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4674657::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3670956::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4500149::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2055647::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1021937::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6273545::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4767525::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6334551::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "652728::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1976665::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1376388::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2734387::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2055647::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "729239::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2454149::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722399::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3039072::hard::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1431895::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2907983::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4552267::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2471916::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4066277::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4587763::easy::2", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2675603::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2876768::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846543::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836051::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6416078::easy::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "800535::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1363357::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2986705::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1976665::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2837807::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6296761::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4898142::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5516019::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "583803::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1948711::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4296389::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5358173::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5550893::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5912329::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722399::easy::1", "judge": {"roles": ["answer", "mention", "mention", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3067715::hard::3", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2442952::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5086456::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5614476::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1376403::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1495784::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2147070::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1165531::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5949012::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4682523::hard::2", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "33517::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "309869::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2681475::hard::1", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2147070::hard::1", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1820482::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4931200::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3083621::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4862409::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4898142::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5785289::hard::3", "judge": {"roles": ["answer", "answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2942797::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5323730::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6454624::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6::hard::2", "judge": {"roles": ["answer", "answer", "answer", "answer", "answer", "answer", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1522836::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1829362::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3211017::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2439154::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3776765::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1948711::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2845284::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3581168::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "377726::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4982389::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3802874::hard::1", "judge": {"roles": ["answer", "mention", "mention", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2180360::hard::2", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5013533::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "152564::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1495784::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6312474::hard::2", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1652075::hard::3", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "688919::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2281843::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5934898::hard::3", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2089220::easy::1", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2764747::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5564307::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5740333::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5795369::easy::3", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1016541::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3741545::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1997297::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6552986::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5262087::hard::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2040976::hard::2", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2854229::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2524411::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3265386::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3635640::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6166693::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722147::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5647433::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3741545::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1340076::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3391136::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5605841::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3592185::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "16599::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1165531::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "397209::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3780670::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195400::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3119918::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3006731::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1518766::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4851661::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5792266::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2110107::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6333466::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3592185::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2901842::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4296389::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1358353::hard::1", "judge": {"roles": ["answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4724499::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1001325::easy::2", "judge": {"roles": ["answer", "answer", "answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3039072::easy::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2134249::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4436371::hard::2", "judge": {"roles": ["answer", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5614476::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5729698::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3581168::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "234865::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5323730::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2766800::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6290227::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2458080::easy::3", "judge": {"roles": ["answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2958428::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1251042::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5325447::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "675616::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3185624::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722403::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722400::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6453829::hard::1", "judge": {"roles": ["answer", "answer", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "201736::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4202904::hard::1", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846993::easy::3", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4851661::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6259525::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1705833::hard::2", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3741545::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1668604::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4626301::hard::1", "judge": {"roles": ["mention", "answer", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1728025::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1967974::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195587::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1349429::hard::2", "judge": {"roles": ["answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5964016::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1376388::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2664184::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4724499::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1134039::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1817609::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5260487::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1813753::hard::1", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2180360::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3330984::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5846736::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5029127::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2674716::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2141674::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2013041::easy::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2211064::hard::3", "judge": {"roles": ["answer", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5912325::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6328028::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5703523::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1198239::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6416959::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5846736::easy::1", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722402::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2601624::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "83046::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2672543::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3318185::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "662011::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "908494::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5815001::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1896635::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2997971::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2018026::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3466481::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1085659::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2520507::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1976723::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2389312::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1150596::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6432413::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3792761::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3635640::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1001325::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5323730::hard::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1550705::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5260487::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5923774::hard::2", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6416076::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4939550::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1660687::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "351663::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1886277::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6400081::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5988773::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2240375::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2877373::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "516959::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5815001::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "283234::hard::2", "judge": {"roles": ["mention", "mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1923189::easy::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1093167::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1688690::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "155064::hard::2", "judge": {"roles": ["answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6366035::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4974600::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "734190::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3174085::hard::1", "judge": {"roles": ["mention", "mention", "mention", "answer", "mention"], "answer_citation": 4, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4379008::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1698723::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "58348::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722403::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4261875::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2073742::easy::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "14319::easy::1", "judge": {"roles": ["answer", "mention", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "155064::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1705833::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2268833::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6454624::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1305830::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6454624::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1666339::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "147216::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6165746::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1660687::hard::1", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6491072::hard::2", "judge": {"roles": ["answer", "answer", "answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "81949::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "29990::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2089220::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1204499::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "569615::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1249364::hard::2", "judge": {"roles": ["answer", "mention", "answer", "mention", "answer", "mention", "answer", "mention", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5996489::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1779351::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "33517::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "310944::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4066277::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "239099::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6522266::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5097595::hard::1", "judge": {"roles": ["answer", "answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4674722::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1431895::hard::3", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2190574::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2583406::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5278471::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6386965::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5189670::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4280042::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5815555::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5068263::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2211064::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2121883::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2474::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4985526::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3485709::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5546992::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2771809::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3309223::hard::1", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2211064::hard::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2925803::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6515626::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2610554::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2376142::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2658183::hard::3", "judge": {"roles": ["mention", "mention", "mention", "answer"], "answer_citation": 4, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2933256::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1914727::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5922096::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6389898::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1914727::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6333467::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2064896::easy::3", "judge": {"roles": ["mention", "answer", "answer"], "answer_citation": 2, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6416078::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1211753::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2758759::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5923774::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3185624::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2998350::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4970468::easy::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1995533::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "657321::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6491072::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2334482::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1995533::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2645553::hard::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "759407::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2453984::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5940624::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4970240::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1820482::hard::2", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2901842::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5908833::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2353403::hard::1", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3376046::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1709180::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2940038::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "308789::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "222385::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2969054::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3950521::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195619::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1608927::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6386965::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1635290::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1950413::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "908494::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1942871::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722400::hard::1", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "425261::easy::1", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722399::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4200166::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6529863::hard::3", "judge": {"roles": ["answer", "mention", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5546992::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5918515::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "444180::easy::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "500387::hard::1", "judge": {"roles": ["mention", "mention", "mention", "answer"], "answer_citation": 4, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5277275::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5849339::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4948723::easy::1", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5926194::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836051::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "906564::easy::2", "judge": {"roles": ["mention", "mention", "mention", "answer"], "answer_citation": 4, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1791490::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2777708::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6457682::hard::2", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2213220::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4274535::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "800535::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "316491::hard::2", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2380062::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5089423::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1029324::easy::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "682849::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1705833::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2236245::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5780410::hard::2", "judge": {"roles": ["answer", "answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3802874::hard::2", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6320565::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1495784::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3093988::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3950521::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1296421::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "588420::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3477748::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2742951::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4926952::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5124268::hard::2", "judge": {"roles": ["answer", "mention", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4589572::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2126877::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5549107::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2969054::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2918740::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1398683::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2601624::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5124268::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4991459::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2681475::hard::3", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "234865::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3592185::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5323730::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1162024::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6259525::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "351663::easy::2", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1980848::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1970569::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2610554::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1289558::hard::3", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2935609::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "675616::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6026411::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4987163::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1369042::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6310879::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5923376::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3188790::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5925774::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5940624::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3792761::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1342774::easy::3", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2645553::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846993::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "145561::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "445032::easy::3", "judge": {"roles": ["mention", "mention", "answer", "mention", "mention"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3804084::easy::3", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2197275::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6402554::easy::1", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6273545::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3024339::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2284615::hard::2", "judge": {"roles": ["mention", "mention", "mention", "answer", "answer", "mention"], "answer_citation": 4, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4740505::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3780670::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3453821::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2085500::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "276747::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1356748::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3039072::easy::1", "judge": {"roles": ["mention", "answer", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3708093::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "191775::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6455757::hard::3", "judge": {"roles": ["answer", "mention", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1785594::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1850153::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3741545::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1813753::hard::2", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2431203::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5347073::hard::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "276747::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3391136::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1528899::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "310944::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2213220::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1134039::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1823748::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6092302::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3422185::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1509169::hard::2", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4685415::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4552267::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5592023::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4261818::easy::2", "judge": {"roles": ["answer", "mention", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2674716::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5614476::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "764851::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "47001::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5124268::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3889778::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846364::easy::2", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4166393::easy::1", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5550893::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1887736::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5958997::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "569615::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1652383::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "734190::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4672312::hard::1", "judge": {"roles": ["answer", "answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6329413::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1580098::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2003646::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1501745::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "310314::hard::1", "judge": {"roles": ["answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836122::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2858408::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "212190::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "995167::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5576971::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5097595::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "68968::easy::1", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1685273::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "980083::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "103528::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1705833::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3760609::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1820482::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5839103::hard::2", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3404796::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5221630::hard::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2638045::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5646991::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6210088::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "675616::hard::1", "judge": {"roles": ["answer", "answer", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2315083::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1950413::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5974562::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5325447::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4522740::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5918515::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "285106::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5920784::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3144557::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2674716::easy::1", "judge": {"roles": ["answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3119918::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6312474::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2153478::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3064464::hard::1", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2340704::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "145561::hard::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4830853::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2187915::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6457682::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3064464::hard::3", "judge": {"roles": ["mention", "answer", "answer", "answer", "answer", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2055647::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5917941::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "391688::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2623693::hard::2", "judge": {"roles": ["mention", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2300335::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3670956::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5773162::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1652383::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2426781::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2211064::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6453829::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3376046::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4724499::hard::2", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6515626::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2849350::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3371131::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2907983::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3647092::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3082450::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "310314::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4740505::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5593859::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3019182::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3376046::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5912799::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5262087::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2656858::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2997971::hard::3", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1608927::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5775180::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4740505::easy::1", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "351663::hard::3", "judge": {"roles": ["mention", "mention", "mention", "answer", "mention", "mention", "mention", "mention", "answer"], "answer_citation": 4, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1638077::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5342927::hard::3", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3804084::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6210088::hard::1", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3024339::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6457682::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3002426::hard::3", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "185033::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5592430::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2145986::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2020787::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2263930::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2380062::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2702620::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4436371::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3010921::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1361227::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4387664::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836051::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3821681::hard::1", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3670956::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6088731::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "349001::hard::3", "judge": {"roles": ["answer", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4010675::hard::1", "judge": {"roles": ["answer", "answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1021937::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "377726::hard::1", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3024031::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2331069::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1668447::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6311127::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1029324::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5922567::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6026411::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5347073::hard::1", "judge": {"roles": ["answer", "mention", "mention", "answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4570604::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1367376::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "764851::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "356006::hard::2", "judge": {"roles": ["mention", "answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 2, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6153218::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3211017::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5553755::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1324871::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "279943::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2089220::easy::2", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1976723::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846993::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6074424::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2907983::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5342927::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1867834::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2777708::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4321617::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1688690::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "316491::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "349001::hard::2", "judge": {"roles": ["answer", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2612246::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3126179::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "239096::hard::3", "judge": {"roles": ["answer", "answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1364849::hard::1", "judge": {"roles": ["answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6450718::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2583406::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4740505::hard::3", "judge": {"roles": ["answer", "answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "634588::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "351663::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1195587::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3775000::hard::1", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2578545::hard::3", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1060901::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2658183::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5453508::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4570604::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5711182::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5007308::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722147::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5944366::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "81949::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3082450::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "222385::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3629767::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3003917::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4076536::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2675603::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5928866::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2766800::hard::1", "judge": {"roles": ["answer", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "397209::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1756417::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2836122::easy::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1709180::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1117259::easy::1", "judge": {"roles": ["mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3082450::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3453821::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5592023::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6427649::easy::3", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5923376::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "445032::easy::2", "judge": {"roles": ["answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5646991::hard::1", "judge": {"roles": ["mention", "mention", "mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4898246::easy::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1150596::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1368387::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "68716::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "314923::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1649068::easy::3", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5578163::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4111766::easy::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2648597::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4991459::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5144161::hard::2", "judge": {"roles": ["answer", "answer", "mention", "answer", "answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2918740::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6344833::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1465497::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5785289::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1714799::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2938138::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4855356::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4589572::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3846364::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3351262::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2964325::hard::3", "judge": {"roles": ["mention", "mention", "answer", "mention", "mention", "mention"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2300335::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5815555::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1376388::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "16600::hard::2", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1829362::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3302264::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5592023::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722399::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2426781::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5360204::easy::3", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2199555::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5974562::easy::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4549803::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3760609::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5578163::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5703523::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3371131::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4904342::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4549803::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1709180::hard::1", "judge": {"roles": ["mention", "answer", "answer", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2600694::easy::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6401038::hard::2", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6344833::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2885537::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5780410::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2263930::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2997971::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3780670::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "168951::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "285106::easy::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1882504::hard::1", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4117681::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5180420::hard::1", "judge": {"roles": ["mention", "answer", "mention"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3376046::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1296421::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4026364::hard::1", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6286838::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2939610::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3553978::hard::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4256836::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "971044::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2351404::easy::3", "judge": {"roles": ["mention", "mention", "mention", "answer"], "answer_citation": 4, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6453829::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2998350::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "193165::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5951309::hard::3", "judge": {"roles": ["mention", "answer", "answer"], "answer_citation": 2, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1996803::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1673764::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3670959::hard::2", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": false, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4261875::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5652312::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1829362::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2695965::hard::2", "judge": {"roles": ["answer", "mention", "answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722147::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3290614::hard::1", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1719327::easy::3", "judge": {"roles": ["mention", "mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3351262::hard::1", "judge": {"roles": ["mention", "mention", "answer"], "answer_citation": 3, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2236245::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4117681::hard::3", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1722400::hard::2", "judge": {"roles": ["answer", "answer", "answer", "mention", "mention", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "3802874::hard::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1853187::hard::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1781921::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2070625::hard::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5634223::easy::1", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1234983::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "412158::easy::3", "judge": {"roles": ["answer", "mention", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "377726::hard::3", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5769222::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6259248::hard::3", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2536750::easy::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1787218::easy::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5693123::hard::3", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6428978::easy::1", "judge": {"roles": ["answer", "mention", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "5996489::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "312498::easy::2", "judge": {"roles": ["answer", "answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2147070::hard::2", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2281514::easy::3", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4500453::hard::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4202904::easy::1", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "6515626::hard::3", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "2227098::easy::1", "judge": {"roles": ["answer", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1495784::hard::2", "judge": {"roles": ["mention"], "answer_citation": null, "supported": null, "answer_correct": false}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "1431895::hard::2", "judge": {"roles": ["answer"], "answer_citation": 1, "supported": true, "answer_correct": true}}
+{"schema": 3, "model": "gpt-4o-mini", "instance_key": "4500149::hard::1", "judge": {"roles": ["answer", "mention", "mention"], "answer_citation": 1, "supported": true, "answer_correct": true}}
