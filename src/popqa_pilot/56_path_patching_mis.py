@@ -80,6 +80,9 @@ def select_rows(a):
 
 def run(a):
     import torch
+    # Inference only. The DLA block runs outside the no_grad contexts and multiplies by W_O
+    # (requires_grad=True), so .numpy() raised "Can't call numpy() on Tensor that requires grad".
+    torch.set_grad_enabled(False)
     _s = importlib.util.spec_from_file_location("p2", HERE / "07_phase2_decision_state.py")
     p2 = importlib.util.module_from_spec(_s)
     _s.loader.exec_module(p2)
