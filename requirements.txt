@@ -1,10 +1,17 @@
-# versions used for the Llama-3.1-8B-Instruct results
+# versions used for all results (Llama-3.1-8B-Instruct, Qwen2.5-7B-Instruct, Mistral-7B-Instruct-v0.3)
 torch==2.11.0
 transformers==5.22.2
 transformer-lens==3.9.0
 accelerate==1.13.0
 numpy==2.4.4
+scipy==1.17.1
 scikit-learn==1.8.0
 matplotlib==3.10.9
+tqdm==4.67.3
 huggingface-hub==1.33.0
 openai==3.46.0
+# ALCE evaluation (third_party/ALCE/eval.py); also run: venv/bin/python -m nltk.downloader punkt punkt_tab
+nltk==3.10.4
+rouge-score==0.1.2
+sentencepiece==0.2.3
+protobuf==7.36.2

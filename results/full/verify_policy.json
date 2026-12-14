@@ -1,0 +1,134 @@
+{
+  "5%|digit|keep": {
+    "tau": -0.2800319790840149,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 14,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 0,
+    "wrong": 77,
+    "precision": 0.987719298245614
+  },
+  "5%|digit|abstain": {
+    "tau": -0.2800319790840149,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 14,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 295,
+    "wrong": 46,
+    "precision": 0.9923012552301256
+  },
+  "5%|steer|keep": {
+    "tau": -0.2800319790840149,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 13,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 0,
+    "wrong": 76,
+    "precision": 0.9878787878787879
+  },
+  "5%|steer|abstain": {
+    "tau": -0.2800319790840149,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 13,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 295,
+    "wrong": 45,
+    "precision": 0.9924686192468619
+  },
+  "10%|digit|keep": {
+    "tau": -0.057263463735580444,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 17,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 0,
+    "wrong": 77,
+    "precision": 0.987719298245614
+  },
+  "10%|digit|abstain": {
+    "tau": -0.057263463735580444,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 17,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 618,
+    "wrong": 25,
+    "precision": 0.9955767869780608
+  },
+  "10%|steer|keep": {
+    "tau": -0.057263463735580444,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 16,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 0,
+    "wrong": 76,
+    "precision": 0.9878787878787879
+  },
+  "10%|steer|abstain": {
+    "tau": -0.057263463735580444,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 16,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 618,
+    "wrong": 24,
+    "precision": 0.9957537154989384
+  },
+  "20%|digit|keep": {
+    "tau": 0.21810045838356018,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 17,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 0,
+    "wrong": 77,
+    "precision": 0.987719298245614
+  },
+  "20%|digit|abstain": {
+    "tau": 0.21810045838356018,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 17,
+    "fixed": 1,
+    "broken": 2,
+    "abstain": 1280,
+    "wrong": 15,
+    "precision": 0.996993987975952
+  },
+  "20%|steer|keep": {
+    "tau": 0.21810045838356018,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 16,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 0,
+    "wrong": 76,
+    "precision": 0.9878787878787879
+  },
+  "20%|steer|abstain": {
+    "tau": 0.21810045838356018,
+    "theta1": 16,
+    "theta2": 0.25,
+    "switched": 16,
+    "fixed": 1,
+    "broken": 1,
+    "abstain": 1280,
+    "wrong": 14,
+    "precision": 0.9971943887775551
+  }
+}

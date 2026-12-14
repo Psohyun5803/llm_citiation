@@ -1,0 +1,29 @@
+{
+ "base": {
+  "length": 50.19620253164557,
+  "str_em": 42.389240506329116,
+  "str_hit": 16.033755274261605,
+  "citation_rec": 75.61533052039383,
+  "citation_prec": 76.71488848704038
+ },
+ "steer:STEER10:2": {
+  "length": 50.67827004219409,
+  "str_em": 42.35935302390998,
+  "str_hit": 16.033755274261605,
+  "citation_rec": 75.17505525416918,
+  "citation_prec": 76.95574643359453,
+  "n_cite_events": 1951.0,
+  "steered_frac": 1.0,
+  "digit_changed_frac": 0.07739620707329574
+ },
+ "gate:STEER6:5": {
+  "length": 50.73523206751055,
+  "str_em": 42.512306610407876,
+  "str_hit": 16.139240506329113,
+  "citation_rec": 75.58016877637131,
+  "citation_prec": 77.04716696805303,
+  "n_cite_events": 1951.0,
+  "steered_frac": 0.15633008713480268,
+  "digit_changed_frac": 0.07022039979497693
+ }
+}

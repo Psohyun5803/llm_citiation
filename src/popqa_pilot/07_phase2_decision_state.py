@@ -65,6 +65,12 @@ OUTCOMES = ["CORRECT", "MISATTRIBUTION", "FABRICATION"]
 
 
 def load_model(device: str):
+    # models TransformerLens supports architecturally but does not list by name (e.g. Mistral-7B-Instruct-v0.3):
+    # register the HF id so the config is converted from the HF config
+    import transformer_lens.loading_from_pretrained as _lp
+    if MODEL_ID not in _lp.OFFICIAL_MODEL_NAMES:
+        _lp.OFFICIAL_MODEL_NAMES.append(MODEL_ID)
+        _lp.MODEL_ALIASES[MODEL_ID] = []
     model = HookedTransformer.from_pretrained_no_processing(MODEL_ID, dtype=model_dtype(), device=device)
     model.eval()
     return model

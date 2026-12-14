@@ -1,0 +1,302 @@
+{
+  "train 1% quantile|abstain": {
+    "tau": -0.6235572695732117,
+    "flagged": 52,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 52,
+    "wrong": 71,
+    "precision": 0.9885760257441674
+  },
+  "train 1% quantile|always-switch/readout": {
+    "tau": -0.6235572695732117,
+    "flagged": 52,
+    "changed": 52,
+    "fixed": 5,
+    "broken": 7,
+    "abstain": 0,
+    "wrong": 78,
+    "precision": 0.9875538535184298
+  },
+  "train 1% quantile|always-switch/steer": {
+    "tau": -0.6235572695732117,
+    "flagged": 52,
+    "changed": 52,
+    "fixed": 5,
+    "broken": 7,
+    "abstain": 0,
+    "wrong": 78,
+    "precision": 0.9875538535184298
+  },
+  "train 1% quantile|select-best/readout": {
+    "tau": -0.6235572695732117,
+    "flagged": 52,
+    "changed": 52,
+    "fixed": 5,
+    "broken": 7,
+    "abstain": 0,
+    "wrong": 78,
+    "precision": 0.9875538535184298
+  },
+  "train 1% quantile|select-best/steer": {
+    "tau": -0.6235572695732117,
+    "flagged": 52,
+    "changed": 52,
+    "fixed": 5,
+    "broken": 7,
+    "abstain": 0,
+    "wrong": 78,
+    "precision": 0.9875538535184298
+  },
+  "train 5% quantile|abstain": {
+    "tau": -0.2800319790840149,
+    "flagged": 309,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 309,
+    "wrong": 44,
+    "precision": 0.9926149714669352
+  },
+  "train 5% quantile|always-switch/readout": {
+    "tau": -0.2800319790840149,
+    "flagged": 309,
+    "changed": 309,
+    "fixed": 27,
+    "broken": 113,
+    "abstain": 0,
+    "wrong": 162,
+    "precision": 0.974150311153662
+  },
+  "train 5% quantile|always-switch/steer": {
+    "tau": -0.2800319790840149,
+    "flagged": 309,
+    "changed": 302,
+    "fixed": 27,
+    "broken": 106,
+    "abstain": 0,
+    "wrong": 155,
+    "precision": 0.9752672730173927
+  },
+  "train 5% quantile|select-best/readout": {
+    "tau": -0.2800319790840149,
+    "flagged": 309,
+    "changed": 309,
+    "fixed": 27,
+    "broken": 113,
+    "abstain": 0,
+    "wrong": 162,
+    "precision": 0.974150311153662
+  },
+  "train 5% quantile|select-best/steer": {
+    "tau": -0.2800319790840149,
+    "flagged": 309,
+    "changed": 302,
+    "fixed": 27,
+    "broken": 106,
+    "abstain": 0,
+    "wrong": 155,
+    "precision": 0.9752672730173927
+  },
+  "train 10% quantile|abstain": {
+    "tau": -0.057263463735580444,
+    "flagged": 635,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 635,
+    "wrong": 23,
+    "precision": 0.9959161931818182
+  },
+  "train 10% quantile|always-switch/readout": {
+    "tau": -0.057263463735580444,
+    "flagged": 635,
+    "changed": 635,
+    "fixed": 44,
+    "broken": 351,
+    "abstain": 0,
+    "wrong": 383,
+    "precision": 0.93888622945588
+  },
+  "train 10% quantile|always-switch/steer": {
+    "tau": -0.057263463735580444,
+    "flagged": 635,
+    "changed": 610,
+    "fixed": 44,
+    "broken": 326,
+    "abstain": 0,
+    "wrong": 358,
+    "precision": 0.9428753789692038
+  },
+  "train 10% quantile|select-best/readout": {
+    "tau": -0.057263463735580444,
+    "flagged": 635,
+    "changed": 635,
+    "fixed": 44,
+    "broken": 351,
+    "abstain": 0,
+    "wrong": 383,
+    "precision": 0.93888622945588
+  },
+  "train 10% quantile|select-best/steer": {
+    "tau": -0.057263463735580444,
+    "flagged": 635,
+    "changed": 610,
+    "fixed": 44,
+    "broken": 326,
+    "abstain": 0,
+    "wrong": 358,
+    "precision": 0.9428753789692038
+  },
+  "train medians midpoint|abstain": {
+    "tau": 0.161,
+    "flagged": 1114,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 1114,
+    "wrong": 14,
+    "precision": 0.9972831360372598
+  },
+  "train medians midpoint|always-switch/readout": {
+    "tau": 0.161,
+    "flagged": 1114,
+    "changed": 1114,
+    "fixed": 49,
+    "broken": 760,
+    "abstain": 0,
+    "wrong": 787,
+    "precision": 0.874421573320568
+  },
+  "train medians midpoint|always-switch/steer": {
+    "tau": 0.161,
+    "flagged": 1114,
+    "changed": 1064,
+    "fixed": 49,
+    "broken": 712,
+    "abstain": 0,
+    "wrong": 739,
+    "precision": 0.8820807403861497
+  },
+  "train medians midpoint|select-best/readout": {
+    "tau": 0.161,
+    "flagged": 1114,
+    "changed": 745,
+    "fixed": 45,
+    "broken": 443,
+    "abstain": 0,
+    "wrong": 474,
+    "precision": 0.9243657252273815
+  },
+  "train medians midpoint|select-best/steer": {
+    "tau": 0.161,
+    "flagged": 1114,
+    "changed": 714,
+    "fixed": 45,
+    "broken": 413,
+    "abstain": 0,
+    "wrong": 444,
+    "precision": 0.9291527046433701
+  },
+  "train 20% quantile|abstain": {
+    "tau": 0.21810045838356018,
+    "flagged": 1297,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 1297,
+    "wrong": 13,
+    "precision": 0.99738430583501
+  },
+  "train 20% quantile|always-switch/readout": {
+    "tau": 0.21810045838356018,
+    "flagged": 1297,
+    "changed": 1297,
+    "fixed": 49,
+    "broken": 923,
+    "abstain": 0,
+    "wrong": 950,
+    "precision": 0.8484123184936971
+  },
+  "train 20% quantile|always-switch/steer": {
+    "tau": 0.21810045838356018,
+    "flagged": 1297,
+    "changed": 1238,
+    "fixed": 49,
+    "broken": 867,
+    "abstain": 0,
+    "wrong": 894,
+    "precision": 0.8573480134035424
+  },
+  "train 20% quantile|select-best/readout": {
+    "tau": 0.21810045838356018,
+    "flagged": 1297,
+    "changed": 745,
+    "fixed": 45,
+    "broken": 443,
+    "abstain": 0,
+    "wrong": 474,
+    "precision": 0.9243657252273815
+  },
+  "train 20% quantile|select-best/steer": {
+    "tau": 0.21810045838356018,
+    "flagged": 1297,
+    "changed": 714,
+    "fixed": 45,
+    "broken": 413,
+    "abstain": 0,
+    "wrong": 444,
+    "precision": 0.9291527046433701
+  },
+  "train 30% quantile|abstain": {
+    "tau": 0.37395787239074707,
+    "flagged": 1902,
+    "changed": 0,
+    "fixed": 0,
+    "broken": 0,
+    "abstain": 1902,
+    "wrong": 7,
+    "precision": 0.9983963344788087
+  },
+  "train 30% quantile|always-switch/readout": {
+    "tau": 0.37395787239074707,
+    "flagged": 1902,
+    "changed": 1902,
+    "fixed": 51,
+    "broken": 1501,
+    "abstain": 0,
+    "wrong": 1526,
+    "precision": 0.7565023137067177
+  },
+  "train 30% quantile|always-switch/steer": {
+    "tau": 0.37395787239074707,
+    "flagged": 1902,
+    "changed": 1819,
+    "fixed": 51,
+    "broken": 1423,
+    "abstain": 0,
+    "wrong": 1448,
+    "precision": 0.7689484601882879
+  },
+  "train 30% quantile|select-best/readout": {
+    "tau": 0.37395787239074707,
+    "flagged": 1902,
+    "changed": 745,
+    "fixed": 45,
+    "broken": 443,
+    "abstain": 0,
+    "wrong": 474,
+    "precision": 0.9243657252273815
+  },
+  "train 30% quantile|select-best/steer": {
+    "tau": 0.37395787239074707,
+    "flagged": 1902,
+    "changed": 714,
+    "fixed": 45,
+    "broken": 413,
+    "abstain": 0,
+    "wrong": 444,
+    "precision": 0.9291527046433701
+  }
+}
