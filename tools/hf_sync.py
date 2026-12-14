@@ -8,7 +8,7 @@ residual-stream dumps from the v3 stage, regenerable and not used by v4).
   venv/bin/python tools/hf_sync.py upload   --repo <user>/llm-citation-artifacts [--with-internals]
   venv/bin/python tools/hf_sync.py download --repo <user>/llm-citation-artifacts   # on the new server, after git clone
 
-Log in first with `huggingface-cli login` (the token is stored by the HF CLI, never by this script).
+Token: HF_WRITE_TOKEN from ./.env if present (read in-process, never printed), else the `huggingface-cli login` token.
 The repo is created as a PRIVATE dataset repo. Upload/download are resumable (rerun the same command).
 """
 import argparse
@@ -17,8 +17,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "hf_manifest.tsv"
-EXCLUDE_PREFIX = ("venv/", ".env", ".venv/")
+EXCLUDE_PREFIX = ("venv/", ".env", ".venv/", ".cache/", "logs_hf_upload.txt")
 INTERNALS = ("results/full/internals_train/", "results/full/internals_test/")
+
+
+def env_token():
+    p = ROOT / ".env"
+    if p.exists():
+        for line in open(p):
+            if "=" in line:
+                n, v = line.split("=", 1)
+                if n.strip().removeprefix("export ").strip() == "HF_WRITE_TOKEN":
+                    return v.strip().strip('"').strip("'")
+    return None
 
 
 def files(with_internals):
@@ -62,13 +73,14 @@ def main():
     from huggingface_hub import HfApi, snapshot_download
     if a.cmd == "upload":
         fs = manifest(a.with_internals)
-        api = HfApi()
+        api = HfApi(token=env_token())
         api.create_repo(a.repo, repo_type="dataset", private=True, exist_ok=True)
         api.upload_large_folder(repo_id=a.repo, repo_type="dataset", folder_path=str(ROOT),
                                 allow_patterns=fs + ["hf_manifest.tsv"], num_workers=a.workers)
         print("uploaded", len(fs), "files to", a.repo)
     else:
-        snapshot_download(repo_id=a.repo, repo_type="dataset", local_dir=str(ROOT), max_workers=a.workers)
+        snapshot_download(repo_id=a.repo, repo_type="dataset", local_dir=str(ROOT), max_workers=a.workers,
+                          token=env_token())
         # check against the manifest that came with git
         miss = [l.split("\t")[0] for l in open(MANIFEST).read().splitlines()[1:]
                 if not (ROOT / l.split("\t")[0]).is_file()]
