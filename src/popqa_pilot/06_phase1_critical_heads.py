@@ -63,7 +63,9 @@ CITATION_RE = re.compile(r"\[(\d+)\]")
 
 
 def load_model(model_id: str, device: str):
-    model = HookedTransformer.from_pretrained_no_processing(model_id, dtype=torch.float16, device=device)
+    # fp16 for Llama (as in the Llama results), bf16 for Qwen (fp16 overflows); CITE_DTYPE overrides
+    name = os.environ.get("CITE_DTYPE") or ("bfloat16" if "qwen" in model_id.lower() else "float16")
+    model = HookedTransformer.from_pretrained_no_processing(model_id, dtype=getattr(torch, name), device=device)
     model.eval()
     return model
 
@@ -125,6 +127,10 @@ def build_instance(tokenizer, row):
         tok_start = next(i for i, (s, e) in enumerate(prompt_offsets) if s <= start_char < e)
         tok_end = next((i for i, (s, e) in enumerate(prompt_offsets) if s >= end_char), len(prompt_enc["input_ids"]))
         spans[k] = (tok_start, tok_end)
+    # boundary token shared by two spans (e.g. "  [") belongs to the next source only (it carries "[k]")
+    for k in (1, 2):
+        if spans[k][1] > spans[k + 1][0]:
+            spans[k] = (spans[k][0], spans[k + 1][0])
 
     return {
         "ids": ids,
@@ -170,6 +176,8 @@ def main() -> None:
     ap.add_argument("--top-k", type=int, default=15)
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--batch-size", type=int, default=0,
+                    help="forward-pass chunk size (0 = whole sample at once; use e.g. 8 on a 24GB GPU)")
     args = ap.parse_args()
 
     print("Loading model...")
@@ -208,11 +216,28 @@ def main() -> None:
     # caching all 32 layers simultaneously OOMs at this batch size.
     print("Running clean forward pass (streaming attention extraction)...")
     attn_pdi = np.zeros((len(instances), n_layers, n_heads, 3))
+    N = len(instances)
+    bs = args.batch_size or N
+    chunks = [(s, min(s + bs, N)) for s in range(0, N, bs)]
+    chunk_off = {"start": 0}  # offset of the current chunk, read by the attention hook
+
+    def logits_at_target(fwd_hooks):
+        """Run the sample in chunks; return logits at each instance's target_pos, [N, vocab]."""
+        outs = []
+        for s, e in chunks:
+            chunk_off["start"] = s
+            with torch.no_grad():
+                lg = model.run_with_hooks(tokens[s:e], attention_mask=attn_mask[s:e], fwd_hooks=fwd_hooks)
+            outs.append(lg[torch.arange(e - s, device=lg.device), target_pos[s:e]])
+            del lg
+        return torch.cat(outs)
 
     def make_attn_extract_hook(layer_idx):
         def hook(pattern, hook):
-            for i, inst in enumerate(instances):
-                row_attn = pattern[i, :, inst["target_pos"], :]  # [n_heads, seq_k]
+            for j in range(pattern.shape[0]):
+                i = chunk_off["start"] + j
+                inst = instances[i]
+                row_attn = pattern[j, :, inst["target_pos"], :]  # [n_heads, seq_k]
                 for k in (1, 2, 3):
                     s, e = inst["spans"][k]
                     attn_pdi[i, layer_idx, :, k - 1] = row_attn[:, s:e].sum(dim=-1).float().cpu().numpy()
@@ -221,13 +246,10 @@ def main() -> None:
         return hook
 
     attn_hooks = [(f"blocks.{l}.attn.hook_pattern", make_attn_extract_hook(l)) for l in range(n_layers)]
-    with torch.no_grad():
-        clean_logits = model.run_with_hooks(tokens, attention_mask=attn_mask, fwd_hooks=attn_hooks)
-    clean_logits_at_pos = clean_logits[batch_idx, target_pos]  # [N, vocab]
+    clean_logits_at_pos = logits_at_target(attn_hooks)  # [N, vocab]
     baseline_probs = np.stack(
         [restricted_softmax(clean_logits_at_pos[i], digit_ids) for i in range(len(instances))]
     )  # [N, 3]
-    del clean_logits
 
     # --- zero-ablation sweep ---
     print(f"Running {n_layers}x{n_heads} zero-ablation sweep...")
@@ -242,19 +264,13 @@ def main() -> None:
 
     for l in range(n_layers):
         for h in range(n_heads):
-            with torch.no_grad():
-                ablated_logits = model.run_with_hooks(
-                    tokens,
-                    attention_mask=attn_mask,
-                    fwd_hooks=[(f"blocks.{l}.attn.hook_z", make_hook(h))],
-                )
-            logits_at_pos = ablated_logits[batch_idx, target_pos]
+            logits_at_pos = logits_at_target([(f"blocks.{l}.attn.hook_z", make_hook(h))])
             ablated_probs = np.stack(
                 [restricted_softmax(logits_at_pos[i], digit_ids) for i in range(len(instances))]
             )
             tvs = [tv_distance(baseline_probs[i], ablated_probs[i]) for i in range(len(instances))]
             tv_grid[l, h] = float(np.mean(tvs))
-            del ablated_logits
+            del logits_at_pos
         print(f"  layer {l+1}/{n_layers} done, row mean TV={tv_grid[l].mean():.4f} max={tv_grid[l].max():.4f}")
 
     # --- identify critical heads ---

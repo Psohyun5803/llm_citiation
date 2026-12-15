@@ -1,0 +1,48 @@
+{
+ "base": {
+  "n_statements": 2095,
+  "COMBINE": 0.03389021479713604,
+  "FAB": 0.06730310262529833,
+  "MIS": 0.0486873508353222,
+  "NOCITE": 0.0954653937947494,
+  "NOCITE_supportable": 0.06825775656324583,
+  "NOCITE_unsupported": 0.02720763723150358,
+  "OK": 0.754653937947494,
+  "mis_diag": {}
+ },
+ "steer:STEER10:2": {
+  "n_statements": 2116,
+  "COMBINE": 0.03497164461247637,
+  "FAB": 0.06805293005671077,
+  "MIS": 0.05103969754253308,
+  "NOCITE": 0.0945179584120983,
+  "NOCITE_supportable": 0.0661625708884688,
+  "NOCITE_unsupported": 0.02835538752362949,
+  "OK": 0.7514177693761814,
+  "mis_diag": {
+   "aligned": 82,
+   "base_digit_in_good": 15,
+   "reader_target_in_good": 4,
+   "detector_flag": 20,
+   "flag_and_target_good": 2
+  }
+ },
+ "gate:STEER6:5": {
+  "n_statements": 2114,
+  "COMBINE": 0.035477767265846734,
+  "FAB": 0.06669820245979187,
+  "MIS": 0.04966887417218543,
+  "NOCITE": 0.09413434247871334,
+  "NOCITE_supportable": 0.06717123935666983,
+  "NOCITE_unsupported": 0.02696310312204352,
+  "OK": 0.7540208136234626,
+  "mis_diag": {
+   "aligned": 82,
+   "base_digit_in_good": 12,
+   "reader_target_in_good": 7,
+   "detector_flag": 20,
+   "flag_and_target_good": 1
+  }
+ },
+ "base_ok_detector": {}
+}

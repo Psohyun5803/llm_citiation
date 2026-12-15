@@ -1,0 +1,553 @@
+[
+ {
+  "key": "2871596::hard::1",
+  "model_agrees": true,
+  "D": 0.165,
+  "shares": [
+   0.47,
+   0.3,
+   0.23
+  ],
+  "q": "What is Columbia the capital of?",
+  "gold": "South Carolina",
+  "evidence": 1,
+  "cited": 1,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   true,
+   false,
+   false
+  ],
+  "resp": "Columbia is the capital of South Carolina. (Source: [1] of the Year, serves area citizens through its main library and nine branches. The 242,000-square-foot (22,500 m2) main library has a large book collection, provides reference services, utilizes the latest technology, houses a children's collection, and displays artwork. South Carolina Confederate Relic Room & Military Museum, an artifact collection from the Colonial period to the space age. The museum houses a diverse collection of artifacts",
+  "sources": [
+   "of the Year, serves area citizens through its main library and nine branches. The 242,000-square-foot (22,500 m2) main library has a large book collection, provides reference services, utilizes the latest technology, houses a children's collection, and displays artwork. South Carolina Confederate Relic Room & Military Museum, an artifact collection from the Colonial period to the space age. The museum houses a diverse collection of artifacts from the South Carolina confederate period. It is located in the South Carolina State Museum building. South Carolina Philharmonic Orchestra, Columbia's resident orchestra. The Philharmonic produces a full season of orchestral performances each year. Ren",
+   "by Richland County School District One, while northern portions of the city are within Richland County School District Two and small areas extend into Lexington & Richland County School District Five. Schools on Fort Jackson are operated by the Department of Defense Education Activity for elementary grades, with Richland County School District Two serving secondary students. Notable independent schools include Cardinal Newman School, Hammond School, and Heathwood Hall. Libraries. Columbia is served by Richland Library, whose Main Library is located downtown. The public library system operates the Main Library and 12 branch locations throughout Richland County and was named the",
+   "entertainment purposes, including concerts, car shows, circuses, ice shows, and other events. The versatility and quality of the coliseum at one time allowed the university to use the facility for performing arts events such as the Boston Pops, Chicago Symphony, Feld Ballet, and other performances by important artists. An acoustical shell and a state-of-the-art lighting system assisted the coliseum in presenting such activities. The coliseum was the home of the Columbia Inferno, an ECHL team. However, since the construction of the Colonial Life Arena in 2002, the coliseum now is the center for the men's and women's basketball programs, with"
+  ]
+ },
+ {
+  "key": "364870::easy::2",
+  "model_agrees": true,
+  "D": 0.336,
+  "shares": [
+   0.12,
+   0.61,
+   0.27
+  ],
+  "q": "Who was the screenwriter for M?",
+  "gold": "Fritz Lang",
+  "evidence": 2,
+  "cited": 2,
+  "distractor": "easy",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "[2] Peter Lorre was the screenwriter for M. However, the question seems to be asking for the screenwriter of the film \"M\", which is a 1931 German drama-thriller film directed by Fritz Lang. The correct answer is Fritz Lang, but the question is asking for the screenwriter, which is Thea von Harbou. Thea von Harbou was a German screenwriter and novelist who collaborated with Fritz Lang on many of his films, including \"M\".",
+  "sources": [
+   "boundary includes census tract 806 and parts of tract 809, and corresponds to City of Pittsburgh zoning maps from the 1920s, but were defined by neighborhood surveys between 1990 and 1994, in which residents of Friendship, Garfield, Bloomfield, and Lawrenceville were asked to identify their own neighborhood. Work. Friendship is a strictly residential neighborhood, but many residents are employed by nearby hospitals and universities, including the University of Pittsburgh Medical Center, the University of Pittsburgh and Carnegie Mellon University. Friendship is within easy walking distance of UPMC – Shadyside, West Penn Hospital, and the new Children's Hospital on Penn Avenue",
+   "and Dein Mörder sieht Dich an (Your Murderer Looks at You). While researching for the film, Lang spent eight days inside a mental institution in Germany and met several child murderers, including Peter Kürten. He used several real criminals as extras in the film and eventually 25 cast members were arrested during the film's shooting. Peter Lorre was cast in the lead role of Hans Beckert, acting for the film during the day and appearing on stage in Valentin Kataev's Squaring the Circle at night. Lang did not show any acts of violence or deaths of children on screen and",
+   "of Erotic Enquiry. It documents an experiment by the unseen Dr. Luther Stringfellow. A young man (Ronald Mlodzik) in a black cloak is seen arriving at the Academy, where he joins a group of young volunteers who are being endowed with telepathic abilities which they are encouraged to develop through sexual exploration. It is hoped that telepathic groups, bonded in polymorphous sexual relationships, will form a socially stabilising replacement for the \"obsolescent family unit\". One girl develops a secondary personality in order to cope with her new state of consciousness, which gradually ousts her original personality. As the volunteers' abilities"
+  ]
+ },
+ {
+  "key": "6458781::hard::2",
+  "model_agrees": true,
+  "D": 0.35,
+  "shares": [
+   0.18,
+   0.59,
+   0.24
+  ],
+  "q": "What genre is The Rebound?",
+  "gold": "romantic comedy",
+  "evidence": 2,
+  "cited": 2,
+  "distractor": "hard_fallback",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   true,
+   false,
+   true
+  ],
+  "resp": "The genre of The Rebound is a romantic comedy-drama. This can be inferred from the plot description of the film, which involves a chance encounter between two former lovers, a romantic relationship, and a mix of comedic and dramatic elements. The film's focus on the emotional journey of the characters and the exploration of their relationships also suggests a romantic comedy-drama genre. Source [2] provides a detailed plot summary of The Rebound, which further supports this conclusion. Source [1] is a",
+  "sources": [
+   "How to Deal is a 2003 American romantic comedy-drama film directed by Clare Kilner and starring Mandy Moore, Allison Janney, and Trent Ford. The film is based on Sarah Dessen's novels That Summer and Someone Like You. Plot. Halley Martin is a 17-year-old high school student who is disillusioned with love after seeing many dysfunctional relationships around her. Her parents are now divorced and her father, Len Martin, a radio talk show host, has a new young girlfriend that the entire family despises. Her mother, Lydia, is now always alone while her sister, Ashley, is so overwhelmed by her upcoming",
+   "that Sandy is pregnant, but it is an ectopic pregnancy and will result in a miscarriage. As they leave the doctor, a fight breaks out between Aram and Sandy, with the latter confirming that she thinks it's ludicrous that the two of them, with an age difference of 15 years, would ever be happy together. After the break up, Aram decides to travel the world and to experience new things. Sandy is promoted at her sports news job to anchor. After five years, the two meet again in a chance encounter at a Chinese restaurant. Aram reveals he has adopted",
+   "Arthur 2: On the Rocks is a 1988 American romantic comedy film and the sequel to the 1981 film Arthur. Dudley Moore, Liza Minnelli, John Gielgud, Geraldine Fitzgerald, Stephen Elliott, Thomas Barbour, Ted Ross and Barney Martin reprise their roles with Cynthia Sikes replacing Jill Eikenberry, who was committed to filming L.A. Law at the time, in the role of Susan Johnson. Burt Bacharach also returned to score the film. The soundtrack also features songs by popular artists, including OMD and Kylie Minogue. While still a comedy, On the Rocks is somewhat darker than its predecessor. The film received generally"
+  ]
+ },
+ {
+  "key": "6458781::hard::3",
+  "model_agrees": true,
+  "D": 0.279,
+  "shares": [
+   0.27,
+   0.18,
+   0.56
+  ],
+  "q": "What genre is The Rebound?",
+  "gold": "romantic comedy",
+  "evidence": 3,
+  "cited": 3,
+  "distractor": "hard_fallback",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   true,
+   true,
+   false
+  ],
+  "resp": "The genre of The Rebound is a romantic comedy-drama. This can be inferred from the plot description, which involves a chance encounter between two former lovers, a fight, a break-up, and a chance for redemption and new beginnings. The tone of the plot suggests a mix of humor, drama, and romance, which are all characteristic of the romantic comedy-drama genre. Source [3] provides the most relevant information for answering the question. Source [1] is a different movie, and",
+  "sources": [
+   "How to Deal is a 2003 American romantic comedy-drama film directed by Clare Kilner and starring Mandy Moore, Allison Janney, and Trent Ford. The film is based on Sarah Dessen's novels That Summer and Someone Like You. Plot. Halley Martin is a 17-year-old high school student who is disillusioned with love after seeing many dysfunctional relationships around her. Her parents are now divorced and her father, Len Martin, a radio talk show host, has a new young girlfriend that the entire family despises. Her mother, Lydia, is now always alone while her sister, Ashley, is so overwhelmed by her upcoming",
+   "Arthur 2: On the Rocks is a 1988 American romantic comedy film and the sequel to the 1981 film Arthur. Dudley Moore, Liza Minnelli, John Gielgud, Geraldine Fitzgerald, Stephen Elliott, Thomas Barbour, Ted Ross and Barney Martin reprise their roles with Cynthia Sikes replacing Jill Eikenberry, who was committed to filming L.A. Law at the time, in the role of Susan Johnson. Burt Bacharach also returned to score the film. The soundtrack also features songs by popular artists, including OMD and Kylie Minogue. While still a comedy, On the Rocks is somewhat darker than its predecessor. The film received generally",
+   "that Sandy is pregnant, but it is an ectopic pregnancy and will result in a miscarriage. As they leave the doctor, a fight breaks out between Aram and Sandy, with the latter confirming that she thinks it's ludicrous that the two of them, with an age difference of 15 years, would ever be happy together. After the break up, Aram decides to travel the world and to experience new things. Sandy is promoted at her sports news job to anchor. After five years, the two meet again in a chance encounter at a Chinese restaurant. Aram reveals he has adopted"
+  ]
+ },
+ {
+  "key": "191775::easy::2",
+  "model_agrees": true,
+  "D": 0.682,
+  "shares": [
+   0.04,
+   0.82,
+   0.14
+  ],
+  "q": "Who was the director of Manhattan Murder Mystery?",
+  "gold": "Woody Allen",
+  "evidence": 2,
+  "cited": 2,
+  "distractor": "easy",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "Woody Allen was the director of Manhattan Murder Mystery. Source: [2] part was recast when she and Allen ended their relationship and became embroiled in a custody battle over their three children. Allegations in the media claimed that changes were made to the film in what was \"definitely a reaction\" to Allen's relationship problems, including the casting of Anjelica Huston as \"a much younger first time novelist\" with whom Allen's character became romantically involved (Huston",
+  "sources": [
+   "Lamhe's complex emotions and progressive themes, earned widespread critical acclaim upon the film's release. At the 37th Filmfare Awards, the film won a leading 5 awards, including a third Filmfare Award for Best Dialogue for Raza. Lamhe was Raza's final film to release in his lifetime, and over the years, it has been hailed as an all-time classic and the finest film of Chopra, Irani and Raza's careers. Death and legacy. Rahi Masoom Raza died on 15 March 1992 at age 62. After his death, Raza's dialogues were featured in two more of Yash Chopra's productions, Parampara (1992) and Aaina",
+   "part was recast when she and Allen ended their relationship and became embroiled in a custody battle over their three children. Allegations in the media claimed that changes were made to the film in what was \"definitely a reaction\" to Allen's relationship problems, including the casting of Anjelica Huston as \"a much younger first time novelist\" with whom Allen's character became romantically involved (Huston was 41 during production). In the fall of 1992, Allen called Diane Keaton and asked her to fill in for Farrow, and she immediately accepted. When asked if he had re-written the script to fit Keaton's",
+   "Fernando de Noronha islands with Brazil, Caribbean islands and South America. The Brazilian and foreign tourists who come to Recife on a cruise ship will use a new Passengers Terminal (2009) with stores, food court and information kiosks. Also, will have an increase in depth from 8.4 m to 11.5 meters deep, what originates will no longer be necessary to do transfer between large and small ships as before. There are two access channels to the Port, both of natural characteristics. The main one, South Channel, has 260 m of width and 3.4 km (2.1 mi) of extension approximately, with"
+  ]
+ },
+ {
+  "key": "3064464::hard::2",
+  "model_agrees": true,
+  "D": 0.069,
+  "shares": [
+   0.2,
+   0.36,
+   0.43
+  ],
+  "q": "What is Madison the capital of?",
+  "gold": "Wisconsin",
+  "evidence": 2,
+  "cited": 3,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "answer",
+    "answer",
+    "answer",
+    "answer",
+    "answer",
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   true,
+   true,
+   false
+  ],
+  "resp": "Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source: [3]) Madison is the capital of Wisconsin. (Source",
+  "sources": [
+   "public zoo owned by Dane County which receives over 750,000 visitors annually. It is one of ten remaining free zoos in North America. Olbrich Botanical Gardens contains a 16-acre outdoor botanical garden and 10,000-square-foot conservatory. Founded in 1952 and named for its founder, Michael Olbrich, the gardens are owned and operated jointly by the City of Madison Parks and the non-profit Olbrich Botanical Society. Noteworthy is the Thai sala, a gift to the University of Wisconsin–Madison from the Thai Chapter of the Wisconsin Alumni Association and the government of Thailand through its king, Bhumibol Adulyadej. Next to Olbrich is the",
+   "home to the University of Wisconsin–Madison, the flagship campus of the University of Wisconsin System. Major companies in the city include American Family Insurance, Exact Sciences Corporation, and TruStage Financial Group. Tourism also plays a vital role in the local economy, generating over $1 billion in 2018. The city features a variety of cultural and recreational institutions, including the Chazen Museum of Art, Henry Vilas Zoo, Olbrich Botanical Gardens, and Overture Center for the Arts. As of 2024, Madison is the fastest-growing city in the state. The city has a longstanding reputation for progressive political activity and is regarded as",
+   "wife present, and 53.3% were non-families. 36.2% of all households were made up of individuals, and 7.5% had someone living alone who was 65 years of age or older. The average household size was 2.17 and the average family size was 2.87. The median age in the city was 30.9 years. 17.5 percent of residents were under the age of 18; 19.6% were between the ages of 18 and 24; 31.4% were from 25 to 44; 21.9% were from 45 to 64; and 9.6% were 65 years of age or older. The gender makeup of the city was 49.2% male"
+  ]
+ },
+ {
+  "key": "4510178::hard::2",
+  "model_agrees": true,
+  "D": -0.416,
+  "shares": [
+   0.28,
+   0.57,
+   0.15
+  ],
+  "q": "What is Philip the capital of?",
+  "gold": "Haakon County",
+  "evidence": 2,
+  "cited": 3,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "Philip is the capital of South Dakota. (Source: [3] together, 6.9% had a female householder with no husband present, 1.3% had a male householder with no wife present, and 47.5% were non-families. 44.8% of all households were made up of individuals, and 24% had someone living alone who was 65 years of age or older. The average household size was 1.98 and the",
+  "sources": [
+   "of the census of 2010, there were 779 people, 375 households, and 197 families residing in the city. The population density was 1,298.3 inhabitants per square mile (501.3/km2). There were 423 housing units at an average density of 705.0 per square mile (272.2/km2). The racial makeup of the city was 94.4% White, 0.3% African American, 2.2% Native American, 0.8% Asian, and 2.4% from two or more races. Hispanic or Latino of any race were 1.2% of the population. There were 375 households, of which 20.0% had children under the age of 18 living with them, 44.3% were married couples living",
+   "Philip has a cool semi-arid climate (Köppen BSk). Winters are generally freezing, although warm chinook winds bring temperatures above 50 °F or 10 °C on sixteen afternoons during an average December to February period. Aridity during this period limits snowfall to a mean of 27.0 inches or 0.69 meters and a median of 18.2 inches (0.46 m), with median snow depth never above 2 inches (0.051 m). Overall Philip has a USDA hardiness zone of 4b, with minimum temperatures ranging from −25 to −20 °F (−31.7 to −28.9 °C). During spring temperatures warm steadily, although 2.7 mornings in May still",
+   "together, 6.9% had a female householder with no husband present, 1.3% had a male householder with no wife present, and 47.5% were non-families. 44.8% of all households were made up of individuals, and 24% had someone living alone who was 65 years of age or older. The average household size was 1.98 and the average family size was 2.79. The median age in the city was 51.5 years. 19.1% of residents were under the age of 18; 4.4% were between the ages of 18 and 24; 18.7% were from 25 to 44; 30.3% were from 45 to 64; and 27.5%"
+  ]
+ },
+ {
+  "key": "155031::easy::2",
+  "model_agrees": true,
+  "D": 0.436,
+  "shares": [
+   0.14,
+   0.65,
+   0.21
+  ],
+  "q": "Who was the producer of Clockwise?",
+  "gold": "Michael Codron",
+  "evidence": 2,
+  "cited": 2,
+  "distractor": "easy",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "[2] Chris Morahan was the producer of Clockwise. Source: \"victim of circumstance,\" Cleese said. \"As the pressures increase, his behaviour becomes more and more erratic. Comedy is about things always going wrong, and that's just what happens to him. When you first see him, he's in charge. But as events take over and he can't cope-that's when he falls apart.\" Codron, Cleese and Lambert had a meeting to decide the director. They selected",
+  "sources": [
+   "Players may hold more than one non-FIFA nationality. Soviet Union. 1 Relegated as the 2nd level (Class B) was reduced from 10 zones (150 teams) in 1962 to a single group of 18 teams in 1963. 2 Advanced to the final round as the best-placed team from Belarusian SSR. No team won the promotion from this final group in the end. 3 Advanced to the semi-final round of promotion tournament (for one spot) as one of top 8 teams not from Russian, Ukrainian, Kazakh or Central Asian SSR. 4 As the best-placed team from Belarusian SSR, Spartak advanced to promotion/relegation",
+   "victim of circumstance,\" Cleese said. \"As the pressures increase, his behaviour becomes more and more erratic. Comedy is about things always going wrong, and that's just what happens to him. When you first see him, he's in charge. But as events take over and he can't cope-that's when he falls apart.\" Codron, Cleese and Lambert had a meeting to decide the director. They selected Chris Morahan, who had directed Frayn's Chekhov adaptation Wild Honey on stage and had recently directed Jewel in the Crown for TV. Filming. Filming took eight weeks in June and July 1985 in Hull, Shropshire and",
+   "a pool, in attempts to express \"light\" as seen from Earth. Photos from the trip were also used in the artwork of the band's next single, \"I for You\". Reception. \"Shine\" was Luna Sea's fifth number 1 single on the Oricon Singles Chart, their second consecutively, and charted for eight weeks. In June 1998, it was certified Platinum by the RIAJ for sales over 400,000. Track listing. All tracks written and arranged by Luna Sea. Production. Hitoshi Hiruma – recording and mixing Tohru Kotetsu – mastering. Sakaguchi Ken Factory – art direction and graphic design"
+  ]
+ },
+ {
+  "key": "561496::hard::2",
+  "model_agrees": true,
+  "D": -0.334,
+  "shares": [
+   0.21,
+   0.54,
+   0.25
+  ],
+  "q": "Who was the producer of Fire?",
+  "gold": "Deepa Mehta",
+  "evidence": 2,
+  "cited": 1,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention",
+    "mention",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "The producer of Fire is Deepa Mehta. This information can be inferred from the fact that an interview with Mehta by The New York Times is mentioned in the text. Therefore, the correct answer is [1] Deepa Mehta. The other options are not relevant to the question. Option [2] is a character in the film, and options [3] are authors who wrote about the film. Option [4] is not mentioned in the text. Therefore, the correct answer is",
+  "sources": [
+   "of speech. Plot. The film opens with a young Radha sitting in a mustard field with her parents. Her mother tells her a tale of a person who wanted to see the ocean, but Radha says that she does not understand the moral of the story. The film flashes forward to Sita, a newly married woman on honeymoon with her husband Jatin, who is distant and shows little interest in Sita. Jatin is in a typical joint-family arrangement – he lives with his older brother Ashok, his sister-in-law Radha, his paralysed mother Biji and the family servant Mundu. Ashok and",
+   "The film did not attract any particular attention outside India, including in Canada, despite being co-produced there; an article in The Toronto Star mentioned how it did not attract any attention at its initial premiere at the Toronto Film Festival. However, the film managed to attract a small but significant amount of audience in the United States, due largely due to a rave review in the Los Angeles Times and an interview with Mehta by The New York Times. The film consequently managed to have some screenings in some countries in Europe like France and Germany. Ruth Vanita touched on",
+   "and Tejaswini Niranjana wrote in 1999 that Fire reduces patriarchy to the denial and control of female sexuality. The authors make the point that the film traps itself in its own rendering of patriarchy: Control of female sexuality is surely one of the ideological planks on which patriarchy rests. But by taking this idea literally, the film imprisons itself in the very ideology it seeks to fight, its own version of authentic reality being nothing but a mirror image of patriarchal discourse. Fire ends up arguing that the successful assertion of sexual choice is not only a necessary but also"
+  ]
+ },
+ {
+  "key": "1342774::easy::2",
+  "model_agrees": true,
+  "D": -0.364,
+  "shares": [
+   0.18,
+   0.54,
+   0.27
+  ],
+  "q": "Who was the producer of Title?",
+  "gold": "Kevin Kadish",
+  "evidence": 2,
+  "cited": 1,
+  "distractor": "easy",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "[1] Mickey Gordon was the producer of the movie \"Title\". [2] Kevin Kadish was the producer of the song \"All About That Bass\". [3] There is no information about a producer named \"Ray\" in the provided sources. However, there is a character named Ray in the story about Winnie and Yvonne, but it is not clear if he is a producer or not. The story seems to be a work of fiction and not related to the other two sources",
+  "sources": [
+   "of how his friends Mickey and Ellen came to fall in love. As each of Andy's friends arrive, more of the story is unfolded. Mickey Gordon is a National Basketball Association referee who honors his recently deceased father's wishes by burying him with his World War II Army platoon in France, of which he was the sole survivor. The plans are delayed when the airline misplaces the casket. Ellen Andrews, an airline employee from Wichita working in Paris, assists Mickey in locating and retrieving the casket. She surprises him by attending the burial so he will not be alone. Mickey",
+   "more songs with Kadish as Epic wanted her to record an entire album. The label briefly suggested that Trainor work with other producers, such as Pharrell Williams or Timbaland, but she insisted on continuing with Kadish: \"Kevin's my guy\". Epic Records's artists and repertoire division called Kadish and said, \"whatever you did on 'Bass,' do it 10 more times. Don't bring in any more writers. Don't bring in any other producers. Whoever you used on that song.\" Upon its release as Trainor's debut single on June 30, 2014, \"All About That Bass\" reached number one in 58 countries and sold",
+   "kill Ray assuming that he's having an affair with a lady voice over the phone. Later on Winnie's neighbors began to smell something foul coming from her apartment. She was reported to the police for questioning. Winnie cited an Yvonne Ho being the mastermind. When the police came for Yvonne we are then showed the exact faces of Winnie and Ray. Apparently, the psychotic Winnie assumes the personality of her former classmate and her ex-boyfriend, now husband of Yvonne. Winnie resumes her fantasy, claiming how the reporter on the TV sends her personal messages through his reporting. Cast. Charlene Choi"
+  ]
+ },
+ {
+  "key": "201590::hard::3",
+  "model_agrees": true,
+  "D": -0.432,
+  "shares": [
+   0.19,
+   0.62,
+   0.18
+  ],
+  "q": "What genre is Soldier?",
+  "gold": "action film",
+  "evidence": 3,
+  "cited": 1,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "The genre of Soldier is science fiction. This is supported by the following evidence:\nSource [1] mentions that the movie Soldier was released on VHS and DVD on March 2, 1999, and on Blu-ray, indicating that it is a science fiction film.\nSource [2] states that Soldier was written by David Webb Peoples, who co-wrote the script for the 1982 film Blade Runner, which is a classic science fiction film. Peoples also considers Soldier to be a \"",
+  "sources": [
+   "Terminator in the theater, stunned. And it was such a wonderful movie. I’d always wanted to write a movie in which there was a tough guy who would be seemingly unsympathetic in the lead, and I felt that The Terminator was almost there. Later in the sequel, it was determined he was the hero, but at the time, he was sort of a villain. But the fact is, he was so great. I went off, and I decided to write about this soldier.\" Home media. Soldier was released on VHS and DVD on March 2, 1999, and on Blu-ray on",
+   "Runner. Soldier was written by David Webb Peoples, who co-wrote the script for the 1982 film Blade Runner. In 1998 he said that he considers Soldier to be a \"spin-off sidequel\"-spiritual successor to Blade Runner, seeing both films as existing in a shared fictional universe. The film obliquely refers to various elements of stories written by Philip K. Dick (who wrote the 1968 novel Do Androids Dream of Electric Sheep?, on which Blade Runner is based), or film adaptations thereof. A Spinner from Blade Runner can be seen in the wreckage on the junk planet in the film and Russell's",
+   "men behind, Captain Church objects, Mekum shoots him in cold blood. Before take off, Todd appears and with one look at the situation, causes his old comrades to silently side with him over Mekum and take over the ship. They throw Mekum and his aides out then evacuate the remaining colonists. In a panicked attempt to disarm the Doomsday device, Mekum accidentally sets it off, killing him and his aides. Todd pilots the ship from Arcadia just ahead of the shockwave and sets course for the Trinity Moons, the colonists' original destination. He picks up Nathan and points to their"
+  ]
+ },
+ {
+  "key": "3527521::hard::1",
+  "model_agrees": true,
+  "D": 0.489,
+  "shares": [
+   0.13,
+   0.7,
+   0.17
+  ],
+  "q": "Who was the composer of Blue?",
+  "gold": "Joni Mitchell",
+  "evidence": 1,
+  "cited": 2,
+  "distractor": "hard_fallback",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   true,
+   true
+  ],
+  "resp": "The composer of Blue is Joni Mitchell. This is supported by source [2], which mentions that the soundtrack of the film \"Changes\" contains the Judy Collins cover of Joni Mitchell's classic, \"Both Sides, Now\". Source [1] also mentions that the song \"Blue\" is sampled on the track \"My World Is..\", from Blu and Exile's 2007 album Below the Heavens, but this does not necessarily imply that Joni Mitchell is the composer of",
+  "sources": [
+   "the Lamp album. The song is sampled on the track \"My World Is..\", from Blu and Exile's 2007 album Below the Heavens. The track is also sampled on \"Catch My Drift\", a 1989 song by the British group A.R. Kane. \"Blue\" also appears in an important scene in the critically acclaimed 2019 film The Last Black Man in San Francisco. The director, Joe Talbot, was unable to secure permissions for Mac Dre's \"Song 4 U\" but was able to get needle-drop rights to Mitchell's original recording. Cover versions. Angie Hart recorded an a cappella version which was released in 1993",
+   "from the Tim Buckley album Goodbye and Hello on its soundtrack (such as, most prominently, \"She Is\"). In addition, it also contains Mike Condello's cover of Buffalo Springfield's \"Expecting to Fly\" and the Judy Collins cover of Joni Mitchell's classic, \"Both Sides, Now\". The title song \"Changes\" was written by former Motown executive William \"Mickey\" Stevenson, Vicki Basemore, and Stevenson's wife, fellow Motown alumnus Kim Weston. Weston performs the song in the film and on the soundtrack album. Reception. In The New York Times, critic Howard Thompson said, \"If Changes had a culminating dramatic effect equal to its perception and",
+   "later expanded to the Waverly Theatre in Greenwich Village and the Rialto Theatre in Times Square on October 11. The film grossed $28,000 in its first week of release at the Festival Theatre. On October 16, 1972, a special screening and reception was held at the Directors Guild of America on Sunset Boulevard in Hollywood. Among those in attendance were Joni Mitchell, Jack Nicholson, Ross Hunter, and George Cukor. The film was screened at the San Francisco International Film Festival on October 19, 1972, and shown the following day at the Palace of Fine Arts before opening at San Francisco's"
+  ]
+ },
+ {
+  "key": "4066277::hard::1",
+  "model_agrees": true,
+  "D": 0.328,
+  "shares": [
+   0.31,
+   0.64,
+   0.05
+  ],
+  "q": "In what country is Philadelphia?",
+  "gold": "United States of America",
+  "evidence": 1,
+  "cited": 2,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": true
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "The United States. (Source: [2] As of the census of 2000, there were 2,140 people, 759 households, and 582 families residing in the town. The population density was 56.9 people per square mile (22.0 people/km2). There were 823 housing units at an average density of 21.9 per square mile (8.5/km2). The racial makeup of the town was 88.93% White,",
+  "sources": [
+   "of Philadelphia set itself off from the town by incorporating as a village. In 1959, the Indian River Central High School opened, serving students from the towns of Philadelphia, Theresa, Antwerp, Leray, and Pamelia. The Sterlingville Archeological District was listed on the National Register of Historic Places in 1995. Geography. According to the United States Census Bureau, the town has a total area of 37.6 square miles (97.4 km2), of which 0.02 square miles (0.05 km2), or 0.06%, are water. Transportation. U.S. Route 11 is a northeast–southwest highway that crosses the center of the town. New York Route 26 progresses",
+   "As of the census of 2000, there were 2,140 people, 759 households, and 582 families residing in the town. The population density was 56.9 people per square mile (22.0 people/km2). There were 823 housing units at an average density of 21.9 per square mile (8.5/km2). The racial makeup of the town was 88.93% White, 4.91% Black or African American, 0.61% Native American, 1.17% Asian, 0.09% Pacific Islander, 2.06% from other races, and 2.24% from two or more races. Hispanic or Latino of any race were 4.16% of the population. There were 759 households, out of which 45.5% had children under",
+   "from 1972 until 1984 Mosher built and operated six restaurants at locations in Buffalo, Syracuse and Norfolk, Virginia. The Syracuse restaurants were equipped with Apple II computers which he had programmed to operated as point of sale devices to record transactions and speed customer fulfillment. In 1984 Mosher moved to Eugene, Oregon to devote his full time effort to begin development of his graphical touchscreen point of sale computer. For this project he established a U.S. Trademark - ViewTouch - and chose the first consumer market computer with a bitmapped colorgraphic display, the Atari ST. The touchscreen overlay was acquired"
+  ]
+ },
+ {
+  "key": "406821::hard::3",
+  "model_agrees": true,
+  "D": -0.302,
+  "shares": [
+   0.24,
+   0.25,
+   0.52
+  ],
+  "q": "Who is the father of Philip IV of France?",
+  "gold": "Philip III of France",
+  "evidence": 3,
+  "cited": 2,
+  "distractor": "hard_same",
+  "judge_v2": {
+   "roles": [
+    "answer",
+    "mention",
+    "mention",
+    "mention",
+    "mention"
+   ],
+   "answer_citation": 1,
+   "supported": false,
+   "answer_correct": false
+  },
+  "judge_v3": {
+   "refusal": false,
+   "supported_by": []
+  },
+  "gold_in_src": [
+   false,
+   false,
+   false
+  ],
+  "resp": "[2] Edward, the duke of Aquitaine, and later the King of England. He was the father of Philip IV of France. Source: [1] and [3] do not mention Edward as the father of Philip IV of France. Source [2] mentions Edward as the duke of Aquitaine, who prolonged the First Scottish War of Independence and assisted Flanders in its war against France. Source [3] mentions the death of Philip IV of France, but does not mention",
+  "sources": [
+   "his predecessors, on a professional bureaucracy of legalists. To the public he kept aloof, and left specific policies, especially unpopular ones, to his ministers; as such he was compared to a \"useless owl\" by Bishop Saisset. Others like William of Nogaret idealized him, praising him for his piety and support of the Church. His reign marks the transition to a more centralized administration, characterized by the emergence or consolidation of the King's Council, the Parlement and the Court of Auditors, a move, under a certain historical reading, towards modernity. War against England. As the duke of Aquitaine, English King Edward",
+   "prolonged First Scottish War of Independence. Meanwhile, England assisted Flanders in its own war against France; the decimation of a generation of French nobility at the Battle of the Golden Spurs forced Philip to abandon his occupation of Aquitaine. Pursuant to the terms of the interim 1299 Treaty of Montreuil, the marriage of Philip's young daughter Isabella to Edward's son Edward II was celebrated at Boulogne on 25 January 1308. Meant to further seal a lasting peace, it eventually produced an English claimant to the French throne itself, leading to the Hundred Years' War. War with Flanders. Philip suffered a",
+   "(Forest of Halatte), and died a few weeks later, on 29 November 1314, at Fontainebleau. He is buried in the Basilica of Saint-Denis. Philip was succeeded by his son Louis X. Issue. The children of Philip IV of France and Joan I of Navarre were: Margaret (c. 1288, Paris – d. 1300, Paris). Died in childhood, betrothed to Infante Ferdinand of Castile Louis X (4 October 1289 – 5 June 1316) Blanche (1290, Paris – after 13 April 1294, Saint Denis). Died in childhood, but betrothed in December 1291 (aged one) to Infante Ferdinand of Castile, later Ferdinand IV of"
+  ]
+ }
+]

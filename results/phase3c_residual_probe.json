@@ -1,0 +1,211 @@
+{
+  "n_instances": 657,
+  "n_per_outcome": {
+    "CORRECT": 300,
+    "MISATTRIBUTION": 300,
+    "FABRICATION": 57
+  },
+  "pca_components": 40,
+  "per_layer": {
+    "0": {
+      "threeway_balanced_acc": 0.5178787878787878,
+      "threeway_std": 0.048068074028847586,
+      "misattr_vs_fab_balanced_acc": 0.5984848484848484,
+      "misattr_vs_fab_std": 0.06504748565675925
+    },
+    "1": {
+      "threeway_balanced_acc": 0.5162626262626262,
+      "threeway_std": 0.05898886120575997,
+      "misattr_vs_fab_balanced_acc": 0.5843939393939394,
+      "misattr_vs_fab_std": 0.05102620007978435
+    },
+    "2": {
+      "threeway_balanced_acc": 0.5407070707070707,
+      "threeway_std": 0.05575775874658892,
+      "misattr_vs_fab_balanced_acc": 0.639090909090909,
+      "misattr_vs_fab_std": 0.029885763522799248
+    },
+    "3": {
+      "threeway_balanced_acc": 0.5263636363636364,
+      "threeway_std": 0.05290789142464997,
+      "misattr_vs_fab_balanced_acc": 0.635909090909091,
+      "misattr_vs_fab_std": 0.03541891501533015
+    },
+    "4": {
+      "threeway_balanced_acc": 0.5528282828282828,
+      "threeway_std": 0.058422447127228785,
+      "misattr_vs_fab_balanced_acc": 0.6359090909090909,
+      "misattr_vs_fab_std": 0.0524308105887168
+    },
+    "5": {
+      "threeway_balanced_acc": 0.524040404040404,
+      "threeway_std": 0.051904450998599076,
+      "misattr_vs_fab_balanced_acc": 0.635909090909091,
+      "misattr_vs_fab_std": 0.06471772429855549
+    },
+    "6": {
+      "threeway_balanced_acc": 0.5345454545454545,
+      "threeway_std": 0.05261899172324012,
+      "misattr_vs_fab_balanced_acc": 0.6722727272727272,
+      "misattr_vs_fab_std": 0.024102817716086893
+    },
+    "7": {
+      "threeway_balanced_acc": 0.5346464646464647,
+      "threeway_std": 0.07143749707376705,
+      "misattr_vs_fab_balanced_acc": 0.6557575757575758,
+      "misattr_vs_fab_std": 0.06980327860721078
+    },
+    "8": {
+      "threeway_balanced_acc": 0.5395959595959596,
+      "threeway_std": 0.056740890189779535,
+      "misattr_vs_fab_balanced_acc": 0.6084848484848485,
+      "misattr_vs_fab_std": 0.06227512345165023
+    },
+    "9": {
+      "threeway_balanced_acc": 0.563939393939394,
+      "threeway_std": 0.06554427071319165,
+      "misattr_vs_fab_balanced_acc": 0.635909090909091,
+      "misattr_vs_fab_std": 0.04308362040390103
+    },
+    "10": {
+      "threeway_balanced_acc": 0.5516161616161617,
+      "threeway_std": 0.04753209517180241,
+      "misattr_vs_fab_balanced_acc": 0.6275757575757577,
+      "misattr_vs_fab_std": 0.03858314814109268
+    },
+    "11": {
+      "threeway_balanced_acc": 0.532929292929293,
+      "threeway_std": 0.03734833971874739,
+      "misattr_vs_fab_balanced_acc": 0.6259090909090909,
+      "misattr_vs_fab_std": 0.05727072306898883
+    },
+    "12": {
+      "threeway_balanced_acc": 0.5262626262626263,
+      "threeway_std": 0.03312145702128356,
+      "misattr_vs_fab_balanced_acc": 0.5910606060606061,
+      "misattr_vs_fab_std": 0.059062541753499204
+    },
+    "13": {
+      "threeway_balanced_acc": 0.5246464646464648,
+      "threeway_std": 0.04756321008056591,
+      "misattr_vs_fab_balanced_acc": 0.6153030303030302,
+      "misattr_vs_fab_std": 0.08264648069548917
+    },
+    "14": {
+      "threeway_balanced_acc": 0.5195959595959596,
+      "threeway_std": 0.018314331917833392,
+      "misattr_vs_fab_balanced_acc": 0.6018181818181818,
+      "misattr_vs_fab_std": 0.08147599600312697
+    },
+    "15": {
+      "threeway_balanced_acc": 0.54,
+      "threeway_std": 0.04158059674795109,
+      "misattr_vs_fab_balanced_acc": 0.6095454545454546,
+      "misattr_vs_fab_std": 0.09843658491055121
+    },
+    "16": {
+      "threeway_balanced_acc": 0.5329292929292929,
+      "threeway_std": 0.03355816432430501,
+      "misattr_vs_fab_balanced_acc": 0.6293939393939394,
+      "misattr_vs_fab_std": 0.06609847399496308
+    },
+    "17": {
+      "threeway_balanced_acc": 0.5401010101010101,
+      "threeway_std": 0.018806876460046466,
+      "misattr_vs_fab_balanced_acc": 0.6733333333333333,
+      "misattr_vs_fab_std": 0.05372574302630158
+    },
+    "18": {
+      "threeway_balanced_acc": 0.5273737373737374,
+      "threeway_std": 0.018648335920636937,
+      "misattr_vs_fab_balanced_acc": 0.6633333333333333,
+      "misattr_vs_fab_std": 0.045162191131579606
+    },
+    "19": {
+      "threeway_balanced_acc": 0.5461616161616162,
+      "threeway_std": 0.04744637019938867,
+      "misattr_vs_fab_balanced_acc": 0.6307575757575757,
+      "misattr_vs_fab_std": 0.06956608263425657
+    },
+    "20": {
+      "threeway_balanced_acc": 0.5517171717171718,
+      "threeway_std": 0.047458196126202556,
+      "misattr_vs_fab_balanced_acc": 0.6142424242424241,
+      "misattr_vs_fab_std": 0.050809335888267554
+    },
+    "21": {
+      "threeway_balanced_acc": 0.55,
+      "threeway_std": 0.0437398231054189,
+      "misattr_vs_fab_balanced_acc": 0.6309090909090909,
+      "misattr_vs_fab_std": 0.03584670453326664
+    },
+    "22": {
+      "threeway_balanced_acc": 0.5582828282828284,
+      "threeway_std": 0.06128541799590471,
+      "misattr_vs_fab_balanced_acc": 0.6277272727272727,
+      "misattr_vs_fab_std": 0.06501853942007281
+    },
+    "23": {
+      "threeway_balanced_acc": 0.5632323232323232,
+      "threeway_std": 0.05575757575757575,
+      "misattr_vs_fab_balanced_acc": 0.6292424242424242,
+      "misattr_vs_fab_std": 0.033541361881133235
+    },
+    "24": {
+      "threeway_balanced_acc": 0.5417171717171717,
+      "threeway_std": 0.055242090865604915,
+      "misattr_vs_fab_balanced_acc": 0.6243939393939394,
+      "misattr_vs_fab_std": 0.07094954815809881
+    },
+    "25": {
+      "threeway_balanced_acc": 0.5378787878787878,
+      "threeway_std": 0.06261567196212008,
+      "misattr_vs_fab_balanced_acc": 0.6043939393939394,
+      "misattr_vs_fab_std": 0.06394836932552649
+    },
+    "26": {
+      "threeway_balanced_acc": 0.555050505050505,
+      "threeway_std": 0.05255438197708509,
+      "misattr_vs_fab_balanced_acc": 0.6434848484848485,
+      "misattr_vs_fab_std": 0.06288809715680445
+    },
+    "27": {
+      "threeway_balanced_acc": 0.5572727272727274,
+      "threeway_std": 0.057557679245771924,
+      "misattr_vs_fab_balanced_acc": 0.6501515151515151,
+      "misattr_vs_fab_std": 0.06348358283254184
+    },
+    "28": {
+      "threeway_balanced_acc": 0.5555555555555556,
+      "threeway_std": 0.043249548159234714,
+      "misattr_vs_fab_balanced_acc": 0.6243939393939394,
+      "misattr_vs_fab_std": 0.055660736062565934
+    },
+    "29": {
+      "threeway_balanced_acc": 0.5588888888888889,
+      "threeway_std": 0.08189895003312878,
+      "misattr_vs_fab_balanced_acc": 0.6060606060606061,
+      "misattr_vs_fab_std": 0.03242919814861267
+    },
+    "30": {
+      "threeway_balanced_acc": 0.5754545454545454,
+      "threeway_std": 0.06182082254873335,
+      "misattr_vs_fab_balanced_acc": 0.6301515151515151,
+      "misattr_vs_fab_std": 0.05801744457587548
+    },
+    "31": {
+      "threeway_balanced_acc": 0.5501010101010101,
+      "threeway_std": 0.08251628847375114,
+      "misattr_vs_fab_balanced_acc": 0.6475757575757576,
+      "misattr_vs_fab_std": 0.06223640465418258
+    }
+  },
+  "best_layer_threeway": {
+    "layer": 30,
+    "balanced_acc": 0.5754545454545454
+  },
+  "best_layer_misattr_vs_fab": {
+    "layer": 17,
+    "balanced_acc": 0.6733333333333333
+  }
+}

@@ -1,0 +1,42 @@
+llama31_8b_fixed: TEST C 6193 / MIS 62 / FAB 14 | no answer words: train 3.1% test 2.5%
+stage-2 signal sanity on TEST, D < lo flagged rows:
+   C   n  535  lex_gap>0 37.4%  lex_cited median 0.25  margin median +0.403  oracle(gold in target) 30.5%  target ok 39.1%
+   MIS n   39  lex_gap>0 71.8%  lex_cited median 0.06  margin median +0.284  oracle(gold in target) 23.1%  target ok 87.2%
+   FAB n    5  lex_gap>0 20.0%  lex_cited median 0.00  margin median +0.121  oracle(gold in target) 0.0%  target ok 0.0%
+
+  policy                                                swap  abst  cover | MIS fix MIS abs FAB abs | C brk C abs |  err    prec  (train prec)
+  base                                                     0     0 100.0% |    0/62    0/62    0/14 |     0     0 |   76  0.9879  (0.9896)
+
+  -- swap: stage 1 D only (reference, from 48) vs + stage 2 (thresholds picked on TRAIN)
+  swap  D<q5%                                            317     0 100.0% |   19/62    0/62    0/14 |   148     0 |  205  0.9673  (0.9722)
+  swap  D<q10%                                           649     0 100.0% |   37/62    0/62    0/14 |   378     0 |  417  0.9335  (0.9378)
+  swap  D + margin {'dq': 0.02, 'mq': 0.02}               16     0 100.0% |    1/62    0/62    0/14 |     3     0 |   78  0.9876  (0.9898)
+  swap  D + lex_gap {'dq': 0.02, 'mq': 1.01, 'gap': 0.34}    63     0 100.0% |    8/62    0/62    0/14 |     6     0 |   74  0.9882  (0.9902)
+  swap  D + margin + lex_gap {'dq': 0.02, 'mq': 0.5, 'gap': 0.34}    62     0 100.0% |    8/62    0/62    0/14 |     5     0 |   73  0.9884  (0.9902)
+  swap  D<q5% + ORACLE gold-in-target                    110     0 100.0% |    5/62    0/62    0/14 |    23     0 |   94  0.9850  (0.9865)
+  swap  D<q10% + ORACLE gold-in-target                   183     0 100.0% |   10/62    0/62    0/14 |    57     0 |  123  0.9804  (0.9821)
+  swap  D<q20% + ORACLE gold-in-target                   286     0 100.0% |   14/62    0/62    0/14 |   125     0 |  187  0.9702  (0.9725)
+
+  -- abstain: stage 1 D only vs + stage 2 (TRAIN-picked; maximizing precision favours flagging more, so shown at fixed D)
+  abstain D<q5%                                            0   317  94.9% |    0/62   22/62    3/14 |     0   292 |   51  0.9914  (0.9934)
+  abstain D<q5% & margin<q20%                              0   228  96.4% |    0/62   18/62    3/14 |     0   207 |   55  0.9909  (0.9924)
+  abstain D<q5% & margin<q50%                              0   301  95.2% |    0/62   22/62    3/14 |     0   276 |   51  0.9915  (0.9933)
+  abstain D<q5% & lex_cited<0.5                            0   232  96.3% |    0/62   19/62    2/14 |     0   211 |   55  0.9909  (0.9930)
+  abstain D<q5% & lex_cited<0.75                           0   271  95.7% |    0/62   20/62    3/14 |     0   248 |   53  0.9912  (0.9931)
+  abstain D<q10%                                           0   649  89.6% |    0/62   42/62    5/14 |     0   602 |   29  0.9948  (0.9960)
+  abstain D<q10% & margin<q20%                             0   417  93.3% |    0/62   35/62    5/14 |     0   377 |   36  0.9938  (0.9944)
+  abstain D<q10% & margin<q50%                             0   592  90.6% |    0/62   41/62    5/14 |     0   546 |   30  0.9947  (0.9959)
+  abstain D<q10% & lex_cited<0.5                           0   402  93.6% |    0/62   37/62    3/14 |     0   362 |   36  0.9939  (0.9948)
+  abstain D<q10% & lex_cited<0.75                          0   496  92.1% |    0/62   38/62    5/14 |     0   453 |   33  0.9943  (0.9951)
+  abstain D<q20%                                           0  1272  79.7% |    0/62   56/62    7/14 |     0  1209 |   13  0.9974  (0.9977)
+  abstain D<q20% & margin<q20%                             0   658  89.5% |    0/62   44/62    5/14 |     0   609 |   27  0.9952  (0.9957)
+  abstain D<q20% & margin<q50%                             0  1071  82.9% |    0/62   55/62    7/14 |     0  1009 |   14  0.9973  (0.9974)
+  abstain D<q20% & lex_cited<0.5                           0   641  89.8% |    0/62   45/62    4/14 |     0   592 |   27  0.9952  (0.9960)
+  abstain D<q20% & lex_cited<0.75                          0   832  86.7% |    0/62   48/62    6/14 |     0   778 |   22  0.9960  (0.9963)
+
+  -- hybrid: stage 1 D; swap if lex_gap passes, otherwise abstain
+  hybrid {'dq': 0.3, 'mq': 0.02, 'gap': 0.5}              20  1873  70.1% |    0/62   58/62   10/14 |     3  1805 |   11  0.9975  (0.9974)
+  hybrid {'dq': 0.05, 'mq': 1.01, 'gap': 0.34}           113   204  96.7% |   13/62    8/62    3/14 |    12   193 |   64  0.9894  (0.9908)
+  hybrid {'dq': 0.1, 'mq': 1.01, 'gap': 0.34}            164   485  92.3% |   23/62   18/62    4/14 |    23   463 |   54  0.9907  (0.9913)
+
+Wrote results/llama31_8b_fixed/two_stage/summary.json

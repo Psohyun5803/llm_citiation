@@ -4,3 +4,27 @@ __pycache__/
 
 # large regenerable binary artifacts
 results/*.pt
+.env
+# large generated data / results (regenerable; not for git)
+data/popqa_full/*.jsonl
+!data/popqa_full/aliases.jsonl
+!data/popqa_full/instance_meta.jsonl
+data/popqa_*/
+!data/popqa_full/
+!data/popqa_pilot/
+data/alce/
+data/alce_raw/
+results/**/*.npz
+results/**/*.jsonl*
+*.log
+
+# ---- kept on the Hugging Face dataset repo instead of git (see tools/hf_sync.py, hf_manifest.tsv) ----
+data/litm_raw/
+data/llama_reference/*.jsonl
+data/popqa_pilot/instances_samerel.jsonl
+data/popqa_pilot/llama_outcomes_v*.jsonl*
+data/popqa_pilot/cite_pilot/
+logs/
+*.partial_*
+.cache/
+logs_hf_upload.txt

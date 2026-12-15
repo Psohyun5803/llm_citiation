@@ -1,0 +1,491 @@
+{
+ "base": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1389,
+    "NO_CITATION": 156,
+    "MISATTRIBUTION": 9,
+    "FABRICATION": 4
+   },
+   "MISATTRIBUTION": {
+    "CORRECT": 14,
+    "MISATTRIBUTION": 33,
+    "NO_CITATION": 11
+   },
+   "FABRICATION": {
+    "CORRECT": 6,
+    "FABRICATION": 6,
+    "NO_CITATION": 1,
+    "MISATTRIBUTION": 1
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 8,
+     "FABRICATION": 3
+    },
+    "broken": 75,
+    "net": -64,
+    "precision_after": 0.9776678896155687
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 6,
+     "FABRICATION": 2
+    },
+    "broken": 94,
+    "net": -86,
+    "precision_after": 0.9741585579837294
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 14,
+     "FABRICATION": 5
+    },
+    "broken": 169,
+    "net": -150,
+    "precision_after": 0.9639495932365608
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 6,
+   "answer_correct": 8
+  }
+ },
+ "amp_crit_a1": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1245,
+    "NO_CITATION": 280,
+    "MISATTRIBUTION": 28,
+    "FABRICATION": 5
+   },
+   "MISATTRIBUTION": {
+    "CORRECT": 30,
+    "MISATTRIBUTION": 10,
+    "NO_CITATION": 18
+   },
+   "FABRICATION": {
+    "CORRECT": 9,
+    "NO_CITATION": 4,
+    "MISATTRIBUTION": 1
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 22,
+     "FABRICATION": 3
+    },
+    "broken": 148,
+    "net": -123,
+    "precision_after": 0.9682565002392726
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 8,
+     "FABRICATION": 1
+    },
+    "broken": 165,
+    "net": -156,
+    "precision_after": 0.9629925027915138
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 30,
+     "FABRICATION": 4
+    },
+    "broken": 313,
+    "net": -279,
+    "precision_after": 0.9433721486680491
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 9,
+   "answer_correct": 8
+  }
+ },
+ "amp_crit_a2": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1135,
+    "NO_CITATION": 368,
+    "MISATTRIBUTION": 38,
+    "FABRICATION": 17
+   },
+   "MISATTRIBUTION": {
+    "CORRECT": 28,
+    "NO_CITATION": 20,
+    "MISATTRIBUTION": 10
+   },
+   "FABRICATION": {
+    "CORRECT": 8,
+    "NO_CITATION": 5,
+    "FABRICATION": 1
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 18,
+     "FABRICATION": 2
+    },
+    "broken": 170,
+    "net": -150,
+    "precision_after": 0.9639495932365608
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 10,
+     "FABRICATION": 2
+    },
+    "broken": 253,
+    "net": -241,
+    "precision_after": 0.9494337214866805
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 28,
+     "FABRICATION": 4
+    },
+    "broken": 423,
+    "net": -391,
+    "precision_after": 0.9255064603605041
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 8,
+   "answer_correct": 8
+  }
+ },
+ "amp_random0_a2": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 749,
+    "NO_CITATION": 793,
+    "MISATTRIBUTION": 11,
+    "FABRICATION": 5
+   },
+   "MISATTRIBUTION": {
+    "NO_CITATION": 40,
+    "MISATTRIBUTION": 4,
+    "CORRECT": 14
+   },
+   "FABRICATION": {
+    "CORRECT": 3,
+    "NO_CITATION": 8,
+    "MISATTRIBUTION": 2,
+    "FABRICATION": 1
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 9,
+     "FABRICATION": 0
+    },
+    "broken": 296,
+    "net": -287,
+    "precision_after": 0.9420960280746531
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 5,
+     "FABRICATION": 2
+    },
+    "broken": 513,
+    "net": -506,
+    "precision_after": 0.9071622268304355
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 14,
+     "FABRICATION": 2
+    },
+    "broken": 809,
+    "net": -793,
+    "precision_after": 0.8613814005423512
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 3,
+   "answer_correct": 5
+  }
+ },
+ "steer_err_mid_a1": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1329,
+    "NO_CITATION": 210,
+    "FABRICATION": 7,
+    "MISATTRIBUTION": 12
+   },
+   "MISATTRIBUTION": {
+    "NO_CITATION": 11,
+    "MISATTRIBUTION": 18,
+    "CORRECT": 29
+   },
+   "FABRICATION": {
+    "CORRECT": 6,
+    "NO_CITATION": 3,
+    "MISATTRIBUTION": 2,
+    "FABRICATION": 3
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 18,
+     "FABRICATION": 2
+    },
+    "broken": 92,
+    "net": -72,
+    "precision_after": 0.9763917690221726
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 11,
+     "FABRICATION": 1
+    },
+    "broken": 137,
+    "net": -125,
+    "precision_after": 0.9679374700909236
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 29,
+     "FABRICATION": 3
+    },
+    "broken": 229,
+    "net": -197,
+    "precision_after": 0.9564523847503589
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 6,
+   "answer_correct": 7
+  }
+ },
+ "steer_fab_mid_a1": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1274,
+    "NO_CITATION": 261,
+    "MISATTRIBUTION": 16,
+    "FABRICATION": 7
+   },
+   "MISATTRIBUTION": {
+    "CORRECT": 41,
+    "MISATTRIBUTION": 7,
+    "NO_CITATION": 10
+   },
+   "FABRICATION": {
+    "CORRECT": 8,
+    "NO_CITATION": 4,
+    "MISATTRIBUTION": 1,
+    "FABRICATION": 1
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 29,
+     "FABRICATION": 3
+    },
+    "broken": 121,
+    "net": -89,
+    "precision_after": 0.973680012761206
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 12,
+     "FABRICATION": 1
+    },
+    "broken": 163,
+    "net": -150,
+    "precision_after": 0.9639495932365608
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 41,
+     "FABRICATION": 4
+    },
+    "broken": 284,
+    "net": -239,
+    "precision_after": 0.9497527516350295
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 8,
+   "answer_correct": 7
+  }
+ },
+ "sup_fab_heads_b1": {
+  "transitions": {
+   "CORRECT": {
+    "CORRECT": 1169,
+    "NO_CITATION": 367,
+    "MISATTRIBUTION": 14,
+    "FABRICATION": 8
+   },
+   "MISATTRIBUTION": {
+    "MISATTRIBUTION": 16,
+    "CORRECT": 26,
+    "NO_CITATION": 16
+   },
+   "FABRICATION": {
+    "CORRECT": 7,
+    "FABRICATION": 2,
+    "ERROR": 1,
+    "MISATTRIBUTION": 1,
+    "NO_CITATION": 3
+   }
+  },
+  "gates": {
+   "MIS zone D<lo": {
+    "n": {
+     "CORRECT": 535,
+     "MISATTRIBUTION": 39,
+     "FABRICATION": 5
+    },
+    "fixed": {
+     "MISATTRIBUTION": 15,
+     "FABRICATION": 2
+    },
+    "broken": 155,
+    "net": -138,
+    "precision_after": 0.9658637741266549
+   },
+   "FAB zone lo<=D<hi": {
+    "n": {
+     "CORRECT": 1023,
+     "MISATTRIBUTION": 19,
+     "FABRICATION": 2
+    },
+    "fixed": {
+     "MISATTRIBUTION": 11,
+     "FABRICATION": 1
+    },
+    "broken": 234,
+    "net": -222,
+    "precision_after": 0.9524645078959961
+   },
+   "all D<hi": {
+    "n": {
+     "CORRECT": 1558,
+     "MISATTRIBUTION": 58,
+     "FABRICATION": 7
+    },
+    "fixed": {
+     "MISATTRIBUTION": 26,
+     "FABRICATION": 3
+    },
+    "broken": 389,
+    "net": -360,
+    "precision_after": 0.9304514276599138
+   }
+  },
+  "oracle_fab": {
+   "n": 14,
+   "to_correct": 7,
+   "answer_correct": 7
+  }
+ }
+}

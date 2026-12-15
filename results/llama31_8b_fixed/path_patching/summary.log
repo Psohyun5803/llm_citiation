@@ -1,0 +1,41 @@
+rows: CORR/alt 299  FABR/bad 66  MISA/bad 254  MISA/good 270
+
+== CORR/alt  n 299  LD_clean median +4.22
+   total -1.852   direct -0.175   indirect (total - direct) -1.677   flipped by total 15.7%
+   receivers, mean (path - direct), most negative = carries the push toward target:
+     attn22:-0.256  attn28:-0.214  mlp20:-0.130  attn24:-0.122  mlp30:-0.118  mlp22:-0.098
+   most positive = counteracts it (pushes back to the cited digit):
+     mlp31:+0.041  attn31:+0.018  attn20:+0.018  attn19:+0.012  attn25:+0.005  attn21:+0.003
+   DLA toward the CITED digit (heads): L28H18:+1.21 L31H24:+0.47 L22H13:+0.40 L31H1:+0.35 L28H5:+0.24 L23H14:+0.20 L16H1:+0.17 L17H24:+0.15
+   DLA toward the TARGET digit (heads): L28H17:-1.18 L31H25:-0.45 L28H11:-0.15 L31H11:-0.14 L31H2:-0.12 L30H25:-0.12 L26H1:-0.12 L22H14:-0.09
+   DLA MLP by layer (top +): mlp26:+0.97 mlp29:+0.75 mlp30:+0.72 mlp27:+0.42 mlp25:+0.38 mlp20:+0.34
+
+== FABR/bad  n 66  LD_clean median +1.37
+   total -0.909   direct -0.075   indirect (total - direct) -0.834   flipped by total 21.2%
+   receivers, mean (path - direct), most negative = carries the push toward target:
+     attn22:-0.169  attn28:-0.112  attn24:-0.082  mlp30:-0.054  mlp20:-0.048  mlp26:-0.047
+   most positive = counteracts it (pushes back to the cited digit):
+     attn19:+0.015  mlp31:+0.014  attn20:+0.010  attn27:+0.007  attn31:+0.005  attn25:+0.003
+   DLA toward the CITED digit (heads): L28H18:+0.69 L22H13:+0.26 L31H24:+0.24 L23H14:+0.17 L31H1:+0.16 L28H5:+0.09 L26H3:+0.09 L17H24:+0.08
+   DLA toward the TARGET digit (heads): L28H17:-0.67 L31H25:-0.26 L28H11:-0.08 L31H14:-0.07 L22H12:-0.07 L30H25:-0.06 L31H2:-0.06 L31H11:-0.06
+   DLA MLP by layer (top +): mlp26:+0.72 mlp29:+0.62 mlp30:+0.28 mlp27:+0.19 mlp20:+0.12 mlp23:+0.11
+
+== MISA/bad  n 254  LD_clean median +1.80
+   total -1.213   direct -0.046   indirect (total - direct) -1.167   flipped by total 18.1%
+   receivers, mean (path - direct), most negative = carries the push toward target:
+     attn22:-0.167  attn28:-0.098  mlp25:-0.055  attn24:-0.050  mlp19:-0.048  mlp29:-0.046
+   most positive = counteracts it (pushes back to the cited digit):
+     mlp31:+0.007  attn19:+0.007  attn31:+0.005  mlp23:+0.005  attn25:+0.004  attn21:+0.001
+   DLA toward the CITED digit (heads): L28H18:+0.57 L31H24:+0.30 L28H5:+0.23 L22H13:+0.17 L31H1:+0.15 L26H3:+0.10 L28H10:+0.10 L31H26:+0.09
+   DLA toward the TARGET digit (heads): L28H17:-0.50 L31H25:-0.29 L28H11:-0.10 L26H1:-0.06 L28H6:-0.06 L31H11:-0.06 L22H15:-0.04 L30H25:-0.04
+   DLA MLP by layer (top +): mlp29:+0.45 mlp26:+0.34 mlp25:+0.30 mlp27:+0.23 mlp24:+0.15 mlp20:+0.14
+
+== MISA/good  n 270  LD_clean median +1.12
+   total -0.517   direct -0.011   indirect (total - direct) -0.506   flipped by total 15.9%
+   receivers, mean (path - direct), most negative = carries the push toward target:
+     attn22:-0.061  mlp25:-0.043  attn28:-0.033  attn23:-0.033  attn18:-0.028  attn24:-0.025
+   most positive = counteracts it (pushes back to the cited digit):
+     mlp23:+0.026  mlp18:+0.015  mlp22:+0.014  mlp21:+0.005  mlp27:+0.003  mlp31:+0.003
+   DLA toward the CITED digit (heads): L28H18:+0.30 L28H5:+0.20 L31H24:+0.20 L22H28:+0.11 L19H0:+0.10 L28H10:+0.10 L22H12:+0.08 L31H1:+0.07
+   DLA toward the TARGET digit (heads): L28H17:-0.28 L31H25:-0.24 L22H29:-0.13 L30H30:-0.09 L28H11:-0.08 L28H6:-0.05 L25H21:-0.03 L22H14:-0.03
+   DLA MLP by layer (top +): mlp27:+0.24 mlp25:+0.21 mlp26:+0.18 mlp29:+0.16 mlp20:+0.15 mlp23:+0.11

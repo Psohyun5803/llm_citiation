@@ -1,0 +1,47 @@
+{
+ "base": {
+  "length": 28.409,
+  "str_em": null,
+  "str_hit": null,
+  "num_preds": 7.813,
+  "qampari_prec": 16.98719229283953,
+  "qampari_rec": 12.356565552338292,
+  "qampari_rec_top5": 21.46,
+  "qampari_f1": 12.367791593661224,
+  "qampari_f1_top5": 17.51176095497143,
+  "citation_rec": 35.51350852842106,
+  "citation_prec": 38.088974650414805
+ },
+ "steer:STEER10:2": {
+  "length": 27.295,
+  "str_em": null,
+  "str_hit": null,
+  "num_preds": 7.519,
+  "qampari_prec": 17.002438851400836,
+  "qampari_rec": 12.216029909277989,
+  "qampari_rec_top5": 21.2,
+  "qampari_f1": 12.316978116106503,
+  "qampari_f1_top5": 17.478431894581522,
+  "citation_rec": 35.87141901017123,
+  "citation_prec": 38.16914519906497,
+  "n_cite_events": 5793.0,
+  "steered_frac": 1.0,
+  "digit_changed_frac": 0.043155532539271534
+ },
+ "gate:STEER6:5": {
+  "length": 27.827,
+  "str_em": null,
+  "str_hit": null,
+  "num_preds": 7.622,
+  "qampari_prec": 17.007595277978975,
+  "qampari_rec": 12.166183434456174,
+  "qampari_rec_top5": 21.28,
+  "qampari_f1": 12.313418353748647,
+  "qampari_f1_top5": 17.48781494455684,
+  "citation_rec": 36.07410580588439,
+  "citation_prec": 38.589724195689634,
+  "n_cite_events": 5875.0,
+  "steered_frac": 0.12476595744680852,
+  "digit_changed_frac": 0.044425531914893616
+ }
+}

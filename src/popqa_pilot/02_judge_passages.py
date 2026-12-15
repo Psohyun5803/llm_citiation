@@ -54,26 +54,28 @@ def main() -> None:
     ap.add_argument("--candidates", default=str(ROOT / "data/popqa_pilot/candidates.jsonl"))
     ap.add_argument("--out", default=str(ROOT / "data/popqa_pilot/judgments.jsonl"))
     ap.add_argument("--max-workers", type=int, default=8)
+    ap.add_argument("--max-passages", type=int, default=None,
+                    help="judge only the first N passages of each article (cost cap); unjudged passages are never used as evidence")
+    ap.add_argument("--dry-run", action="store_true", help="print the number of pairs and a token estimate, no API calls")
     args = ap.parse_args()
-
-    if not os.environ.get("OPENAI_API_KEY"):
-        raise SystemExit("OPENAI_API_KEY is not set. Export it in your terminal, then rerun this script.")
-
-    client = OpenAI()
 
     already_done = set()
     out_path = Path(args.out)
     if out_path.exists():
         for line in open(out_path):
-            r = json.loads(line)
-            already_done.add((r["id"], r["passage_idx"]))
+            try:
+                r = json.loads(line)
+            except json.JSONDecodeError:
+                continue  # half-written last line from a crash -> that pair is redone
+            if r.get("label") in ("SUPPORT", "NOT_SUPPORT"):  # ERROR rows are retried
+                already_done.add((r["id"], r["passage_idx"]))
         print(f"Resuming: {len(already_done)} (question, passage) pairs already judged")
 
     questions = [json.loads(l) for l in open(args.candidates)]
     tasks = []
     for q in questions:
         answer = q["possible_answers"][0]
-        for i, passage in enumerate(q["passages"]):
+        for i, passage in enumerate(q["passages"][: args.max_passages]):
             if (q["id"], i) in already_done:
                 continue
             tasks.append((q["id"], i, q["question"], answer, passage))
@@ -82,9 +84,17 @@ def main() -> None:
     if not tasks:
         print("Nothing to do.")
         return
+    if args.dry_run:
+        n_tok = sum(len(JUDGE_PROMPT.format(question=q, answer=a, passage=p)) for _, _, q, a, p in tasks) / 4
+        print(f"~{n_tok/1e6:.1f}M input tokens (~${n_tok/1e6*0.15:.2f} at gpt-4o-mini $0.15/M)")
+        return
+    if not os.environ.get("OPENAI_API_KEY"):
+        raise SystemExit("OPENAI_API_KEY is not set. Export it in your terminal, then rerun this script.")
+    client = OpenAI()
 
     t0 = time.time()
     n_done = 0
+    n_err = 0
     out_f = open(out_path, "a")
     try:
         with ThreadPoolExecutor(max_workers=args.max_workers) as ex:
@@ -95,6 +105,9 @@ def main() -> None:
             for fut in as_completed(futures):
                 qid, pidx = futures[fut]
                 label = fut.result()
+                if label == "ERROR":
+                    n_err += 1
+                    continue  # not saved -> retried on the next run
                 out_f.write(json.dumps({"id": qid, "passage_idx": pidx, "label": label}) + "\n")
                 out_f.flush()
                 n_done += 1
@@ -107,6 +120,8 @@ def main() -> None:
         out_f.close()
 
     print(f"Done in {time.time()-t0:.1f}s. Wrote {args.out}")
+    if n_err:
+        print(f"{n_err} pairs failed after retries and were NOT saved -- rerun the same command to retry them.")
 
 
 if __name__ == "__main__":

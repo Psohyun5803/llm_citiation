@@ -1,0 +1,17 @@
+====================================================================================================
+data/popqa_v4/mistral/full_unans_gen_chat.judged.jsonl  rows 0
+====================================================================================================
+  CORRECT         0/0 (0.0%)
+  MISATTRIBUTION  0/0 (0.0%)
+  FABRICATION     0/0 (0.0%)
+  FAB_OOR         0/0 (0.0%)
+  REFUSAL         0/0 (0.0%)
+  NO_CITATION     0/0 (0.0%)
+  error rate among in-range answer citations: 0/0 (0.0%)  (MIS 0, FAB 0)
+  answer_correct overall 0/0 (0.0%)
+  response has >1 citation marker: 0/0 (0.0%)
+  teacher-forced reproducible up to citation (tf_ok): 0/0 (0.0%)  by label: 
+  by evidence position:
+  by relation:
+  MIS whose cited source contains a gold-answer word (should be 0 by construction): 0
+  cited number distribution: {}

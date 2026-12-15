@@ -1,0 +1,44 @@
+{
+  "head": "L14H5",
+  "n_total": 327,
+  "n_per_outcome": {
+    "CORRECT": 300,
+    "MISATTRIBUTION": 17,
+    "FABRICATION": 10
+  },
+  "pairwise": {
+    "CORRECT_vs_MISATTRIBUTION": {
+      "n_a": 300,
+      "n_b": 17,
+      "centroid_distance_z": 1.1005628336575592,
+      "permutation_p": 9.999000099990002e-05,
+      "hotelling_t2": 17.901348778153313,
+      "hotelling_f": 8.922259549746254,
+      "hotelling_p": 0.00017030007945395553
+    },
+    "CORRECT_vs_FABRICATION": {
+      "n_a": 300,
+      "n_b": 10,
+      "centroid_distance_z": 1.5062841988957405,
+      "permutation_p": 0.00019998000199980003,
+      "hotelling_t2": 25.48912242396024,
+      "hotelling_f": 12.703182766486679,
+      "hotelling_p": 5.006084709324732e-06
+    },
+    "MISATTRIBUTION_vs_FABRICATION": {
+      "n_a": 17,
+      "n_b": 10,
+      "centroid_distance_z": 0.9143000239884129,
+      "permutation_p": 0.0664933506649335,
+      "hotelling_t2": 4.948532740165003,
+      "hotelling_f": 2.3752957152792016,
+      "hotelling_p": 0.1144915682796862
+    }
+  },
+  "lda_3way_balanced_acc_mean": 0.3333333333333333,
+  "lda_3way_balanced_acc_std": 0.0,
+  "lda_3way_chance": 0.3333333333333333,
+  "lda_misattr_vs_fabrication_balanced_acc_mean": 0.625,
+  "lda_misattr_vs_fabrication_balanced_acc_std": 0.11180339887498948,
+  "lda_binary_chance": 0.5
+}

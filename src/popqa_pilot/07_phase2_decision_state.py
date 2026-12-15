@@ -40,7 +40,16 @@ import torch
 from transformer_lens import HookedTransformer
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"
+# Model under study. Every TransformerLens script that calls load_model() reads it from here,
+# so another model is selected with the CITE_MODEL_ID environment variable.
+MODEL_ID = os.environ.get("CITE_MODEL_ID", "meta-llama/Llama-3.1-8B-Instruct")
+
+
+def model_dtype(model_id: str = MODEL_ID):
+    """fp16 for Llama (as in all Llama results); bf16 for Qwen, whose activations overflow in fp16.
+    Override with CITE_DTYPE=float16|bfloat16."""
+    name = os.environ.get("CITE_DTYPE") or ("bfloat16" if "qwen" in model_id.lower() else "float16")
+    return getattr(torch, name)
 
 PROMPT_TEMPLATE = """You are given a question and a set of candidate sources.
 Question: {question}
@@ -56,7 +65,13 @@ OUTCOMES = ["CORRECT", "MISATTRIBUTION", "FABRICATION"]
 
 
 def load_model(device: str):
-    model = HookedTransformer.from_pretrained_no_processing(MODEL_ID, dtype=torch.float16, device=device)
+    # models TransformerLens supports architecturally but does not list by name (e.g. Mistral-7B-Instruct-v0.3):
+    # register the HF id so the config is converted from the HF config
+    import transformer_lens.loading_from_pretrained as _lp
+    if MODEL_ID not in _lp.OFFICIAL_MODEL_NAMES:
+        _lp.OFFICIAL_MODEL_NAMES.append(MODEL_ID)
+        _lp.MODEL_ALIASES[MODEL_ID] = []
+    model = HookedTransformer.from_pretrained_no_processing(MODEL_ID, dtype=model_dtype(), device=device)
     model.eval()
     return model
 
@@ -117,6 +132,11 @@ def build_instance(tokenizer, row):
         tok_start = next(i for i, (s, e) in enumerate(prompt_offsets) if s <= start_char < e)
         tok_end = next((i for i, (s, e) in enumerate(prompt_offsets) if s >= end_char), len(prompt_enc["input_ids"]))
         spans[k] = (tok_start, tok_end)
+    # A token that straddles a boundary (e.g. "  [" merged into one token) used to be counted in both
+    # neighbouring spans. It carries the next source's "[k]" label, so it belongs to the next span only.
+    for k in (1, 2):
+        if spans[k][1] > spans[k + 1][0]:
+            spans[k] = (spans[k][0], spans[k + 1][0])
 
     return {
         "ids": ids,

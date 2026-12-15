@@ -1,0 +1,68 @@
+Regeneration with interventions, Llama-3.1-8B-Instruct, PopQA TEST (judge gpt-4o-mini, 05b->05c)
+TEST rows 6269 (C 6193); zones: MIS D < -0.159, FAB -0.159 <= D < +0.276; citation precision before 0.9879
+
+base regeneration reproduces the original response text on 52.2% of rows
+
+--- base  (1630 rows)
+  CORRECT         -> CORR 1389  MISA    9  FABR    4  NO_C  156
+  MISATTRIBUTION  -> CORR   14  MISA   33  FABR    0  NO_C   11
+  FABRICATION     -> CORR    6  MISA    1  FABR    6  NO_C    1
+  oracle FAB: 6/14 -> CORRECT  (answer_correct 8/14)
+  gate MIS zone D<lo      MIS fixed 8/39  FAB fixed 3/5  C broken 75/535  net -64  precision 0.9879 -> 0.9777
+  gate FAB zone lo<=D<hi  MIS fixed 6/19  FAB fixed 2/2  C broken 94/1023  net -86  precision 0.9879 -> 0.9742
+  gate all D<hi           MIS fixed 14/58  FAB fixed 5/7  C broken 169/1558  net -150  precision 0.9879 -> 0.9639
+
+--- amp_crit_a1  (1630 rows)
+  CORRECT         -> CORR 1245  MISA   28  FABR    5  NO_C  280
+  MISATTRIBUTION  -> CORR   30  MISA   10  FABR    0  NO_C   18
+  FABRICATION     -> CORR    9  MISA    1  FABR    0  NO_C    4
+  oracle FAB: 9/14 -> CORRECT  (answer_correct 8/14)
+  gate MIS zone D<lo      MIS fixed 22/39  FAB fixed 3/5  C broken 148/535  net -123  precision 0.9879 -> 0.9683
+  gate FAB zone lo<=D<hi  MIS fixed 8/19  FAB fixed 1/2  C broken 165/1023  net -156  precision 0.9879 -> 0.9630
+  gate all D<hi           MIS fixed 30/58  FAB fixed 4/7  C broken 313/1558  net -279  precision 0.9879 -> 0.9434
+
+--- amp_crit_a2  (1630 rows)
+  CORRECT         -> CORR 1135  MISA   38  FABR   17  NO_C  368
+  MISATTRIBUTION  -> CORR   28  MISA   10  FABR    0  NO_C   20
+  FABRICATION     -> CORR    8  MISA    0  FABR    1  NO_C    5
+  oracle FAB: 8/14 -> CORRECT  (answer_correct 8/14)
+  gate MIS zone D<lo      MIS fixed 18/39  FAB fixed 2/5  C broken 170/535  net -150  precision 0.9879 -> 0.9639
+  gate FAB zone lo<=D<hi  MIS fixed 10/19  FAB fixed 2/2  C broken 253/1023  net -241  precision 0.9879 -> 0.9494
+  gate all D<hi           MIS fixed 28/58  FAB fixed 4/7  C broken 423/1558  net -391  precision 0.9879 -> 0.9255
+
+--- amp_random0_a2  (1630 rows)
+  CORRECT         -> CORR  749  MISA   11  FABR    5  NO_C  793
+  MISATTRIBUTION  -> CORR   14  MISA    4  FABR    0  NO_C   40
+  FABRICATION     -> CORR    3  MISA    2  FABR    1  NO_C    8
+  oracle FAB: 3/14 -> CORRECT  (answer_correct 5/14)
+  gate MIS zone D<lo      MIS fixed 9/39  FAB fixed 0/5  C broken 296/535  net -287  precision 0.9879 -> 0.9421
+  gate FAB zone lo<=D<hi  MIS fixed 5/19  FAB fixed 2/2  C broken 513/1023  net -506  precision 0.9879 -> 0.9072
+  gate all D<hi           MIS fixed 14/58  FAB fixed 2/7  C broken 809/1558  net -793  precision 0.9879 -> 0.8614
+
+--- steer_err_mid_a1  (1630 rows)
+  CORRECT         -> CORR 1329  MISA   12  FABR    7  NO_C  210
+  MISATTRIBUTION  -> CORR   29  MISA   18  FABR    0  NO_C   11
+  FABRICATION     -> CORR    6  MISA    2  FABR    3  NO_C    3
+  oracle FAB: 6/14 -> CORRECT  (answer_correct 7/14)
+  gate MIS zone D<lo      MIS fixed 18/39  FAB fixed 2/5  C broken 92/535  net -72  precision 0.9879 -> 0.9764
+  gate FAB zone lo<=D<hi  MIS fixed 11/19  FAB fixed 1/2  C broken 137/1023  net -125  precision 0.9879 -> 0.9679
+  gate all D<hi           MIS fixed 29/58  FAB fixed 3/7  C broken 229/1558  net -197  precision 0.9879 -> 0.9565
+
+--- steer_fab_mid_a1  (1630 rows)
+  CORRECT         -> CORR 1274  MISA   16  FABR    7  NO_C  261
+  MISATTRIBUTION  -> CORR   41  MISA    7  FABR    0  NO_C   10
+  FABRICATION     -> CORR    8  MISA    1  FABR    1  NO_C    4
+  oracle FAB: 8/14 -> CORRECT  (answer_correct 7/14)
+  gate MIS zone D<lo      MIS fixed 29/39  FAB fixed 3/5  C broken 121/535  net -89  precision 0.9879 -> 0.9737
+  gate FAB zone lo<=D<hi  MIS fixed 12/19  FAB fixed 1/2  C broken 163/1023  net -150  precision 0.9879 -> 0.9639
+  gate all D<hi           MIS fixed 41/58  FAB fixed 4/7  C broken 284/1558  net -239  precision 0.9879 -> 0.9498
+
+--- sup_fab_heads_b1  (1630 rows)
+  CORRECT         -> CORR 1169  MISA   14  FABR    8  NO_C  367
+  MISATTRIBUTION  -> CORR   26  MISA   16  FABR    0  NO_C   16
+  FABRICATION     -> CORR    7  MISA    1  FABR    2  NO_C    3
+  oracle FAB: 7/14 -> CORRECT  (answer_correct 7/14)
+  gate MIS zone D<lo      MIS fixed 15/39  FAB fixed 2/5  C broken 155/535  net -138  precision 0.9879 -> 0.9659
+  gate FAB zone lo<=D<hi  MIS fixed 11/19  FAB fixed 1/2  C broken 234/1023  net -222  precision 0.9879 -> 0.9525
+  gate all D<hi           MIS fixed 26/58  FAB fixed 3/7  C broken 389/1558  net -360  precision 0.9879 -> 0.9305
+

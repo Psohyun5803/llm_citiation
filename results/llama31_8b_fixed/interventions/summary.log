@@ -1,0 +1,203 @@
+Citation-position interventions, Llama-3.1-8B-Instruct, PopQA TEST (fixed spans)
+TEST rows 6269 (C 6193), candidates D < tau_hi: 1623 (C 1558 / MIS 58 / FAB 7); citation precision before 0.9879
+head sets: critical ['L13H18', 'L17H24', 'L13H1']; mis_heads ['L8H11', 'L4H16', 'L2H22']; fab_heads ['L9H13', 'L7H20', 'L2H22']; band_early ['L8H10', 'L9H21', 'L9H30']; band_mid ['L18H22', 'L17H26', 'L16H11']; band_late ['L27H5', 'L24H27', 'L21H8']; random0 ['L20H14', 'L16H13', 'L27H7']; random1 ['L0H16', 'L2H11', 'L1H9']; random2 ['L20H26', 'L16H5', 'L29H7']
+
+=================== gate tau_hi(3-class) ===================
+1 amplification: critical vs random heads   [gate tau_hi(3-class): D < +0.276, abstain-instead precision 0.9976]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  base                            0/58        0/1558    0/7      +0  0.9879 -> 0.9879
+  amp_crit_a1                     4/58      179/1558    2/7    -175  0.9879 -> 0.9600
+  amp_crit_a2                     8/58      334/1558    4/7    -326  0.9879 -> 0.9359
+  amp_crit_a4                    11/58      518/1558    4/7    -507  0.9879 -> 0.9070
+  amp_random0_a1                  1/58       21/1558    1/7     -20  0.9879 -> 0.9847
+  amp_random1_a1                  0/58        1/1558    0/7      -1  0.9879 -> 0.9877
+  amp_random2_a1                  0/58        7/1558    0/7      -7  0.9879 -> 0.9868
+  amp_random0_a2                  2/58       51/1558    2/7     -49  0.9879 -> 0.9801
+  amp_random1_a2                  0/58        5/1558    0/7      -5  0.9879 -> 0.9871
+  amp_random2_a2                  0/58       14/1558    0/7     -14  0.9879 -> 0.9856
+  amp_random0_a4                  6/58      133/1558    2/7    -127  0.9879 -> 0.9676
+  amp_random1_a4                  0/58        7/1558    0/7      -7  0.9879 -> 0.9868
+  amp_random2_a4                  3/58       26/1558    0/7     -23  0.9879 -> 0.9842
+
+3 suppression: MIS-/FAB-associated heads vs random   [gate tau_hi(3-class): D < +0.276, abstain-instead precision 0.9976]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  sup_mis_heads_b0.5              0/58       23/1558    0/7     -23  0.9879 -> 0.9842
+  sup_fab_heads_b0.5              0/58       16/1558    0/7     -16  0.9879 -> 0.9853
+  sup_random0_b0.5                0/58       15/1558    0/7     -15  0.9879 -> 0.9855
+  sup_random1_b0.5                0/58        0/1558    0/7      +0  0.9879 -> 0.9879
+  sup_random2_b0.5                0/58        1/1558    0/7      -1  0.9879 -> 0.9877
+  sup_mis_heads_b1                3/58       67/1558    1/7     -64  0.9879 -> 0.9777
+  sup_fab_heads_b1                2/58       50/1558    0/7     -48  0.9879 -> 0.9802
+  sup_random0_b1                  2/58       24/1558    0/7     -22  0.9879 -> 0.9844
+  sup_random1_b1                  0/58        0/1558    0/7      +0  0.9879 -> 0.9879
+  sup_random2_b1                  0/58        2/1558    0/7      -2  0.9879 -> 0.9876
+
+2+5 contrastive steering (vector x layer band x alpha)   [gate tau_hi(3-class): D < +0.276, abstain-instead precision 0.9976]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  steer_err_early_a1              0/58       14/1558    1/7     -14  0.9879 -> 0.9856
+  steer_err_early_a2              0/58       32/1558    1/7     -32  0.9879 -> 0.9828
+  steer_err_early_a4              2/58       65/1558    1/7     -63  0.9879 -> 0.9778
+  steer_err_mid_a1                0/58       56/1558    1/7     -56  0.9879 -> 0.9789
+  steer_err_mid_a2                2/58       99/1558    1/7     -97  0.9879 -> 0.9724
+  steer_err_mid_a4                7/58      155/1558    2/7    -148  0.9879 -> 0.9643
+  steer_err_late_a1               0/58       32/1558    2/7     -32  0.9879 -> 0.9828
+  steer_err_late_a2               1/58       49/1558    2/7     -48  0.9879 -> 0.9802
+  steer_err_late_a4               3/58       99/1558    1/7     -96  0.9879 -> 0.9726
+  steer_err_all3_a1               0/58       81/1558    2/7     -81  0.9879 -> 0.9750
+  steer_err_all3_a2               3/58      127/1558    3/7    -124  0.9879 -> 0.9681
+  steer_err_all3_a4               8/58      192/1558    4/7    -184  0.9879 -> 0.9585
+  steer_mis_early_a1              0/58       18/1558    0/7     -18  0.9879 -> 0.9850
+  steer_mis_early_a2              0/58       39/1558    1/7     -39  0.9879 -> 0.9817
+  steer_mis_early_a4              3/58       83/1558    1/7     -80  0.9879 -> 0.9751
+  steer_mis_mid_a1                0/58       59/1558    1/7     -59  0.9879 -> 0.9785
+  steer_mis_mid_a2                1/58       93/1558    1/7     -92  0.9879 -> 0.9732
+  steer_mis_mid_a4                6/58      143/1558    1/7    -137  0.9879 -> 0.9660
+  steer_mis_late_a1               1/58       49/1558    2/7     -48  0.9879 -> 0.9802
+  steer_mis_late_a2               2/58       91/1558    2/7     -89  0.9879 -> 0.9737
+  steer_mis_late_a4               4/58      146/1558    3/7    -142  0.9879 -> 0.9652
+  steer_mis_all3_a1               0/58       95/1558    2/7     -95  0.9879 -> 0.9727
+  steer_mis_all3_a2               4/58      152/1558    4/7    -148  0.9879 -> 0.9643
+  steer_mis_all3_a4               8/58      198/1558    4/7    -190  0.9879 -> 0.9576
+  steer_fab_early_a1              0/58       25/1558    1/7     -25  0.9879 -> 0.9839
+  steer_fab_early_a2              1/58       62/1558    1/7     -61  0.9879 -> 0.9781
+  steer_fab_early_a4              3/58      105/1558    2/7    -102  0.9879 -> 0.9716
+  steer_fab_mid_a1                1/58       83/1558    1/7     -82  0.9879 -> 0.9748
+  steer_fab_mid_a2               11/58      154/1558    2/7    -143  0.9879 -> 0.9651
+  steer_fab_mid_a4               13/58      237/1558    3/7    -224  0.9879 -> 0.9521
+  steer_fab_late_a1               1/58        8/1558    0/7      -7  0.9879 -> 0.9868
+  steer_fab_late_a2               2/58       33/1558    1/7     -31  0.9879 -> 0.9829
+  steer_fab_late_a4               5/58       73/1558    1/7     -68  0.9879 -> 0.9770
+  steer_fab_all3_a1               5/58       96/1558    3/7     -91  0.9879 -> 0.9734
+  steer_fab_all3_a2              13/58      179/1558    3/7    -166  0.9879 -> 0.9614
+  steer_fab_all3_a4              20/58      290/1558    2/7    -270  0.9879 -> 0.9448
+
+5 amplification of the best-tracking heads per layer band   [gate tau_hi(3-class): D < +0.276, abstain-instead precision 0.9976]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  amp_band_early_a1               0/58        6/1558    0/7      -6  0.9879 -> 0.9869
+  amp_band_early_a2               0/58       20/1558    1/7     -20  0.9879 -> 0.9847
+  amp_band_early_a4               1/58       44/1558    1/7     -43  0.9879 -> 0.9810
+  amp_band_mid_a1                 0/58       29/1558    1/7     -29  0.9879 -> 0.9833
+  amp_band_mid_a2                 4/58       81/1558    2/7     -77  0.9879 -> 0.9756
+  amp_band_mid_a4                 7/58      157/1558    2/7    -150  0.9879 -> 0.9639
+  amp_band_late_a1                1/58       50/1558    2/7     -49  0.9879 -> 0.9801
+  amp_band_late_a2                3/58      104/1558    2/7    -101  0.9879 -> 0.9718
+  amp_band_late_a4                9/58      131/1558    2/7    -122  0.9879 -> 0.9684
+
+4 adaptive strength a = k (tau_hi - D)   [gate tau_hi(3-class): D < +0.276, abstain-instead precision 0.9976]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  adapt_crit_k2                   6/58      187/1558    3/7    -181  0.9879 -> 0.9590
+  adapt_crit_k4                   9/58      283/1558    4/7    -274  0.9879 -> 0.9442
+  adapt_crit_k8                   9/58      358/1558    4/7    -349  0.9879 -> 0.9322
+
+=================== gate tau_lo(3-class) ===================
+1 amplification: critical vs random heads   [gate tau_lo(3-class): D < -0.159, abstain-instead precision 0.9944]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  base                            0/39        0/535     0/5      +0  0.9879 -> 0.9879
+  amp_crit_a1                     4/39      129/535     2/5    -125  0.9879 -> 0.9679
+  amp_crit_a2                     7/39      217/535     4/5    -210  0.9879 -> 0.9544
+  amp_crit_a4                     7/39      281/535     4/5    -274  0.9879 -> 0.9442
+  amp_random0_a1                  1/39       12/535     1/5     -11  0.9879 -> 0.9861
+  amp_random1_a1                  0/39        1/535     0/5      -1  0.9879 -> 0.9877
+  amp_random2_a1                  0/39        3/535     0/5      -3  0.9879 -> 0.9874
+  amp_random0_a2                  2/39       22/535     2/5     -20  0.9879 -> 0.9847
+  amp_random1_a2                  0/39        4/535     0/5      -4  0.9879 -> 0.9872
+  amp_random2_a2                  0/39        8/535     0/5      -8  0.9879 -> 0.9866
+  amp_random0_a4                  4/39       43/535     2/5     -39  0.9879 -> 0.9817
+  amp_random1_a4                  0/39        4/535     0/5      -4  0.9879 -> 0.9872
+  amp_random2_a4                  1/39       12/535     0/5     -11  0.9879 -> 0.9861
+
+3 suppression: MIS-/FAB-associated heads vs random   [gate tau_lo(3-class): D < -0.159, abstain-instead precision 0.9944]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  sup_mis_heads_b0.5              0/39       13/535     0/5     -13  0.9879 -> 0.9858
+  sup_fab_heads_b0.5              0/39        9/535     0/5      -9  0.9879 -> 0.9864
+  sup_random0_b0.5                0/39        6/535     0/5      -6  0.9879 -> 0.9869
+  sup_random1_b0.5                0/39        0/535     0/5      +0  0.9879 -> 0.9879
+  sup_random2_b0.5                0/39        1/535     0/5      -1  0.9879 -> 0.9877
+  sup_mis_heads_b1                2/39       30/535     1/5     -28  0.9879 -> 0.9834
+  sup_fab_heads_b1                2/39       20/535     0/5     -18  0.9879 -> 0.9850
+  sup_random0_b1                  1/39        8/535     0/5      -7  0.9879 -> 0.9868
+  sup_random1_b1                  0/39        0/535     0/5      +0  0.9879 -> 0.9879
+  sup_random2_b1                  0/39        2/535     0/5      -2  0.9879 -> 0.9876
+
+2+5 contrastive steering (vector x layer band x alpha)   [gate tau_lo(3-class): D < -0.159, abstain-instead precision 0.9944]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  steer_err_early_a1              0/39        9/535     1/5      -9  0.9879 -> 0.9864
+  steer_err_early_a2              0/39       23/535     1/5     -23  0.9879 -> 0.9842
+  steer_err_early_a4              1/39       43/535     1/5     -42  0.9879 -> 0.9812
+  steer_err_mid_a1                0/39       45/535     1/5     -45  0.9879 -> 0.9807
+  steer_err_mid_a2                1/39       70/535     1/5     -69  0.9879 -> 0.9769
+  steer_err_mid_a4                3/39       82/535     2/5     -79  0.9879 -> 0.9753
+  steer_err_late_a1               0/39       22/535     2/5     -22  0.9879 -> 0.9844
+  steer_err_late_a2               1/39       36/535     2/5     -35  0.9879 -> 0.9823
+  steer_err_late_a4               3/39       71/535     1/5     -68  0.9879 -> 0.9770
+  steer_err_all3_a1               0/39       64/535     2/5     -64  0.9879 -> 0.9777
+  steer_err_all3_a2               2/39       95/535     3/5     -93  0.9879 -> 0.9730
+  steer_err_all3_a4               5/39      115/535     4/5    -110  0.9879 -> 0.9703
+  steer_mis_early_a1              0/39       11/535     0/5     -11  0.9879 -> 0.9861
+  steer_mis_early_a2              0/39       24/535     1/5     -24  0.9879 -> 0.9840
+  steer_mis_early_a4              2/39       52/535     1/5     -50  0.9879 -> 0.9799
+  steer_mis_mid_a1                0/39       44/535     1/5     -44  0.9879 -> 0.9809
+  steer_mis_mid_a2                0/39       68/535     1/5     -68  0.9879 -> 0.9770
+  steer_mis_mid_a4                4/39       72/535     1/5     -68  0.9879 -> 0.9770
+  steer_mis_late_a1               1/39       36/535     2/5     -35  0.9879 -> 0.9823
+  steer_mis_late_a2               2/39       67/535     2/5     -65  0.9879 -> 0.9775
+  steer_mis_late_a4               4/39      103/535     3/5     -99  0.9879 -> 0.9721
+  steer_mis_all3_a1               0/39       68/535     2/5     -68  0.9879 -> 0.9770
+  steer_mis_all3_a2               3/39      102/535     4/5     -99  0.9879 -> 0.9721
+  steer_mis_all3_a4               6/39      112/535     4/5    -106  0.9879 -> 0.9710
+  steer_fab_early_a1              0/39       16/535     1/5     -16  0.9879 -> 0.9853
+  steer_fab_early_a2              0/39       35/535     1/5     -35  0.9879 -> 0.9823
+  steer_fab_early_a4              1/39       57/535     2/5     -56  0.9879 -> 0.9789
+  steer_fab_mid_a1                0/39       55/535     1/5     -55  0.9879 -> 0.9791
+  steer_fab_mid_a2                7/39       78/535     2/5     -71  0.9879 -> 0.9766
+  steer_fab_mid_a4                6/39       83/535     2/5     -77  0.9879 -> 0.9756
+  steer_fab_late_a1               0/39        4/535     0/5      -4  0.9879 -> 0.9872
+  steer_fab_late_a2               0/39       10/535     1/5     -10  0.9879 -> 0.9863
+  steer_fab_late_a4               1/39       25/535     1/5     -24  0.9879 -> 0.9840
+  steer_fab_all3_a1               2/39       55/535     3/5     -53  0.9879 -> 0.9794
+  steer_fab_all3_a2               9/39       88/535     3/5     -79  0.9879 -> 0.9753
+  steer_fab_all3_a4              12/39      123/535     1/5    -111  0.9879 -> 0.9702
+
+5 amplification of the best-tracking heads per layer band   [gate tau_lo(3-class): D < -0.159, abstain-instead precision 0.9944]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  amp_band_early_a1               0/39        3/535     0/5      -3  0.9879 -> 0.9874
+  amp_band_early_a2               0/39       11/535     1/5     -11  0.9879 -> 0.9861
+  amp_band_early_a4               0/39       18/535     1/5     -18  0.9879 -> 0.9850
+  amp_band_mid_a1                 0/39       16/535     1/5     -16  0.9879 -> 0.9853
+  amp_band_mid_a2                 2/39       35/535     2/5     -33  0.9879 -> 0.9826
+  amp_band_mid_a4                 4/39       49/535     2/5     -45  0.9879 -> 0.9807
+  amp_band_late_a1                1/39       39/535     2/5     -38  0.9879 -> 0.9818
+  amp_band_late_a2                3/39       78/535     2/5     -75  0.9879 -> 0.9759
+  amp_band_late_a4                8/39       91/535     2/5     -83  0.9879 -> 0.9746
+
+4 adaptive strength a = k (tau_hi - D)   [gate tau_lo(3-class): D < -0.159, abstain-instead precision 0.9944]
+  condition                      MIS fixed    C broken  FAB chg   net  precision
+  adapt_crit_k2                   6/39      167/535     3/5    -161  0.9879 -> 0.9622
+  adapt_crit_k4                   9/39      236/535     4/5    -227  0.9879 -> 0.9517
+  adapt_crit_k8                   7/39      252/535     4/5    -245  0.9879 -> 0.9488
+
+4 piecewise adaptive (critical heads): weak a on -0.159 <= D < +0.276 (FAB zone), strong a on D < -0.159 (MIS zone)
+  a_weak a_strong   MIS fixed    C broken  FAB chg   net  precision
+       0        1    4/58      129/1558    2/7    -125  0.9879 -> 0.9679
+       0        2    7/58      217/1558    4/7    -210  0.9879 -> 0.9544
+       0        4    7/58      281/1558    4/7    -274  0.9879 -> 0.9442
+       1        1    4/58      179/1558    2/7    -175  0.9879 -> 0.9600
+       1        2    7/58      267/1558    4/7    -260  0.9879 -> 0.9464
+       1        4    7/58      331/1558    4/7    -324  0.9879 -> 0.9362
+       2        2    8/58      334/1558    4/7    -326  0.9879 -> 0.9359
+       2        4    8/58      398/1558    4/7    -390  0.9879 -> 0.9257
+       4        4   11/58      518/1558    4/7    -507  0.9879 -> 0.9070
+
+top-10 (condition, gate) by net = MIS fixed - C broken:
+  sup_random2_b0.5             train5%          net +0  MIS fixed 0/22  C broken 0  precision 0.9879 (abstain 0.9914)
+  sup_random1_b1               train5%          net +0  MIS fixed 0/22  C broken 0  precision 0.9879 (abstain 0.9914)
+  sup_random1_b1               train20%         net +0  MIS fixed 0/56  C broken 0  precision 0.9879 (abstain 0.9974)
+  sup_random1_b1               train10%         net +0  MIS fixed 0/42  C broken 0  precision 0.9879 (abstain 0.9948)
+  sup_random1_b1               tau_lo(3-class)  net +0  MIS fixed 0/39  C broken 0  precision 0.9879 (abstain 0.9944)
+  sup_random1_b1               tau_hi(3-class)  net +0  MIS fixed 0/58  C broken 0  precision 0.9879 (abstain 0.9976)
+  sup_random1_b0.5             train5%          net +0  MIS fixed 0/22  C broken 0  precision 0.9879 (abstain 0.9914)
+  sup_random1_b0.5             train20%         net +0  MIS fixed 0/56  C broken 0  precision 0.9879 (abstain 0.9974)
+  sup_random1_b0.5             train10%         net +0  MIS fixed 0/42  C broken 0  precision 0.9879 (abstain 0.9948)
+  sup_random1_b0.5             tau_lo(3-class)  net +0  MIS fixed 0/39  C broken 0  precision 0.9879 (abstain 0.9944)
+
+conditions present: 71

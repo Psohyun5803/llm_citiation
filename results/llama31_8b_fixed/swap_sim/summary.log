@@ -1,0 +1,28 @@
+llama31_8b_fixed: TEST n 6269 (C 6193 / MIS 62 / FAB 14), critical heads ['L13H18', 'L17H24', 'L13H1']
+support set from judge supported_by on 433 rows, else {cited, evidence}
+swap target correct if applied to every row:  C 5.8%  MIS 85.5%  FAB 0.0%
+base citation precision 0.9879  (errors 76)
+
+  policy                      swap  abst  cover | MIS fix MIS abs FAB abs |  C brk  C abs | err left precision
+  base                           0     0 100.0% |    0/62    0/62    0/14 |      0      0 |       76    0.9879
+  abstain  D<q1% (-0.65)         0    58  99.1% |    0/62    6/62    0/14 |      0     52 |       70    0.9887
+  swap     D<q1% (-0.65)        58     0 100.0% |    6/62    0/62    0/14 |     10      0 |       80    0.9872
+  abstain  D<q2% (-0.54)         0   118  98.1% |    0/62   10/62    0/14 |      0    108 |       66    0.9893
+  swap     D<q2% (-0.54)       118     0 100.0% |   10/62    0/62    0/14 |     36      0 |      102    0.9837
+  abstain  D<q5% (-0.34)         0   317  94.9% |    0/62   22/62    3/14 |      0    292 |       51    0.9914
+  swap     D<q5% (-0.34)       317     0 100.0% |   19/62    0/62    0/14 |    148      0 |      205    0.9673
+  abstain  D<q10% (-0.11)        0   649  89.6% |    0/62   42/62    5/14 |      0    602 |       29    0.9948
+  swap     D<q10% (-0.11)      649     0 100.0% |   37/62    0/62    0/14 |    378      0 |      417    0.9335
+  abstain  D<q20% (+0.17)        0  1272  79.7% |    0/62   56/62    7/14 |      0   1209 |       13    0.9974
+  swap     D<q20% (+0.17)     1272     0 100.0% |   48/62    0/62    0/14 |    918      0 |      946    0.8491
+
+  swap     D<+0.0              868     0 100.0% |   41/62    0/62    0/14 |    559      0 |      594    0.9052
+  swap     D<-0.2              509     0 100.0% |   29/62    0/62    0/14 |    275      0 |      322    0.9486
+  swap     D<-0.4              240     0 100.0% |   16/62    0/62    0/14 |    102      0 |      162    0.9742
+  swap     D<-0.6               85     0 100.0% |    9/62    0/62    0/14 |     21      0 |       88    0.9860
+  swap     D<lo (-0.16)        579     0 100.0% |   34/62    0/62    0/14 |    326      0 |      368    0.9413
+  hybrid   swap<lo,abst<hi     579  1044  83.3% |   34/62   19/62    2/14 |    326   1023 |      347    0.9336
+  abstain  D<hi (+0.28)          0  1623  74.1% |    0/62   58/62    7/14 |      0   1558 |       11    0.9976
+
+best swap on the grid: q 0.25% tau -0.816 precision 0.9879 (MIS fixed 0, C broken 0)
+Wrote results/llama31_8b_fixed/swap_sim/summary.json

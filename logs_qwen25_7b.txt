@@ -1,0 +1,8 @@
+[Mon Nov 16 07:42:31 PM KST 2026] 1. generate (Qwen/Qwen2.5-7B-Instruct, greedy, max 100 new tokens, raw prompt)
+/home/sohyun38/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:1061: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+59766 instances to process
+Resuming: 0 instances already done across all shard files, skipping those
+59766 instances remaining overall; this shard (0/1) handles 59766
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:11,  4.76it/s]Loading weights:   8%|▊         | 27/339 [00:00<00:03, 102.39it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:01, 149.08it/s]Loading weights:  24%|██▍       | 83/339 [00:00<00:01, 201.12it/s]Loading weights:  31%|███▏      | 106/339 [00:00<00:01, 207.89it/s]Loading weights:  38%|███▊      | 129/339 [00:00<00:01, 208.56it/s]Loading weights:  45%|████▌     | 154/339 [00:00<00:00, 219.61it/s]Loading weights:  53%|█████▎    | 181/339 [00:00<00:00, 234.60it/s]Loading weights:  61%|██████    | 207/339 [00:01<00:00, 234.90it/s]Loading weights:  69%|██████▊   | 233/339 [00:01<00:00, 239.47it/s]Loading weights:  76%|███████▌  | 258/339 [00:01<00:00, 234.02it/s]Loading weights:  84%|████████▍ | 285/339 [00:01<00:00, 243.46it/s]Loading weights:  91%|█████████▏| 310/339 [00:01<00:00, 239.24it/s]Loading weights:  99%|█████████▉| 335/339 [00:01<00:00, 236.00it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 211.92it/s]
+[16/59766] rate=3.81/s eta=261.4min

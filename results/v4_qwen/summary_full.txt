@@ -1,0 +1,45 @@
+====================================================================================================
+data/popqa_v4/qwen/full_gen_chat.judged.jsonl  rows 19740
+====================================================================================================
+  CORRECT         14566/19740 (73.8%)
+  MISATTRIBUTION  1578/19740 (8.0%)
+  FABRICATION     2929/19740 (14.8%)
+  FAB_OOR         4/19740 (0.0%)
+  REFUSAL         472/19740 (2.4%)
+  NO_CITATION     191/19740 (1.0%)
+  error rate among in-range answer citations: 4507/19073 (23.6%)  (MIS 1578, FAB 2929)
+  answer_correct overall 16228/19740 (82.2%)
+  response has >1 citation marker: 337/19740 (1.7%)
+  teacher-forced reproducible up to citation (tf_ok): 13778/19740 (69.8%)  by label: CORR 11283/14566 (77.5%)  MISA 895/1578 (56.7%)  FABR 1450/2929 (49.5%)  FAB_ 0/4 (0.0%)  REFU 132/472 (28.0%)  NO_C 18/191 (9.4%)
+  by evidence position:
+    ev 1 n 3948  CORR  67.9%  MISA  13.8%  FABR  13.7%  FAB_   0.0%  REFU   3.6%  NO_C   1.0%
+    ev 2 n 3948  CORR  74.8%  MISA   7.2%  FABR  15.2%  FAB_   0.0%  REFU   2.1%  NO_C   0.8%
+    ev 3 n 3948  CORR  75.3%  MISA   7.0%  FABR  14.5%  FAB_   0.0%  REFU   2.0%  NO_C   1.1%
+    ev 4 n 3948  CORR  76.3%  MISA   5.4%  FABR  15.1%  FAB_   0.0%  REFU   2.1%  NO_C   1.1%
+    ev 5 n 3948  CORR  74.7%  MISA   6.7%  FABR  15.7%  FAB_   0.1%  REFU   2.1%  NO_C   0.8%
+  by relation:
+    screenwriter  n 5640  CORR  67.1%  MISA   4.5%  FABR  22.4%  FAB_   0.0%  REFU   4.4%  NO_C   1.5%
+    director      n 5065  CORR  85.1%  MISA   5.9%  FABR   8.0%  FAB_   0.1%  REFU   0.7%  NO_C   0.3%
+    author        n 2780  CORR  81.3%  MISA   7.8%  FABR  10.0%  FAB_   0.0%  REFU   0.4%  NO_C   0.5%
+    composer      n 2360  CORR  73.0%  MISA   8.1%  FABR  15.5%  FAB_   0.0%  REFU   2.8%  NO_C   0.7%
+    capital       n 2175  CORR  60.2%  MISA  24.6%  FABR  10.6%  FAB_   0.0%  REFU   2.7%  NO_C   1.9%
+    father        n 1175  CORR  67.4%  MISA   4.9%  FABR  23.5%  FAB_   0.0%  REFU   3.1%  NO_C   1.2%
+    mother        n  545  CORR  71.4%  MISA   4.2%  FABR  19.8%  FAB_   0.0%  REFU   3.5%  NO_C   1.1%
+  MIS whose cited source contains a gold-answer word (should be 0 by construction): 0
+  cited number distribution: {1: 3237, 2: 3813, 3: 3769, 4: 4180, 5: 4491, 1959: 1, 1994: 1, 2013: 1, 2014: 1}
+   [MISA ev 1 cited 4] 'The capital of Tikhvinsky District is Tikhvin [4].'
+   [MISA ev 3 cited 5] 'The capital of Israel is Jerusalem [5].'
+   [MISA ev 2 cited 4] 'The screenwriter for Chef is not directly mentioned in the provided sources, but based on the context, it can be inferred that the screenplay was likely written by Jon Favreau, as he is the director and a key figure in t'
+   [MISA ev 5 cited 4] 'The capital of the Province of New Jersey is Elizabeth [4].'
+   [FABR ev 3 cited 5] "The father of Christian V of Denmark is not directly stated in the provided sources, but based on the information about Christian V's children and his wife [5],"
+   [FABR ev 5 cited 5] 'The composer of "Just So" is Anthony Drewe and George St [5].'
+   [FABR ev 3 cited 5] 'The capital of the Maitraka kingdom was Valabhi [5].'
+   [FABR ev 1 cited 1] 'B. J. Novak was the screenwriter for "The Injury" [1].'
+   [REFU ev 5 cited None] 'The author of "The Wall" is not mentioned in the provided sources [1-2-3\\4\\5].'
+   [REFU ev 4 cited 4] 'The capital of Calhoun County is not provided in the given sources. However, the sources describe various aspects of the county such as its population, demographics, and infrastructure [4].'
+   [REFU ev 1 cited 2] 'The sources do not provide specific information about the screenwriter for the film "Nevada." However, based on the context provided, it seems the film was likely written by the same writer who worked on "West of the Pec'
+   [REFU ev 1 cited None] 'The capital of Nelson County is not provided in the given sources [1-5].'
+   [NO_C ev 1 cited None] 'The screenwriter for "Fire" is not directly mentioned in the provided sources, but based on the context, it can be inferred that the episode was part of the X-Files series, and the writers of the X-Files series include C'
+   [NO_C ev 3 cited None] 'The capital of Sweden is Stockholm [none of the provided sources directly state the capital, but based on general knowledge, the capital of Sweden is Stockholm].'
+   [NO_C ev 2 cited None] 'The screenwriter for Blue Jasmine is not directly mentioned in the provided sources [1-5].'
+   [NO_C ev 3 cited None] 'The screenwriter for "3" was Glen Morgan, James Wong, and Chris Ruppenthal [3).'
