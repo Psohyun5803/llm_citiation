@@ -34,7 +34,7 @@ os.environ.setdefault("TORCH_DISABLE_NATIVE_JIT", "1")
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import K, reader_heads  # noqa: E402
+from common import K, done_keys, reader_heads  # noqa: E402
 
 ROOT = HERE.parent.parent
 R = ROOT / os.environ.get("V4_RES", "results/v4")
@@ -90,7 +90,7 @@ def main():
         return g
 
     out = Path(a.out)
-    done = {json.loads(l)["instance_key"] for l in open(out)} if out.exists() else set()
+    done = done_keys(out)
     f = open(out, "a")
     t0 = time.time()
     for n, (t, k) in enumerate(pick):

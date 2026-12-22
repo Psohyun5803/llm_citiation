@@ -35,7 +35,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import K  # noqa: E402
+from common import K, done_keys  # noqa: E402
 
 ROOT = HERE.parent.parent
 R = ROOT / os.environ.get("V4_RES", "results/v4")
@@ -172,7 +172,7 @@ def main():
                 conds.append((f"steer:{k}:{b:g}:{tg}", ("steer", k, b, tg)))
 
     out = Path(a.out)
-    done = {json.loads(l)["instance_key"] for l in open(out)} if out.exists() else set()
+    done = done_keys(out)
     f = open(out, "a")
     t0 = time.time()
     for n, t in enumerate(targets):

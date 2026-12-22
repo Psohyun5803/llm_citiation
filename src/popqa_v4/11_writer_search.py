@@ -34,7 +34,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import K  # noqa: E402
+from common import K, Checkpoint, save_npz_atomic  # noqa: E402
 
 ROOT = HERE.parent.parent
 R = ROOT / os.environ.get("V4_RES", "results/v4")
@@ -100,9 +100,13 @@ def main():
     if a.mode == "dla":
         pick = [r for r in rows if r["label_final"] == "CORRECT"][: a.n] + [r for r in rows if r["label_final"] == "MISATTRIBUTION"][: a.n]
         N = len(pick)
-        HD = np.zeros((N, L, H, K), np.float32)
-        MD = np.zeros((N, L, K), np.float32)
+        out_p = R / "writer_dla.npz"
+        ck = Checkpoint(out_p, {"hd": ((N, L, H, K), "float32"), "md": ((N, L, K), "float32")},
+                        meta={"mode": "dla", "model": p2.MODEL_ID, "keys": [r["instance_key"] for r in pick]})
+        HD, MD = ck["hd"], ck["md"]
         for i, r in enumerate(pick):
+            if i < ck.start:
+                continue
             cache, last = prefix(r)
             cap = {}
             hooks = [(f"blocks.{l}.attn.hook_z", (lambda l: lambda z, hook: cap.__setitem__(("z", l), z[0, -1].float()))(l)) for l in range(L)]
@@ -116,11 +120,15 @@ def main():
                 HD[i, l] = (hd - hd.mean(-1, keepdim=True)).cpu().numpy()
                 md = cap[("m", l)] @ proj
                 MD[i, l] = (md - md.mean()).cpu().numpy()
+            if (i + 1) % 20 == 0:
+                ck.mark(i + 1)
             if i % 50 == 0:
                 print(f"  {i + 1}/{N}  {(time.time() - t0) / 60:.1f} min", flush=True)
-        np.savez_compressed(R / "writer_dla.npz", head=HD, mlp=MD, label=np.array([r["label_final"] for r in pick]),
-                            cited=np.array([r["cited"] for r in pick]), evidence=np.array([r["evidence_position"] for r in pick]),
-                            instance_key=np.array([r["instance_key"] for r in pick]))
+        ck.mark(N)
+        save_npz_atomic(out_p, head=np.asarray(HD), mlp=np.asarray(MD), label=np.array([r["label_final"] for r in pick]),
+                        cited=np.array([r["cited"] for r in pick]), evidence=np.array([r["evidence_position"] for r in pick]),
+                        instance_key=np.array([r["instance_key"] for r in pick]))
+        ck.cleanup()
 
     elif a.mode == "patch":
         byq = defaultdict(list)
@@ -136,11 +144,20 @@ def main():
         rng.shuffle(pairs)
         pairs = pairs[: a.n]
         P = len(pairs)
-        EH = np.zeros((P, L, H), np.float32)
-        EM = np.zeros((P, L), np.float32)
-        ER = np.zeros((P, L), np.float32)
-        info = []
+        out_p = R / "writer_patch.npz"
+        ck = Checkpoint(out_p, {"eh": ((P, L, H), "float32"), "em": ((P, L), "float32"), "er": ((P, L), "float32"),
+                                "lab": ((P, 2), "float64")},
+                        meta={"mode": "patch", "model": p2.MODEL_ID,
+                              "pairs": [[A["instance_key"], B["instance_key"]] for A, B in pairs]})
+        EH, EM, ER, LAB = ck["eh"], ck["em"], ck["er"], ck["lab"]
+
+        def save_patch(n):
+            info = [(A["instance_key"], B["instance_key"], float(LAB[j, 0]), float(LAB[j, 1])) for j, (A, B) in enumerate(pairs[:n])]
+            save_npz_atomic(out_p, head=np.asarray(EH[:n]), mlp=np.asarray(EM[:n]), resid=np.asarray(ER[:n]),
+                            pairs=np.array(info, dtype=object))
         for pi, (A, B) in enumerate(pairs):
+            if pi < ck.start:
+                continue
             ca, la = prefix(A)
             src = {}
             hooks = [(f"blocks.{l}.attn.hook_z", (lambda l: lambda z, hook: src.__setitem__(("z", l), z[0, -1].clone()))(l)) for l in range(L)]
@@ -153,7 +170,7 @@ def main():
             ld = lambda lg: (lg[ia] - lg[ib]).item()
             LA, LB = ld(lgA), ld(last_logits(lb, cb))
             den = LA - LB
-            info.append((A["instance_key"], B["instance_key"], LA, LB))
+            LAB[pi] = (LA, LB)
             cB = expand(cb, H)
             ar = torch.arange(H, device=dev)
             for l in range(L):                                   # batch j: head (l, j) patched
@@ -173,9 +190,11 @@ def main():
                 lg = batch_logits(lb, cL, L, hooks)
                 out_arr[pi] = ((lg[:, ia] - lg[:, ib]).cpu().numpy() - LB) / den
             print(f"  pair {pi + 1}/{P}  LA {LA:+.2f} LB {LB:+.2f}  {(time.time() - t0) / 60:.1f} min", flush=True)
-            if (pi + 1) % 10 == 0 or pi + 1 == P:
-                np.savez_compressed(R / "writer_patch.npz", head=EH[: pi + 1], mlp=EM[: pi + 1], resid=ER[: pi + 1],
-                                    pairs=np.array(info, dtype=object))
+            if (pi + 1) % 10 == 0:
+                ck.mark(pi + 1)
+        ck.mark(P)
+        save_patch(P)
+        ck.cleanup()
 
     else:  # steermap
         pre = dict(np.load(R / "attn_chat_pre.npz", allow_pickle=True))
@@ -194,9 +213,14 @@ def main():
                 if t != r["cited"]:
                     pick.append((r, "M", t))
         N = len(pick)
-        DP = np.zeros((N, L, H), np.float32)
-        FL = np.zeros((N, L, H), bool)
+        out_p = R / "steermap.npz"
+        ck = Checkpoint(out_p, {"dp": ((N, L, H), "float32"), "fl": ((N, L, H), "bool")},
+                        meta={"mode": "steermap", "model": p2.MODEL_ID, "beta": a.beta,
+                              "pick": [[r["instance_key"], c, int(t)] for r, c, t in pick]})
+        DP, FL = ck["dp"], ck["fl"]
         for i, (r, c, t) in enumerate(pick):
+            if i < ck.start:
+                continue
             cache, last = prefix(r)
             spans = {int(k): v for k, v in r["spans"].items()}
             s0, s1 = spans[t]
@@ -210,12 +234,16 @@ def main():
                 p = torch.softmax(batch_logits(last, cB, H, [(f"blocks.{l}.attn.hook_attn_scores", f)])[:, dig], -1)
                 DP[i, l] = (p[:, t - 1] - p0).cpu().numpy()
                 FL[i, l] = (p.argmax(-1) + 1 == t).cpu().numpy()
+            if (i + 1) % 10 == 0:
+                ck.mark(i + 1)
             if i % 10 == 0:
                 print(f"  {i + 1}/{N}  {(time.time() - t0) / 60:.1f} min", flush=True)
-        np.savez_compressed(R / "steermap.npz", dp=DP, flip=FL, cls=np.array([c for _, c, _ in pick]),
-                            target=np.array([t for _, _, t in pick]), cited=np.array([r["cited"] for r, _, _ in pick]),
-                            evidence=np.array([r["evidence_position"] for r, _, _ in pick]),
-                            instance_key=np.array([r["instance_key"] for r, _, _ in pick]))
+        ck.mark(N)
+        save_npz_atomic(out_p, dp=np.asarray(DP), flip=np.asarray(FL), cls=np.array([c for _, c, _ in pick]),
+                        target=np.array([t for _, _, t in pick]), cited=np.array([r["cited"] for r, _, _ in pick]),
+                        evidence=np.array([r["evidence_position"] for r, _, _ in pick]),
+                        instance_key=np.array([r["instance_key"] for r, _, _ in pick]))
+        ck.cleanup()
     print("done", flush=True)
 
 

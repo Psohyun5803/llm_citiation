@@ -19,7 +19,7 @@ from pathlib import Path
 os.environ.setdefault("TORCH_DISABLE_NATIVE_JIT", "1")
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import CIT_RE, build_prompt, label  # noqa: E402
+from common import CIT_RE, build_prompt, done_keys, label  # noqa: E402
 
 ROOT = HERE.parent.parent
 
@@ -48,14 +48,14 @@ def main():
     p2 = load_p2()
     model = p2.load_model(a.device)
     tok = model.tokenizer
-    eos = {tok.convert_tokens_to_ids(t) for t in ("<|end_of_text|>", "<|eot_id|>", "<|im_end|>", "<|endoftext|>")
+    eos = {tok.convert_tokens_to_ids(t) for t in ("<|end_of_text|>", "<|eot_id|>", "<|im_end|>", "<|endoftext|>", "<end_of_turn>")
            if t in tok.get_vocab()} | {tok.eos_token_id}
 
     rows = [json.loads(l) for l in open(a.instances)]
     if a.limit:
         rows = rows[: a.limit]
     out = Path(a.out)
-    done = {json.loads(l)["instance_key"] for l in open(out)} if out.exists() else set()
+    done = done_keys(out)
     f = open(out, "a")
     t0 = time.time()
     for n, inst in enumerate(rows):

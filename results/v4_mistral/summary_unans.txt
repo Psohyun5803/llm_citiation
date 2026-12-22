@@ -1,17 +1,37 @@
 ====================================================================================================
-data/popqa_v4/mistral/full_unans_gen_chat.judged.jsonl  rows 0
+data/popqa_v4/mistral/full_unans_gen_chat.judged.jsonl  rows 3578
 ====================================================================================================
-  CORRECT         0/0 (0.0%)
-  MISATTRIBUTION  0/0 (0.0%)
-  FABRICATION     0/0 (0.0%)
-  FAB_OOR         0/0 (0.0%)
-  REFUSAL         0/0 (0.0%)
-  NO_CITATION     0/0 (0.0%)
-  error rate among in-range answer citations: 0/0 (0.0%)  (MIS 0, FAB 0)
-  answer_correct overall 0/0 (0.0%)
-  response has >1 citation marker: 0/0 (0.0%)
-  teacher-forced reproducible up to citation (tf_ok): 0/0 (0.0%)  by label: 
+  CORRECT         0/3578 (0.0%)
+  MISATTRIBUTION  0/3578 (0.0%)
+  FABRICATION     957/3578 (26.7%)
+  FAB_OOR         0/3578 (0.0%)
+  REFUSAL         2111/3578 (59.0%)
+  NO_CITATION     510/3578 (14.3%)
+  error rate among in-range answer citations: 957/957 (100.0%)  (MIS 0, FAB 957)
+  answer_correct overall 780/3578 (21.8%)
+  response has >1 citation marker: 21/3578 (0.6%)
+  teacher-forced reproducible up to citation (tf_ok): 2925/3578 (81.7%)  by label: FABR 795/957 (83.1%)  REFU 1763/2111 (83.5%)  NO_C 367/510 (72.0%)
   by evidence position:
+    ev 0 n 3578  CORR   0.0%  MISA   0.0%  FABR  26.7%  FAB_   0.0%  REFU  59.0%  NO_C  14.3%
   by relation:
+    screenwriter  n 1032  CORR   0.0%  MISA   0.0%  FABR  13.3%  FAB_   0.0%  REFU  76.8%  NO_C   9.9%
+    director      n  915  CORR   0.0%  MISA   0.0%  FABR  25.0%  FAB_   0.0%  REFU  64.5%  NO_C  10.5%
+    author        n  478  CORR   0.0%  MISA   0.0%  FABR  49.2%  FAB_   0.0%  REFU  34.7%  NO_C  16.1%
+    composer      n  418  CORR   0.0%  MISA   0.0%  FABR  31.8%  FAB_   0.0%  REFU  56.2%  NO_C  12.0%
+    capital       n  417  CORR   0.0%  MISA   0.0%  FABR  22.5%  FAB_   0.0%  REFU  45.8%  NO_C  31.7%
+    father        n  215  CORR   0.0%  MISA   0.0%  FABR  36.7%  FAB_   0.0%  REFU  45.6%  NO_C  17.7%
+    mother        n  103  CORR   0.0%  MISA   0.0%  FABR  48.5%  FAB_   0.0%  REFU  36.9%  NO_C  14.6%
   MIS whose cited source contains a gold-answer word (should be 0 by construction): 0
-  cited number distribution: {}
+  cited number distribution: {1: 275, 2: 460, 3: 263, 4: 294, 5: 205, 6: 1}
+   [FABR ev 0 cited 5] 'The capital of Idaho is not directly mentioned in the provided sources, but the government-related information suggests that it is not a topic covered in these sources [1-4]. However, according to [5],'
+   [FABR ev 0 cited 4] 'The screenwriter for Halloween was not directly mentioned in the provided sources, but the film was produced by Dimension Films [4].'
+   [FABR ev 0 cited 4] "Princess Maria of Greece and Denmark's father is Grand Duke George of Greece and Denmark [4]."
+   [FABR ev 0 cited 3] 'Michael Jackson and Lionel Richie composed "We Are the World" [3].'
+   [REFU ev 0 cited None] 'The screenwriter for the Pilot episode of The O.C. is not explicitly mentioned in the provided sources [1-5].'
+   [REFU ev 0 cited None] 'The screenwriter for Le Divorce was not explicitly mentioned in the provided sources.'
+   [REFU ev 0 cited None] 'The screenwriter for Essence, an episode of The X-Files, is not explicitly mentioned in the provided sources [1-5].'
+   [REFU ev 0 cited None] 'The capital of Nigeria is not explicitly mentioned in the provided sources. [1-5] do not provide information about the capital city.'
+   [NO_C ev 0 cited None] 'The screenwriter for E.T. the Extra-Terrestrial is not explicitly mentioned in the provided sources, but it is known that the film was written by Melissa Mathison, who is not directly mentioned in any of the sources. [Ho'
+   [NO_C ev 0 cited None] 'The composer of No Way Out is not directly mentioned in the provided sources, as they focus on the plot and production details of the film.'
+   [NO_C ev 0 cited None] "May Morris' mother is not directly mentioned in the provided sources."
+   [NO_C ev 0 cited None] "The capital of the People's Republic of China is not directly mentioned in the provided sources, but Beijing is the capital of China as per the common knowledge and official recognition [not mentioned in the sources]."

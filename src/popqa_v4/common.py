@@ -174,3 +174,83 @@ def reader_heads():
     cite = _j.load(open(res / "kl_analysis_chat.json"))["track_heads"]
     pre = _j.load(open(res / "kl_analysis_chat_pre.json"))["selected_heads"]["sel:D:MIS_vs_C"]
     return [ph(n) for n in cite], [ph(n) for n in pre]
+
+
+# ---------------------------------------------------------------- resumable outputs
+def done_keys(path, key="instance_key"):
+    """Keys already written to a jsonl output. A process killed mid-write can leave a partial last
+    line: it is cut off here (the file is truncated to the last complete line) so the row is redone."""
+    import json as _j
+    import os as _o
+    if not _o.path.exists(path):
+        return set()
+    with open(path, "rb+") as f:
+        data = f.read()
+        end = data.rfind(b"\n") + 1
+        if end < len(data):
+            f.truncate(end)
+            print(f"[resume] cut a partial last line from {path}", flush=True)
+    return {_j.loads(l)[key] for l in data[:end].decode().splitlines() if l.strip()}
+
+
+def save_npz_atomic(path, **arrays):
+    """np.savez_compressed to a temp file, then rename: a kill never leaves a half-written npz that a
+    later `[ -s file ]` check would mistake for a finished one."""
+    import os as _o
+    import numpy as _np
+    tmp = f"{path}.tmp"
+    with open(tmp, "wb") as f:
+        _np.savez_compressed(f, **arrays)
+    _o.replace(tmp, path)
+
+
+class Checkpoint:
+    """Row-indexed arrays kept as .npy memmaps next to the final output, plus a progress file.
+
+      ck = Checkpoint(out_path, {"raw": ((N, L, H, K), "float32"), ...}, meta={"N": N, "first": key0})
+      for i in range(ck.start, N): ck["raw"][i] = ...; ck.mark(i + 1) every few rows
+      save_npz_atomic(out_path, raw=ck["raw"][:], ...); ck.cleanup()
+
+    Rerunning resumes at the last marked row. meta must match the saved one (same rows, same model
+    shapes); otherwise the checkpoint is discarded and the run starts over."""
+
+    def __init__(self, out_path, arrays, meta):
+        import json as _j
+        import os as _o
+        import numpy as _np
+        self.dir = f"{out_path}.ckpt"
+        self.prog = _o.path.join(self.dir, "progress.json")
+        meta = {**meta, "arrays": {k: [list(s), d] for k, (s, d) in arrays.items()}}
+        self.start = 0
+        if _o.path.exists(self.prog):
+            p = _j.load(open(self.prog))
+            if p.get("meta") == _j.loads(_j.dumps(meta)):
+                self.start = int(p["done"])
+                print(f"[resume] {out_path}: {self.start} rows from checkpoint", flush=True)
+            else:
+                print(f"[resume] {out_path}: checkpoint is for different rows/shapes, starting over", flush=True)
+                self.cleanup()
+        _o.makedirs(self.dir, exist_ok=True)
+        self.meta, self.a = meta, {}
+        for k, (shape, dt) in arrays.items():
+            fp = _o.path.join(self.dir, f"{k}.npy")
+            mode = "r+" if self.start and _o.path.exists(fp) else "w+"
+            self.a[k] = _np.lib.format.open_memmap(fp, mode=mode, dtype=dt, shape=tuple(shape))
+        if not self.start:
+            self.mark(0)
+
+    def __getitem__(self, k):
+        return self.a[k]
+
+    def mark(self, done):
+        import json as _j
+        import os as _o
+        for m in self.a.values():
+            m.flush()
+        tmp = self.prog + ".tmp"
+        _j.dump({"done": int(done), "meta": self.meta}, open(tmp, "w"))
+        _o.replace(tmp, self.prog)
+
+    def cleanup(self):
+        import shutil as _s
+        _s.rmtree(self.dir, ignore_errors=True)

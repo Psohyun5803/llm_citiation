@@ -21,6 +21,7 @@ import argparse
 import gzip
 import importlib.util
 import json
+import random
 import sys
 import time
 from collections import Counter
@@ -34,7 +35,10 @@ OUT = ROOT / "results/litm_steer"
 sys.path.insert(0, str(ROOT / "src/popqa_v4"))
 import common as cm  # noqa: E402
 
-CONDS = "steer:STEER10:2,steer:STEER10:5,gate:STEER6:5,gate:STEER10:2,oracle:STEER10:5"
+CONDS = ("steer:STEER10:2,steer:STEER10:5,gate:STEER6:5,gate:STEER10:2,oracle:STEER10:5,"
+         "rand:STEER10:5,rand:READ5:5,rand:RANDM_0:5")
+# rand:<set>:<b> = dissociation check: push the set toward a random source other than the base digit
+# (READ5 from stage3_sets.json, RANDM_0 = same-layer random heads as in 19_mover_necessity.py)
 
 
 def mod(name, path):
@@ -99,6 +103,9 @@ def run(a):
     ci = {c: i for i, c in enumerate(clf.classes_)}
     movers = {k: [tuple(int(x) for x in n[1:].split("H")) for n in v]
               for k, v in json.load(open(ROOT / "results/v4/stage2_sets.json")).items()}
+    nec = mod("nec", "src/popqa_v4/19_mover_necessity.py")
+    hs = nec.head_sets(32, 32)
+    movers.update({"READ5": hs["READ5"], "RANDM_0": hs["RANDM_0"]})
     conds = [(c, c.split(":")[0], movers[c.split(":")[1]], float(c.split(":")[2])) for c in a.conds.split(",")]
 
     from transformer_lens import HookedTransformer
@@ -126,9 +133,9 @@ def run(a):
         K = ndoc
         digit_ids = [tok.encode(str(k), add_special_tokens=False)[-1] for k in range(1, K + 1)]
         assert all(tok.decode([d]).strip() == str(k) for k, d in enumerate(digit_ids, 1))
-        insts = [x for i, x in enumerate(load_instances(ndoc, gold)) if i % a.nshards == a.shard]
+        insts = [x for i, x in enumerate(load_instances(ndoc, gold)[: a.limit]) if i % a.nshards == a.shard]
         out_p = OUT / f"nq{ndoc}g{gold}.{a.shard}.jsonl"
-        done = {json.loads(l)["instance_key"] for l in open(out_p)} if out_p.exists() else set()
+        done = cm.done_keys(out_p)
         f = open(out_p, "a")
         t0, n = time.time(), 0
         for inst in insts:
@@ -174,8 +181,10 @@ def run(a):
                     gate = pm >= 0.5 and pm >= pf
                     ev = {"tok_idx": len(gen), "base_digit": c0, "target": tgt, "p_mis": round(pm, 4),
                           "p_fab": round(pf, 4), "share": [round(float(x), 4) for x in Sx], "new": {}}
+                    rt = random.Random(f"{inst['instance_key']}:{len(gen)}").choice([k for k in range(1, K + 1) if k != c0])
+                    ev["rand_target"] = rt
                     for name, kind, heads, b in conds:
-                        t = inst["evidence_position"] if kind == "oracle" else tgt
+                        t = inst["evidence_position"] if kind == "oracle" else rt if kind == "rand" else tgt
                         if kind == "gate" and not gate:
                             ev["new"][name] = c0
                             continue
@@ -231,7 +240,10 @@ def summary():
         ev_mis = [r["events"][0] for r, m in zip(recs, Mm) if m and r["events"]]
         r_["MIS_target_is_evidence"] = float(np.mean([e["target"] == r["evidence_position"]
                                                       for e, r in zip(ev_mis, [r for r, m in zip(recs, Mm) if m and r["events"]])])) if ev_mis else None
-        for c in conds:
+        ev0 = [r["events"][0] for r in recs if r["events"]]
+        for c in [c for c in conds if c.startswith("rand:")]:
+            r_[c] = {"hit": float(np.mean([e["new"][c] == e["rand_target"] for e in ev0])), "n_events": len(ev0)}
+        for c in [c for c in conds if not c.startswith("rand:")]:
             o = np.array([r["label"][c]["outcome"] for r in recs])
             r_[c] = {"cit_acc_answered": float((o[ans] == "CORRECT").mean()) if ans.any() else None,
                      "C_keep": float((o[Cm] == "CORRECT").mean()) if Cm.any() else None,
@@ -240,7 +252,9 @@ def summary():
         res[setting] = r_
         print(f"\n== {setting}  n {n}  base: " + ", ".join(f"{k} {v:.3f}" for k, v in r_["base_dist"].items()))
         print(f"   MIS: reader target == gold doc {r_['MIS_target_is_evidence']}")
-        for c in conds:
+        for c in [c for c in conds if c.startswith("rand:")]:
+            print(f"   {c:20s} random-target hit {r_[c]['hit']:.3f}  (n {r_[c]['n_events']})")
+        for c in [c for c in conds if c != "base" and not c.startswith("rand:")]:
             v = r_[c]
             print(f"   {c:20s} cit_acc(answered) {v['cit_acc_answered']:.3f}  C_keep {v['C_keep']:.3f}  "
                   f"MIS_fix {v['MIS_fix'] if v['MIS_fix'] is None else round(v['MIS_fix'], 3)}  (C {v['n_C']}, MIS {v['n_MIS']})")
@@ -256,5 +270,6 @@ if __name__ == "__main__":
     ap.add_argument("--max-new", type=int, default=100)
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--limit", type=int, default=None, help="first N questions per file")
     a = ap.parse_args()
     summary() if a.summary else run(a)
