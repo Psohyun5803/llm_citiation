@@ -16,6 +16,13 @@ the gold document; upper bound).
 
   CUDA_VISIBLE_DEVICES=GPU-... venv/bin/python src/alce/44_litm_steer.py --files 10:0,10:4 --shard 0 --nshards 2
   venv/bin/python src/alce/44_litm_steer.py --summary
+
+HotpotQA distractor (--files hotpot): validation set, 10 paragraphs in the given order, non-yes/no answers whose
+string occurs in exactly one paragraph and that paragraph is one of the two supporting ones (4,453 questions).
+evidence = that paragraph; the other supporting paragraph (bridge) is recorded, and a MISATTRIBUTION that cites it
+is marked cited_support (the answer string is not in it, but it is part of the reasoning chain).
+An answer counts as correct if the answer string occurs in it, or if at least half of the answer's content tokens
+do (token_recall >= 0.5; HotpotQA answers are often long phrases such as '3,677 seated').
 """
 import argparse
 import gzip
@@ -31,6 +38,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 RAW = ROOT / "data/litm_raw"
+HOTPOT = ROOT / "data/hotpot_raw/distractor/validation-00000-of-00001.parquet"
 OUT = ROOT / "results/litm_steer"
 sys.path.insert(0, str(ROOT / "src/popqa_v4"))
 import common as cm  # noqa: E402
@@ -48,11 +56,21 @@ def mod(name, path):
     return m
 
 
+STOP = {"the", "a", "an", "of", "and", "in", "on", "at", "to", "for", "by", "s"}
+
+
+def token_recall(text, answer):
+    """share of the answer's content tokens found in the text (HotpotQA answers are often long phrases)."""
+    at = [w for w in cm.norm(answer).split() if w not in STOP]
+    tt = set(cm.norm(text).split())
+    return sum(w in tt for w in at) / len(at) if at else 0.0
+
+
 def label(text, inst):
     K = len(inst["sources"])
     m = cm.CIT_RE.search(text)
     ans = text[: m.start()] if m else text
-    correct = cm.has_alias(ans, inst["aliases"])
+    correct = cm.has_alias(ans, inst["aliases"]) or (inst.get("lenient", False) and token_recall(ans, inst["aliases"][0]) >= 0.5)
     refusal = (not correct) and bool(cm.REFUSAL_RE.search(ans))
     cited = int(m.group(1)) if m else None
     if refusal:
@@ -67,7 +85,10 @@ def label(text, inst):
         o = "CORRECT"
     else:
         o = "MISATTRIBUTION"
-    return {"cited": cited, "answer_correct": correct, "outcome": o}
+    out = {"cited": cited, "answer_correct": correct, "outcome": o}
+    if "support_positions" in inst:
+        out["cited_support"] = cited in inst["support_positions"]
+    return out
 
 
 def load_instances(ndoc, gold):
@@ -80,6 +101,27 @@ def load_instances(ndoc, gold):
                     "aliases": sorted({cm.norm(a) for a in r["answers"] if cm.norm(a)}),
                     "sources": [f"(Title: {c['title']}) {c['text']}" for c in r["ctxs"]],
                     "evidence_position": ev, "n_hasanswer": sum(c["hasanswer"] for c in r["ctxs"])})
+    return out
+
+
+def load_hotpot():
+    import pandas as pd
+    out = []
+    for _, r in pd.read_parquet(HOTPOT).iterrows():
+        ans = cm.norm(r["answer"])
+        titles = list(r["context"]["title"])
+        texts = [" ".join(x).strip() for x in r["context"]["sentences"]]
+        if ans in ("", "yes", "no") or len(titles) != 10:
+            continue
+        sup = set(r["supporting_facts"]["title"])
+        gold = [i for i, t in enumerate(titles) if t in sup]
+        has = [i for i, t in enumerate(texts) if cm.has_alias(t, [ans])]
+        if len(gold) != 2 or len(has) != 1 or has[0] not in gold:
+            continue
+        out.append({"instance_key": f"hotpot::{r['id']}", "question": r["question"], "aliases": [ans],
+                    "sources": [f"(Title: {t}) {x}" for t, x in zip(titles, texts)],
+                    "evidence_position": has[0] + 1, "support_positions": [g + 1 for g in gold],
+                    "n_hasanswer": 1, "type": r["type"], "level": r["level"], "lenient": True})
     return out
 
 
@@ -129,12 +171,17 @@ def run(a):
     OUT.mkdir(parents=True, exist_ok=True)
 
     for fs in a.files.split(","):
-        ndoc, gold = (int(x) for x in fs.split(":"))
+        if fs == "hotpot":
+            setting, ndoc, gold = "hotpot", 10, None
+            all_insts = load_hotpot()
+        else:
+            ndoc, gold = (int(x) for x in fs.split(":"))
+            setting, all_insts = f"nq{ndoc}g{gold}", load_instances(ndoc, gold)
         K = ndoc
         digit_ids = [tok.encode(str(k), add_special_tokens=False)[-1] for k in range(1, K + 1)]
         assert all(tok.decode([d]).strip() == str(k) for k, d in enumerate(digit_ids, 1))
-        insts = [x for i, x in enumerate(load_instances(ndoc, gold)[: a.limit]) if i % a.nshards == a.shard]
-        out_p = OUT / f"nq{ndoc}g{gold}.{a.shard}.jsonl"
+        insts = [x for i, x in enumerate(all_insts[: a.limit]) if i % a.nshards == a.shard]
+        out_p = OUT / f"{setting}.{a.shard}.jsonl"
         done = cm.done_keys(out_p)
         f = open(out_p, "a")
         t0, n = time.time(), 0
@@ -205,6 +252,8 @@ def run(a):
             rec = {"instance_key": inst["instance_key"], "ndoc": ndoc, "gold_at": gold,
                    "evidence_position": inst["evidence_position"], "n_hasanswer": inst["n_hasanswer"],
                    "text": text, "events": events, "label": {"base": label(text, inst)}}
+            if "support_positions" in inst:
+                rec.update({"support_positions": inst["support_positions"], "type": inst["type"], "level": inst["level"]})
             # condition responses: replace the digit written after each '[' (first citation drives the label)
             m = cm.CIT_RE.search(text)
             for name, *_ in conds:
@@ -218,16 +267,16 @@ def run(a):
             n += 1
             if n % 50 == 0:
                 f.flush()
-                print(f"  nq{ndoc}g{gold} shard {a.shard}: {n}/{len(insts) - len(done)}  "
+                print(f"  {setting} shard {a.shard}: {n}/{len(insts) - len(done)}  "
                       f"{(time.time() - t0) / 60:.1f} min", flush=True)
         f.close()
-        print(f"finished nq{ndoc}g{gold} shard {a.shard}", flush=True)
+        print(f"finished {setting} shard {a.shard}", flush=True)
     print("done", flush=True)
 
 
 def summary():
     res = {}
-    for p in sorted(OUT.glob("nq*g*.0.jsonl")):
+    for p in sorted(list(OUT.glob("nq*g*.0.jsonl")) + list(OUT.glob("hotpot.0.jsonl"))):
         setting = p.name.split(".")[0]
         recs = [json.loads(l) for q in sorted(OUT.glob(f"{setting}.*.jsonl")) for l in open(q)]
         conds = list(recs[0]["label"])
@@ -249,12 +298,27 @@ def summary():
                      "C_keep": float((o[Cm] == "CORRECT").mean()) if Cm.any() else None,
                      "MIS_fix": float((o[Mm] == "CORRECT").mean()) if Mm.any() else None,
                      "n_C": int(Cm.sum()), "n_MIS": int(Mm.sum())}
+        # baselines without steering: rewrite the first citation to the reader target (always / when gated)
+        ev = [r["events"][0] if r["events"] else None for r in recs]
+        evp = np.array([r["evidence_position"] for r in recs])
+        b0 = np.array([e["base_digit"] if e else -1 for e in ev])
+        gate = np.array([bool(e) and e["p_mis"] >= 0.5 and e["p_mis"] >= e["p_fab"] for e in ev])
+        tg = np.array([e["target"] if e else -1 for e in ev])
+        for nm, new in (("rewrite", tg), ("rewrite_gated", np.where(gate, tg, b0))):
+            hit = new == evp
+            r_[nm] = {"cit_acc_answered": float((hit & (Cm | Mm))[ans].sum() / max(1, ans.sum())),
+                      "C_keep": float(hit[Cm].mean()) if Cm.any() else None,
+                      "MIS_fix": float(hit[Mm].mean()) if Mm.any() else None, "n_C": int(Cm.sum()), "n_MIS": int(Mm.sum())}
+        if "support_positions" in recs[0]:
+            r_["MIS_cites_support"] = float(np.mean([r["label"]["base"]["cited_support"] for r, m in zip(recs, Mm) if m])) if Mm.any() else None
         res[setting] = r_
         print(f"\n== {setting}  n {n}  base: " + ", ".join(f"{k} {v:.3f}" for k, v in r_["base_dist"].items()))
         print(f"   MIS: reader target == gold doc {r_['MIS_target_is_evidence']}")
         for c in [c for c in conds if c.startswith("rand:")]:
             print(f"   {c:20s} random-target hit {r_[c]['hit']:.3f}  (n {r_[c]['n_events']})")
-        for c in [c for c in conds if c != "base" and not c.startswith("rand:")]:
+        if "MIS_cites_support" in r_:
+            print(f"   MIS citing the other supporting paragraph: {r_['MIS_cites_support']}")
+        for c in [c for c in conds if c != "base" and not c.startswith("rand:")] + ["rewrite", "rewrite_gated"]:
             v = r_[c]
             print(f"   {c:20s} cit_acc(answered) {v['cit_acc_answered']:.3f}  C_keep {v['C_keep']:.3f}  "
                   f"MIS_fix {v['MIS_fix'] if v['MIS_fix'] is None else round(v['MIS_fix'], 3)}  (C {v['n_C']}, MIS {v['n_MIS']})")

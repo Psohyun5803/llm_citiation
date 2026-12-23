@@ -63,6 +63,9 @@ def head_sets(L, H):
         for l, _ in sets["STEER10"]:
             out.append((l, rng.choice([h for h in range(H) if (l, h) not in excl and (l, h) not in out])))
         sets[f"RANDM_{s}"] = out
+    if (R / "baseline_head_sets.json").exists():  # literature head sets from 20_baseline_head_sets.py
+        bl = json.load(open(R / "baseline_head_sets.json"))
+        sets.update({k: [parse(h) for h in bl[k]] for k in ("RETR10", "QRH10") if k in bl})
     return sets
 
 
