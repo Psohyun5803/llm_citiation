@@ -23,9 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 import os
 SUB = os.environ.get("V4_RES", "results/v4")          # results/v4 (Llama) or results/v4_qwen
 R = ROOT / SUB
-QWEN = "qwen" in SUB
-MODEL = "Qwen2.5-7B" if QWEN else "Llama-3.1-8B"
-SUFFIX = "_qwen" if QWEN else ""
+_TAG = SUB.rstrip("/").split("_")[-1] if "_" in SUB else ""
+QWEN = _TAG != ""                                       # non-Llama: no OLDCRIT heads
+MODEL = {"": "Llama-3.1-8B", "qwen": "Qwen2.5-7B", "mistral": "Mistral-7B-v0.3", "gemma": "Gemma-2-9B"}[_TAG]
+SUFFIX = f"_{_TAG}" if _TAG else ""
 OUT = ROOT / "results/figures"
 OUT.mkdir(parents=True, exist_ok=True)
 

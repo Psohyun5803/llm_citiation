@@ -27,6 +27,9 @@ def parse(h):
 sets = json.load(open(f"{RES}/stage2_sets.json"))
 st3 = json.load(open(f"{RES}/stage3_sets.json")) if os.path.exists(f"{RES}/stage3_sets.json") else {}
 READ = st3.get("READ5") or st3.get("READ") or []
+if not READ:  # no stage 3 (Qwen/Mistral/Gemma): reader candidates CITE3 + PRE3, as in script 16
+    READ = list(dict.fromkeys(json.load(open(f"{RES}/kl_analysis_chat.json"))["track_heads"]
+                              + json.load(open(f"{RES}/kl_analysis_chat_pre.json"))["selected_heads"]["sel:D:MIS_vs_C"]))
 STEER10 = sets["STEER10"]
 GROUPS = {"reader": [h for h in READ if h not in STEER10], "mover": [h for h in STEER10 if h not in READ]}
 

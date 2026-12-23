@@ -1,0 +1,391 @@
+{
+ "nq10g0": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.601,
+   "FABRICATION": 0.271,
+   "MISATTRIBUTION": 0.111,
+   "REFUSAL": 0.016,
+   "NO_CITATION": 0.001
+  },
+  "MIS_target_is_evidence": 0.4774774774774775,
+  "rand:STEER10:5": {
+   "hit": 0.95995995995996,
+   "n_events": 999
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 999
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.003003003003003003,
+   "n_events": 999
+  },
+  "base": {
+   "cit_acc_answered": 0.8441011235955056,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 601,
+   "n_MIS": 111
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.898876404494382,
+   "C_keep": 0.9966722129783694,
+   "MIS_fix": 0.36936936936936937,
+   "n_C": 601,
+   "n_MIS": 111
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.9143258426966292,
+   "C_keep": 0.9966722129783694,
+   "MIS_fix": 0.46846846846846846,
+   "n_C": 601,
+   "n_MIS": 111
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.8806179775280899,
+   "C_keep": 0.9983361064891847,
+   "MIS_fix": 0.24324324324324326,
+   "n_C": 601,
+   "n_MIS": 111
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.875,
+   "C_keep": 0.9983361064891847,
+   "MIS_fix": 0.2072072072072072,
+   "n_C": 601,
+   "n_MIS": 111
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9901685393258427,
+   "C_keep": 1.0,
+   "MIS_fix": 0.9369369369369369,
+   "n_C": 601,
+   "n_MIS": 111
+  }
+ },
+ "nq10g4": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.591,
+   "FABRICATION": 0.32,
+   "MISATTRIBUTION": 0.073,
+   "REFUSAL": 0.014,
+   "NO_CITATION": 0.002
+  },
+  "MIS_target_is_evidence": 0.0684931506849315,
+  "rand:STEER10:5": {
+   "hit": 0.9537223340040242,
+   "n_events": 994
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 994
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.002012072434607646,
+   "n_events": 994
+  },
+  "base": {
+   "cit_acc_answered": 0.8900602409638554,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 591,
+   "n_MIS": 73
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.8780120481927711,
+   "C_keep": 0.9763113367174281,
+   "MIS_fix": 0.0821917808219178,
+   "n_C": 591,
+   "n_MIS": 73
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.858433734939759,
+   "C_keep": 0.9560067681895094,
+   "MIS_fix": 0.0684931506849315,
+   "n_C": 591,
+   "n_MIS": 73
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.8795180722891566,
+   "C_keep": 0.9864636209813875,
+   "MIS_fix": 0.0136986301369863,
+   "n_C": 591,
+   "n_MIS": 73
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.8810240963855421,
+   "C_keep": 0.988155668358714,
+   "MIS_fix": 0.0136986301369863,
+   "n_C": 591,
+   "n_MIS": 73
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 1.0,
+   "C_keep": 1.0,
+   "MIS_fix": 1.0,
+   "n_C": 591,
+   "n_MIS": 73
+  }
+ },
+ "nq10g9": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.569,
+   "FABRICATION": 0.309,
+   "MISATTRIBUTION": 0.11,
+   "REFUSAL": 0.01,
+   "NO_CITATION": 0.002
+  },
+  "MIS_target_is_evidence": 0.4090909090909091,
+  "rand:STEER10:5": {
+   "hit": 0.9568273092369478,
+   "n_events": 996
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 996
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.001004016064257028,
+   "n_events": 996
+  },
+  "base": {
+   "cit_acc_answered": 0.8379970544918999,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 569,
+   "n_MIS": 110
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.8998527245949927,
+   "C_keep": 0.9964850615114236,
+   "MIS_fix": 0.4,
+   "n_C": 569,
+   "n_MIS": 110
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.8998527245949927,
+   "C_keep": 0.9947275922671354,
+   "MIS_fix": 0.4090909090909091,
+   "n_C": 569,
+   "n_MIS": 110
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.8718703976435935,
+   "C_keep": 0.9982425307557118,
+   "MIS_fix": 0.21818181818181817,
+   "n_C": 569,
+   "n_MIS": 110
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.8718703976435935,
+   "C_keep": 0.9982425307557118,
+   "MIS_fix": 0.21818181818181817,
+   "n_C": 569,
+   "n_MIS": 110
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9985272459499264,
+   "C_keep": 1.0,
+   "MIS_fix": 0.990909090909091,
+   "n_C": 569,
+   "n_MIS": 110
+  }
+ },
+ "nq20g0": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.552,
+   "FABRICATION": 0.285,
+   "MISATTRIBUTION": 0.147,
+   "REFUSAL": 0.016
+  },
+  "MIS_target_is_evidence": 0.4965986394557823,
+  "rand:STEER10:5": {
+   "hit": 0.8663316582914573,
+   "n_events": 995
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 995
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.003015075376884422,
+   "n_events": 995
+  },
+  "base": {
+   "cit_acc_answered": 0.7896995708154506,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 552,
+   "n_MIS": 147
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.8726752503576538,
+   "C_keep": 1.0,
+   "MIS_fix": 0.3945578231292517,
+   "n_C": 552,
+   "n_MIS": 147
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.8898426323319027,
+   "C_keep": 0.9963768115942029,
+   "MIS_fix": 0.4897959183673469,
+   "n_C": 552,
+   "n_MIS": 147
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.821173104434907,
+   "C_keep": 0.9981884057971014,
+   "MIS_fix": 0.1564625850340136,
+   "n_C": 552,
+   "n_MIS": 147
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.8226037195994278,
+   "C_keep": 1.0,
+   "MIS_fix": 0.1564625850340136,
+   "n_C": 552,
+   "n_MIS": 147
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9828326180257511,
+   "C_keep": 0.9981884057971014,
+   "MIS_fix": 0.9251700680272109,
+   "n_C": 552,
+   "n_MIS": 147
+  }
+ },
+ "nq20g19": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.445,
+   "FABRICATION": 0.341,
+   "MISATTRIBUTION": 0.197,
+   "REFUSAL": 0.014,
+   "NO_CITATION": 0.003
+  },
+  "MIS_target_is_evidence": 0.5685279187817259,
+  "rand:STEER10:5": {
+   "hit": 0.9417085427135679,
+   "n_events": 995
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 995
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.0010050251256281408,
+   "n_events": 995
+  },
+  "base": {
+   "cit_acc_answered": 0.6909937888198758,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 445,
+   "n_MIS": 197
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.8540372670807453,
+   "C_keep": 1.0,
+   "MIS_fix": 0.5329949238578681,
+   "n_C": 445,
+   "n_MIS": 197
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.8649068322981367,
+   "C_keep": 1.0,
+   "MIS_fix": 0.5685279187817259,
+   "n_C": 445,
+   "n_MIS": 197
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.7670807453416149,
+   "C_keep": 1.0,
+   "MIS_fix": 0.24873096446700507,
+   "n_C": 445,
+   "n_MIS": 197
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.7670807453416149,
+   "C_keep": 1.0,
+   "MIS_fix": 0.24873096446700507,
+   "n_C": 445,
+   "n_MIS": 197
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9953416149068323,
+   "C_keep": 1.0,
+   "MIS_fix": 0.9949238578680203,
+   "n_C": 445,
+   "n_MIS": 197
+  }
+ },
+ "nq20g9": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.556,
+   "FABRICATION": 0.357,
+   "MISATTRIBUTION": 0.071,
+   "REFUSAL": 0.015,
+   "NO_CITATION": 0.001
+  },
+  "MIS_target_is_evidence": 0.16901408450704225,
+  "rand:STEER10:5": {
+   "hit": 0.9156626506024096,
+   "n_events": 996
+  },
+  "rand:READ5:5": {
+   "hit": 0.0,
+   "n_events": 996
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.0,
+   "n_events": 996
+  },
+  "base": {
+   "cit_acc_answered": 0.886762360446571,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 556,
+   "n_MIS": 71
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.8851674641148325,
+   "C_keep": 0.9766187050359713,
+   "MIS_fix": 0.16901408450704225,
+   "n_C": 556,
+   "n_MIS": 71
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.8676236044657097,
+   "C_keep": 0.9568345323741008,
+   "MIS_fix": 0.16901408450704225,
+   "n_C": 556,
+   "n_MIS": 71
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.8819776714513556,
+   "C_keep": 0.9928057553956835,
+   "MIS_fix": 0.014084507042253521,
+   "n_C": 556,
+   "n_MIS": 71
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.8819776714513556,
+   "C_keep": 0.9928057553956835,
+   "MIS_fix": 0.014084507042253521,
+   "n_C": 556,
+   "n_MIS": 71
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 1.0,
+   "C_keep": 1.0,
+   "MIS_fix": 1.0,
+   "n_C": 556,
+   "n_MIS": 71
+  }
+ }
+}

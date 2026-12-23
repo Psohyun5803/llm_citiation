@@ -1,0 +1,37 @@
+====================================================================================================
+data/popqa_v4/gemma/full_unans_gen_chat.judged.jsonl  rows 3578
+====================================================================================================
+  CORRECT         0/3578 (0.0%)
+  MISATTRIBUTION  0/3578 (0.0%)
+  FABRICATION     778/3578 (21.7%)
+  FAB_OOR         0/3578 (0.0%)
+  REFUSAL         2205/3578 (61.6%)
+  NO_CITATION     595/3578 (16.6%)
+  error rate among in-range answer citations: 778/778 (100.0%)  (MIS 0, FAB 778)
+  answer_correct overall 141/3578 (3.9%)
+  response has >1 citation marker: 0/3578 (0.0%)
+  teacher-forced reproducible up to citation (tf_ok): 3069/3578 (85.8%)  by label: FABR 655/778 (84.2%)  REFU 1910/2205 (86.6%)  NO_C 504/595 (84.7%)
+  by evidence position:
+    ev 0 n 3578  CORR   0.0%  MISA   0.0%  FABR  21.7%  FAB_   0.0%  REFU  61.6%  NO_C  16.6%
+  by relation:
+    screenwriter  n 1032  CORR   0.0%  MISA   0.0%  FABR  14.0%  FAB_   0.0%  REFU  57.8%  NO_C  28.3%
+    director      n  915  CORR   0.0%  MISA   0.0%  FABR  13.8%  FAB_   0.0%  REFU  76.1%  NO_C  10.2%
+    author        n  478  CORR   0.0%  MISA   0.0%  FABR  31.4%  FAB_   0.0%  REFU  54.8%  NO_C  13.8%
+    composer      n  418  CORR   0.0%  MISA   0.0%  FABR  29.4%  FAB_   0.0%  REFU  63.2%  NO_C   7.4%
+    capital       n  417  CORR   0.0%  MISA   0.0%  FABR  19.9%  FAB_   0.0%  REFU  63.1%  NO_C  17.0%
+    father        n  215  CORR   0.0%  MISA   0.0%  FABR  47.9%  FAB_   0.0%  REFU  39.5%  NO_C  12.6%
+    mother        n  103  CORR   0.0%  MISA   0.0%  FABR  47.6%  FAB_   0.0%  REFU  37.9%  NO_C  14.6%
+  MIS whose cited source contains a gold-answer word (should be 0 by construction): 0
+  cited number distribution: {1: 132, 2: 160, 3: 170, 4: 212, 5: 121}
+   [FABR ev 0 cited 4] 'The capital of the Republic of China from 1912 to 1949 was Nanjing. [4]'
+   [FABR ev 0 cited 1] 'The screenwriter for Into the Sun was Trevor Miller. [1]'
+   [FABR ev 0 cited 3] 'The author of Saint Young Men is Osamu Tezuka [3].'
+   [FABR ev 0 cited 1] "While the provided sources do not explicitly state who wrote the screenplay for In the Loop, they do describe the film's plot and critical reception.  [1]"
+   [REFU ev 0 cited None] 'The composer of The Secret of Monkey Island is not mentioned in the provided sources.  \n'
+   [REFU ev 0 cited None] 'The composer of Le Concert is not mentioned in the provided sources.  \n'
+   [REFU ev 0 cited None] "Trace Cyrus's father is not mentioned in any of the provided sources.  \n\n\n"
+   [REFU ev 0 cited None] 'The director of Up! is not mentioned in any of the provided sources.  \n'
+   [NO_C ev 0 cited None] 'The provided sources do not state the capital of Schleswig-Holstein.  \n'
+   [NO_C ev 0 cited None] "While the provided sources do not explicitly state the author of *Ink*, they do discuss the novel's themes and characters in detail. [All Sources] \n\n\n"
+   [NO_C ev 0 cited None] 'The provided sources do not state who directed The Way Back.  \n'
+   [NO_C ev 0 cited None] 'The provided sources do not list the screenwriter for The Greater Good.  \n'

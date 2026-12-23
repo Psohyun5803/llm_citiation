@@ -47,11 +47,16 @@ def parse(h):
 
 def head_sets(L, H):
     st2 = json.load(open(R / "stage2_sets.json"))
-    st3 = json.load(open(R / "stage3_sets.json"))
+    if (R / "stage3_sets.json").exists():
+        read = json.load(open(R / "stage3_sets.json"))["READ5"]
+    else:  # no stage 3 (Qwen/Mistral/Gemma): reader candidates CITE3 + PRE3 not in STEER10, as in scripts 16/18
+        read = [h for h in dict.fromkeys(json.load(open(R / "kl_analysis_chat.json"))["track_heads"]
+                                         + json.load(open(R / "kl_analysis_chat_pre.json"))["selected_heads"]["sel:D:MIS_vs_C"])
+                if h not in st2["STEER10"]]
     ta = np.load(R / "kl_head_auc_chat.npz")["track_acc"]
     track20 = {tuple(int(x) for x in np.unravel_index(j, (L, H))) for j in np.argsort(-ta.ravel())[:20]}
     sets = {"STEER10": [parse(h) for h in st2["STEER10"]], "STEER6": [parse(h) for h in st2["STEER6"]],
-            "READ5": [parse(h) for h in st3["READ5"]]}
+            "READ5": [parse(h) for h in read]}
     excl = set(sets["STEER10"]) | set(sets["READ5"]) | track20
     for s in range(3):
         rng, out = random.Random(100 + s), []
@@ -62,7 +67,7 @@ def head_sets(L, H):
 
 
 ABL = ["STEER10", "STEER6", "READ5", "RANDM_0", "RANDM_1", "RANDM_2"]
-STEER = ["STEER10", "RANDM_0"]
+STEER = ["STEER10", "RANDM_0", "READ5"]
 
 
 def run(a):
@@ -108,18 +113,19 @@ def run(a):
         return (torch.softmax(lg[digit_t], -1).cpu().numpy(), float(pv[digit_t].sum()),
                 bool(int(lg.argmax()) in digit_ids))
 
+    only = a.only_steer.split(",") if a.only_steer else None
     rng = random.Random(0)
     train_c = [r for r in rows.values() if r["split"] == "train" and r["label_final"] == "CORRECT"]
     rng.shuffle(train_c)
     zsum = torch.zeros(L, H, dh, device=dev)
-    for r in train_c[: a.n_mean]:
+    for r in ([] if only else train_c[: a.n_mean]):  # steering-only runs need no mean z
         cache, last = prefix_cache(r)
         cap = {}
         hooks = [(f"blocks.{l}.attn.hook_z", (lambda l: lambda z, hook: cap.__setitem__(l, z[0, -1].float()))(l)) for l in range(L)]
         model.run_with_hooks(last, past_kv_cache=cache, fwd_hooks=hooks)
         for l in range(L):
             zsum[l] += cap[l]
-    zmean = zsum / a.n_mean
+    zmean = zsum / max(1, a.n_mean)
     print(f"mean z from {a.n_mean} TRAIN CORRECT rows", flush=True)
 
     def by_layer(heads):
@@ -148,6 +154,9 @@ def run(a):
 
     conds = [("base", None)] + [(f"abl:{k}", ("abl", k)) for k in ABL]
     conds += [(f"steer:{k}:{b:g}:{tg}", ("steer", k, b, tg)) for k in STEER for b in (2.0, 5.0) for tg in ("head", "rand")]
+    if only:  # add steering conditions for these sets to an earlier run, in a separate file (summary merges by key)
+        conds = [("base", None)] + [(f"steer:{k}:{b:g}:{tg}", ("steer", k, b, tg)) for k in only
+                                    for b in (2.0, 5.0) for tg in ("head", "rand")]
 
     out = Path(a.out)
     done = done_keys(out)
@@ -181,15 +190,20 @@ def run(a):
 
 def summary(a):
     import glob
-    rows, seen = [], set()
+    by = {}
     for fn in sorted(glob.glob(str(R / "necessity*.jsonl"))):
         for l in open(fn):
             r = json.loads(l)
-            if r["instance_key"] not in seen:
-                seen.add(r["instance_key"])
-                rows.append(r)
-    out = {"n": len(rows)}
-    for name in rows[0]["p"]:
+            k = r["instance_key"]
+            if k not in by:
+                by[k] = r
+            else:  # same row from another file (e.g. --only-steer): add its conditions
+                for f in ("p", "digit_mass", "top_is_digit"):
+                    by[k][f] = {**r[f], **by[k][f]}
+    names = sorted({n for r in by.values() for n in r["p"]}, key=lambda n: (n != "base", n))
+    out = {"n": len(by)}
+    for name in names:
+        rows = [r for r in by.values() if name in r["p"]]
         C = [r for r in rows if r["label"] == "CORRECT"]
         M = [r for r in rows if r["label"] == "MISATTRIBUTION"]
         am = lambda r: int(np.argmax(r["p"][name])) + 1  # noqa: E731
@@ -203,6 +217,7 @@ def summary(a):
              "top_is_digit": float(np.mean([r["top_is_digit"][name] for r in rows]))}
         if name.endswith(":rand"):
             nt = [r for r in rows if r["rand_target"] != int(np.argmax(r["p"]["base"])) + 1]
+            o["n"] = len(rows)
             o["rand_hit_nontrivial"] = float(np.mean([am(r) == r["rand_target"] for r in nt]))
         out[name] = {k: round(v, 4) for k, v in o.items()}
     fn = R / "necessity_summary.json"
@@ -225,6 +240,7 @@ def main():
     ap.add_argument("--n-mean", type=int, default=300)
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--only-steer", default=None, help="comma-separated head sets: run only base + their steering conditions")
     a = ap.parse_args()
     summary(a) if a.summary else run(a)
 

@@ -1,4 +1,4 @@
-# 미완료 실행 (2026-12-11 GPU 장애로 중단)
+# (해결됨) 미완료 실행 안내
 
-이 폴더의 summary_*.txt 등은 생성이 4,561/19,740행에서 끊긴 상태로 돌아간 부분 결과라 사용하지 마세요.
-재개: `G1=<gpu> G3=<gpu> bash src/popqa_v4/run_mistral.sh` (생성은 data/popqa_v4/mistral/shards/ 에서 이어서 진행).
+2026-12-11 GPU 장애로 중단됐던 실행은 2026-12-22에 `src/popqa_v4/run_mistral_1gpu.sh`로 처음부터 끝까지 다시 돌렸습니다.
+이 폴더의 결과는 전체 19,740행 기준의 완성본입니다. 정리: `results/report_2026-12-23.md`.

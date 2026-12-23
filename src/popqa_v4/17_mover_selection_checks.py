@@ -38,7 +38,9 @@ def auc(pos, neg):
 
 
 res = {}
-for tag, sub in (("Llama-3.1-8B", "v4"), ("Qwen2.5-7B", "v4_qwen")):
+for tag, sub in (("Llama-3.1-8B", "v4"), ("Qwen2.5-7B", "v4_qwen"), ("Mistral-7B-v0.3", "v4_mistral"), ("Gemma-2-9B", "v4_gemma")):
+    if not (ROOT / "results" / sub / "steermap.npz").exists():
+        print(f"skip {tag}: no steermap"); continue
     R = ROOT / "results" / sub
     s = np.load(R / "steermap.npz")
     cls, flip = s["cls"], s["flip"].astype(float)

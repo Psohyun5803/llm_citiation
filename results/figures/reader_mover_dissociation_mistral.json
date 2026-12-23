@@ -1,0 +1,374 @@
+{
+ "groups": {
+  "reader": [
+   "L19H19",
+   "L16H28",
+   "L16H29",
+   "L28H0",
+   "L18H11",
+   "L19H18"
+  ],
+  "mover": [
+   "L19H8",
+   "L30H26",
+   "L16H14",
+   "L14H2",
+   "L19H9",
+   "L19H16",
+   "L21H11",
+   "L20H28",
+   "L20H14",
+   "L16H12"
+  ]
+ },
+ "pre": {
+  "reader": {
+   "C_follow_evidence_by_pos": {
+    "1": 0.98,
+    "2": 0.923,
+    "3": 0.91,
+    "4": 0.89,
+    "5": 0.901
+   },
+   "C_pick_position_hist": [
+    704,
+    610,
+    576,
+    534,
+    498
+   ],
+   "MIS_follow_evidence_by_pos": {
+    "1": 0.893,
+    "2": 0.419,
+    "3": 0.469,
+    "4": 0.464,
+    "5": 0.58
+   },
+   "MIS_pick_position_hist": [
+    86,
+    40,
+    24,
+    21,
+    57
+   ],
+   "MIS_n": 228,
+   "MIS_pick_is_gold": 0.605,
+   "MIS_pick_is_cited": 0.114,
+   "MIS_per_head": {
+    "L19H19": {
+     "gold": 0.535,
+     "cited": 0.14
+    },
+    "L16H28": {
+     "gold": 0.342,
+     "cited": 0.162
+    },
+    "L16H29": {
+     "gold": 0.404,
+     "cited": 0.158
+    },
+    "L28H0": {
+     "gold": 0.706,
+     "cited": 0.092
+    },
+    "L18H11": {
+     "gold": 0.596,
+     "cited": 0.14
+    },
+    "L19H18": {
+     "gold": 0.588,
+     "cited": 0.114
+    }
+   },
+   "C_questions_all5": 1845,
+   "C_follow_in_all5": 0.922,
+   "C_same_pick_all5": 0.011
+  },
+  "mover": {
+   "C_follow_evidence_by_pos": {
+    "1": 0.964,
+    "2": 0.855,
+    "3": 0.842,
+    "4": 0.817,
+    "5": 0.865
+   },
+   "C_pick_position_hist": [
+    801,
+    578,
+    555,
+    506,
+    482
+   ],
+   "MIS_follow_evidence_by_pos": {
+    "1": 0.857,
+    "2": 0.194,
+    "3": 0.375,
+    "4": 0.25,
+    "5": 0.494
+   },
+   "MIS_pick_position_hist": [
+    104,
+    36,
+    28,
+    15,
+    45
+   ],
+   "MIS_n": 228,
+   "MIS_pick_is_gold": 0.496,
+   "MIS_pick_is_cited": 0.127,
+   "MIS_per_head": {
+    "L19H8": {
+     "gold": 0.456,
+     "cited": 0.11
+    },
+    "L30H26": {
+     "gold": 0.487,
+     "cited": 0.118
+    },
+    "L16H14": {
+     "gold": 0.338,
+     "cited": 0.25
+    },
+    "L14H2": {
+     "gold": 0.404,
+     "cited": 0.145
+    },
+    "L19H9": {
+     "gold": 0.434,
+     "cited": 0.145
+    },
+    "L19H16": {
+     "gold": 0.557,
+     "cited": 0.145
+    },
+    "L21H11": {
+     "gold": 0.487,
+     "cited": 0.171
+    },
+    "L20H28": {
+     "gold": 0.456,
+     "cited": 0.11
+    },
+    "L20H14": {
+     "gold": 0.399,
+     "cited": 0.145
+    },
+    "L16H12": {
+     "gold": 0.281,
+     "cited": 0.149
+    }
+   },
+   "C_questions_all5": 1845,
+   "C_follow_in_all5": 0.847,
+   "C_same_pick_all5": 0.029
+  }
+ },
+ "cite": {
+  "reader": {
+   "C_follow_evidence_by_pos": {
+    "1": 1.0,
+    "2": 0.989,
+    "3": 0.99,
+    "4": 0.98,
+    "5": 1.0
+   },
+   "C_pick_position_hist": [
+    597,
+    607,
+    597,
+    579,
+    542
+   ],
+   "MIS_follow_evidence_by_pos": {
+    "1": 0.696,
+    "2": 0.419,
+    "3": 0.5,
+    "4": 0.429,
+    "5": 0.778
+   },
+   "MIS_pick_position_hist": [
+    53,
+    33,
+    41,
+    29,
+    72
+   ],
+   "MIS_n": 228,
+   "MIS_pick_is_gold": 0.627,
+   "MIS_pick_is_cited": 0.281,
+   "MIS_per_head": {
+    "L19H19": {
+     "gold": 0.632,
+     "cited": 0.289
+    },
+    "L16H28": {
+     "gold": 0.697,
+     "cited": 0.219
+    },
+    "L16H29": {
+     "gold": 0.68,
+     "cited": 0.259
+    },
+    "L28H0": {
+     "gold": 0.276,
+     "cited": 0.39
+    },
+    "L18H11": {
+     "gold": 0.491,
+     "cited": 0.285
+    },
+    "L19H18": {
+     "gold": 0.474,
+     "cited": 0.338
+    }
+   },
+   "C_questions_all5": 1845,
+   "C_follow_in_all5": 0.996,
+   "C_same_pick_all5": 0.0
+  },
+  "mover": {
+   "C_follow_evidence_by_pos": {
+    "1": 0.964,
+    "2": 0.869,
+    "3": 0.728,
+    "4": 0.744,
+    "5": 0.998
+   },
+   "C_pick_position_hist": [
+    570,
+    544,
+    506,
+    612,
+    690
+   ],
+   "MIS_follow_evidence_by_pos": {
+    "1": 0.286,
+    "2": 0.161,
+    "3": 0.438,
+    "4": 0.536,
+    "5": 0.802
+   },
+   "MIS_pick_position_hist": [
+    20,
+    25,
+    39,
+    49,
+    95
+   ],
+   "MIS_n": 228,
+   "MIS_pick_is_gold": 0.504,
+   "MIS_pick_is_cited": 0.281,
+   "MIS_per_head": {
+    "L19H8": {
+     "gold": 0.351,
+     "cited": 0.263
+    },
+    "L30H26": {
+     "gold": 0.404,
+     "cited": 0.232
+    },
+    "L16H14": {
+     "gold": 0.504,
+     "cited": 0.289
+    },
+    "L14H2": {
+     "gold": 0.346,
+     "cited": 0.149
+    },
+    "L19H9": {
+     "gold": 0.36,
+     "cited": 0.241
+    },
+    "L19H16": {
+     "gold": 0.39,
+     "cited": 0.368
+    },
+    "L21H11": {
+     "gold": 0.294,
+     "cited": 0.342
+    },
+    "L20H28": {
+     "gold": 0.491,
+     "cited": 0.294
+    },
+    "L20H14": {
+     "gold": 0.443,
+     "cited": 0.285
+    },
+    "L16H12": {
+     "gold": 0.57,
+     "cited": 0.307
+    }
+   },
+   "C_questions_all5": 1845,
+   "C_follow_in_all5": 0.73,
+   "C_same_pick_all5": 0.0
+  }
+ },
+ "rand_target_specificity": {
+  "steer:STEER1:2:rand": {
+   "n": 3150,
+   "hit_all": 0.042,
+   "hit_nontrivial": 0.009,
+   "flip": 0.011,
+   "hit_given_flip": 0.824,
+   "trivial_share": 0.033
+  },
+  "steer:STEER1:5:rand": {
+   "n": 3150,
+   "hit_all": 0.065,
+   "hit_nontrivial": 0.033,
+   "flip": 0.043,
+   "hit_given_flip": 0.756,
+   "trivial_share": 0.033
+  },
+  "steer:STEER3:2:rand": {
+   "n": 3150,
+   "hit_all": 0.054,
+   "hit_nontrivial": 0.022,
+   "flip": 0.027,
+   "hit_given_flip": 0.815,
+   "trivial_share": 0.033
+  },
+  "steer:STEER3:5:rand": {
+   "n": 3150,
+   "hit_all": 0.141,
+   "hit_nontrivial": 0.111,
+   "flip": 0.124,
+   "hit_given_flip": 0.897,
+   "trivial_share": 0.033
+  },
+  "steer:STEER6:2:rand": {
+   "n": 3150,
+   "hit_all": 0.067,
+   "hit_nontrivial": 0.034,
+   "flip": 0.051,
+   "hit_given_flip": 0.682,
+   "trivial_share": 0.033
+  },
+  "steer:STEER6:5:rand": {
+   "n": 3150,
+   "hit_all": 0.348,
+   "hit_nontrivial": 0.326,
+   "flip": 0.414,
+   "hit_given_flip": 0.788,
+   "trivial_share": 0.033
+  },
+  "steer:STEER10:2:rand": {
+   "n": 3150,
+   "hit_all": 0.094,
+   "hit_nontrivial": 0.063,
+   "flip": 0.081,
+   "hit_given_flip": 0.78,
+   "trivial_share": 0.033
+  },
+  "steer:STEER10:5:rand": {
+   "n": 3150,
+   "hit_all": 0.609,
+   "hit_nontrivial": 0.595,
+   "flip": 0.669,
+   "hit_given_flip": 0.89,
+   "trivial_share": 0.033
+  }
+ }
+}
