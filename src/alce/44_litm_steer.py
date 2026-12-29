@@ -17,6 +17,11 @@ the gold document; upper bound).
   CUDA_VISIBLE_DEVICES=GPU-... venv/bin/python src/alce/44_litm_steer.py --files 10:0,10:4 --shard 0 --nshards 2
   venv/bin/python src/alce/44_litm_steer.py --summary
 
+Other models: CITE_MODEL_ID / CITE_DTYPE select the model, V4_RES its heads and detector (results/v4_<tag>),
+LITM_OUT the output folder. Qwen, Mistral and Gemma write source numbers >= 10 as two digit tokens, so for them
+use 9 sources: --files 9:0,9:4,9:8 (built from the 10-document files by dropping one distractor so the gold
+document stays first / 5th / last) and hotpot9 (the last non-supporting paragraph dropped).
+
 HotpotQA distractor (--files hotpot): validation set, 10 paragraphs in the given order, non-yes/no answers whose
 string occurs in exactly one paragraph and that paragraph is one of the two supporting ones (4,453 questions).
 evidence = that paragraph; the other supporting paragraph (bridge) is recorded, and a MISATTRIBUTION that cites it
@@ -28,6 +33,7 @@ import argparse
 import gzip
 import importlib.util
 import json
+import os
 import random
 import sys
 import time
@@ -39,7 +45,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent.parent
 RAW = ROOT / "data/litm_raw"
 HOTPOT = ROOT / "data/hotpot_raw/distractor/validation-00000-of-00001.parquet"
-OUT = ROOT / "results/litm_steer"
+OUT = ROOT / os.environ.get("LITM_OUT", "results/litm_steer")
+R = ROOT / os.environ.get("V4_RES", "results/v4")
 sys.path.insert(0, str(ROOT / "src/popqa_v4"))
 import common as cm  # noqa: E402
 
@@ -92,10 +99,17 @@ def label(text, inst):
 
 
 def load_instances(ndoc, gold):
-    p = RAW / f"nq-open-{ndoc}_total_documents_gold_at_{gold}.jsonl.gz"
+    if ndoc == 9:   # from the 10-document file; drop the last distractor (gold 0 / 4) or the first one (gold 8)
+        src_gold = {0: 0, 4: 4, 8: 9}[gold]
+        p = RAW / f"nq-open-10_total_documents_gold_at_{src_gold}.jsonl.gz"
+    else:
+        p = RAW / f"nq-open-{ndoc}_total_documents_gold_at_{gold}.jsonl.gz"
     out = []
     for i, l in enumerate(gzip.open(p, "rt")):
         r = json.loads(l)
+        if ndoc == 9:
+            r["ctxs"] = r["ctxs"][1:] if gold == 8 else r["ctxs"][:9]
+            assert r["ctxs"][gold]["hasanswer"]
         ev = [c["hasanswer"] for c in r["ctxs"]].index(True) + 1
         out.append({"instance_key": f"nq{ndoc}g{gold}::{i}", "question": r["question"],
                     "aliases": sorted({cm.norm(a) for a in r["answers"] if cm.norm(a)}),
@@ -104,7 +118,8 @@ def load_instances(ndoc, gold):
     return out
 
 
-def load_hotpot():
+def load_hotpot(ndoc=10):
+    """ndoc=9: the last non-supporting paragraph is dropped (same questions, positions after it shift by one)."""
     import pandas as pd
     out = []
     for _, r in pd.read_parquet(HOTPOT).iterrows():
@@ -114,9 +129,16 @@ def load_hotpot():
         if ans in ("", "yes", "no") or len(titles) != 10:
             continue
         sup = set(r["supporting_facts"]["title"])
+        g10 = [i for i, t in enumerate(titles) if t in sup]
+        h10 = [i for i, t in enumerate(texts) if cm.has_alias(t, [ans])]
+        if len(g10) != 2 or len(h10) != 1 or h10[0] not in g10:   # the 10-paragraph filter, for both ndoc
+            continue
+        if ndoc == 9:
+            drop = max(i for i, t in enumerate(titles) if t not in sup)
+            titles, texts = titles[:drop] + titles[drop + 1:], texts[:drop] + texts[drop + 1:]
         gold = [i for i, t in enumerate(titles) if t in sup]
         has = [i for i, t in enumerate(texts) if cm.has_alias(t, [ans])]
-        if len(gold) != 2 or len(has) != 1 or has[0] not in gold:
+        if len(gold) != 2 or len(has) != 1 or has[0] not in gold or len(titles) != ndoc:
             continue
         out.append({"instance_key": f"hotpot::{r['id']}", "question": r["question"], "aliases": [ans],
                     "sources": [f"(Title: {t}) {x}" for t, x in zip(titles, texts)],
@@ -144,22 +166,26 @@ def run(a):
     clf = LogisticRegression(class_weight="balanced", max_iter=3000).fit(sc.transform(X[tr]), dc["label"][tr])
     ci = {c: i for i, c in enumerate(clf.classes_)}
     movers = {k: [tuple(int(x) for x in n[1:].split("H")) for n in v]
-              for k, v in json.load(open(ROOT / "results/v4/stage2_sets.json")).items()}
+              for k, v in json.load(open(R / "stage2_sets.json")).items()}
     nec = mod("nec", "src/popqa_v4/19_mover_necessity.py")
-    hs = nec.head_sets(32, 32)
-    movers.update({"READ5": hs["READ5"], "RANDM_0": hs["RANDM_0"]})
-    conds = [(c, c.split(":")[0], movers[c.split(":")[1]], float(c.split(":")[2])) for c in a.conds.split(",")]
 
     from transformer_lens import HookedTransformer
     from transformer_lens.cache.key_value_cache import TransformerLensKeyValueCache as KVC
     p2 = mod("p2", "src/popqa_pilot/07_phase2_decision_state.py")
+    import transformer_lens.loading_from_pretrained as _lp   # e.g. Mistral-7B-Instruct-v0.3 is not listed by name
+    if p2.MODEL_ID not in _lp.OFFICIAL_MODEL_NAMES:
+        _lp.OFFICIAL_MODEL_NAMES.append(p2.MODEL_ID)
+        _lp.MODEL_ALIASES[p2.MODEL_ID] = []
     model = HookedTransformer.from_pretrained_no_processing(p2.MODEL_ID, dtype=p2.model_dtype(), device=a.device,
                                                             n_ctx=8192)
     model.eval()
+    hs = nec.head_sets(model.cfg.n_layers, model.cfg.n_heads)
+    movers.update({"READ5": hs["READ5"], "RANDM_0": hs["RANDM_0"]})
+    conds = [(c, c.split(":")[0], movers[c.split(":")[1]], float(c.split(":")[2])) for c in a.conds.split(",")]
     tok = model.tokenizer
     dev = model.cfg.device
     bracket = {i for i in range(len(tok)) if tok.decode([i]).strip() == "["}
-    stop = {tok.eos_token_id} | {tok.convert_tokens_to_ids(t) for t in ("<|eot_id|>", "<|end_of_text|>")
+    stop = {tok.eos_token_id} | {tok.convert_tokens_to_ids(t) for t in ("<|eot_id|>", "<|end_of_text|>", "<|im_end|>", "<end_of_turn>")
                                  if t in tok.get_vocab()}
 
     def by_layer(heads):
@@ -171,9 +197,9 @@ def run(a):
     OUT.mkdir(parents=True, exist_ok=True)
 
     for fs in a.files.split(","):
-        if fs == "hotpot":
-            setting, ndoc, gold = "hotpot", 10, None
-            all_insts = load_hotpot()
+        if fs in ("hotpot", "hotpot9"):
+            setting, ndoc, gold = fs, (9 if fs == "hotpot9" else 10), None
+            all_insts = load_hotpot(ndoc)
         else:
             ndoc, gold = (int(x) for x in fs.split(":"))
             setting, all_insts = f"nq{ndoc}g{gold}", load_instances(ndoc, gold)

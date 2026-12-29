@@ -1,0 +1,67 @@
+{
+ "n": 1500,
+ "base": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8994360902255639,
+  "both_cited": 0.5357142857142857,
+  "distractor_cited": 0.17763157894736842,
+  "support_precision": 0.9079605124973745,
+  "n_cited": 1.7406015037593985
+ },
+ "rewrite": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.7988721804511278,
+  "both_cited": 0.3768796992481203,
+  "distractor_cited": 0.15225563909774437,
+  "support_precision": 0.9196964923335433,
+  "n_cited": 1.5516917293233083
+ },
+ "replay:STEER10:0": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0013333333333333333,
+  "evidence_cited": 0.9031954887218046,
+  "both_cited": 0.5479323308270677,
+  "distractor_cited": 0.17387218045112782,
+  "support_precision": 0.9090002100399075,
+  "n_cited": 1.755639097744361
+ },
+ "steer:STEER10:2": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0006666666666666666,
+  "evidence_cited": 0.9097744360902256,
+  "both_cited": 0.5441729323308271,
+  "distractor_cited": 0.15601503759398497,
+  "support_precision": 0.919290665226393,
+  "n_cited": 1.7236842105263157
+ },
+ "steer:STEER10:5": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0013333333333333333,
+  "evidence_cited": 0.9125939849624061,
+  "both_cited": 0.556390977443609,
+  "distractor_cited": 0.15319548872180452,
+  "support_precision": 0.9215868515017852,
+  "n_cited": 1.7330827067669172
+ },
+ "oracle:STEER10:5": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.002,
+  "evidence_cited": 0.9765037593984962,
+  "both_cited": 0.5394736842105263,
+  "distractor_cited": 0.15037593984962405,
+  "support_precision": 0.9236530398322852,
+  "n_cited": 1.7208646616541354
+ },
+ "rand:STEER10:5": {
+  "answer_correct": 0.7093333333333334,
+  "answer_changed": 0.0033333333333333335,
+  "evidence_cited": 0.8035714285714286,
+  "both_cited": 0.37969924812030076,
+  "distractor_cited": 0.5742481203007519,
+  "support_precision": 0.7075070821529745,
+  "n_cited": 1.9924812030075187,
+  "rand_hit_per_event": 0.5852503382949933
+ }
+}

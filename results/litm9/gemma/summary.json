@@ -1,0 +1,240 @@
+{
+ "nq9g0": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.657,
+   "FABRICATION": 0.284,
+   "MISATTRIBUTION": 0.048,
+   "NO_CITATION": 0.006,
+   "REFUSAL": 0.004,
+   "FAB_OOR": 0.001
+  },
+  "MIS_target_is_evidence": 0.1875,
+  "rand:STEER10:5": {
+   "hit": 0.13420787083753785,
+   "n_events": 991
+  },
+  "rand:READ5:5": {
+   "hit": 0.005045408678102927,
+   "n_events": 991
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.0,
+   "n_events": 991
+  },
+  "base": {
+   "cit_acc_answered": 0.9319148936170213,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.9390070921985816,
+   "C_keep": 0.9954337899543378,
+   "MIS_fix": 0.16666666666666666,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.9404255319148936,
+   "C_keep": 0.9939117199391172,
+   "MIS_fix": 0.20833333333333334,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.9390070921985816,
+   "C_keep": 0.9969558599695586,
+   "MIS_fix": 0.14583333333333334,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.9390070921985816,
+   "C_keep": 0.9969558599695586,
+   "MIS_fix": 0.14583333333333334,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9957446808510638,
+   "C_keep": 1.0,
+   "MIS_fix": 0.9375,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "rewrite": {
+   "cit_acc_answered": 0.9375886524822695,
+   "C_keep": 0.9923896499238964,
+   "MIS_fix": 0.1875,
+   "n_C": 657,
+   "n_MIS": 48
+  },
+  "rewrite_gated": {
+   "cit_acc_answered": 0.9390070921985816,
+   "C_keep": 0.9969558599695586,
+   "MIS_fix": 0.14583333333333334,
+   "n_C": 657,
+   "n_MIS": 48
+  }
+ },
+ "nq9g4": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.572,
+   "FABRICATION": 0.378,
+   "MISATTRIBUTION": 0.04,
+   "REFUSAL": 0.006,
+   "NO_CITATION": 0.004
+  },
+  "MIS_target_is_evidence": 0.25,
+  "rand:STEER10:5": {
+   "hit": 0.18090452261306533,
+   "n_events": 995
+  },
+  "rand:READ5:5": {
+   "hit": 0.004020100502512563,
+   "n_events": 995
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.0,
+   "n_events": 995
+  },
+  "base": {
+   "cit_acc_answered": 0.934640522875817,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.9395424836601307,
+   "C_keep": 0.9912587412587412,
+   "MIS_fix": 0.2,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.9281045751633987,
+   "C_keep": 0.9772727272727273,
+   "MIS_fix": 0.225,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.9379084967320261,
+   "C_keep": 0.9947552447552448,
+   "MIS_fix": 0.125,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.9395424836601307,
+   "C_keep": 0.9965034965034965,
+   "MIS_fix": 0.125,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9738562091503268,
+   "C_keep": 0.9895104895104895,
+   "MIS_fix": 0.75,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "rewrite": {
+   "cit_acc_answered": 0.9313725490196079,
+   "C_keep": 0.9790209790209791,
+   "MIS_fix": 0.25,
+   "n_C": 572,
+   "n_MIS": 40
+  },
+  "rewrite_gated": {
+   "cit_acc_answered": 0.934640522875817,
+   "C_keep": 0.9877622377622378,
+   "MIS_fix": 0.175,
+   "n_C": 572,
+   "n_MIS": 40
+  }
+ },
+ "nq9g8": {
+  "n": 1000,
+  "base_dist": {
+   "CORRECT": 0.596,
+   "FABRICATION": 0.338,
+   "MISATTRIBUTION": 0.064,
+   "NO_CITATION": 0.001,
+   "REFUSAL": 0.001
+  },
+  "MIS_target_is_evidence": 0.703125,
+  "rand:STEER10:5": {
+   "hit": 0.2725450901803607,
+   "n_events": 998
+  },
+  "rand:READ5:5": {
+   "hit": 0.011022044088176353,
+   "n_events": 998
+  },
+  "rand:RANDM_0:5": {
+   "hit": 0.001002004008016032,
+   "n_events": 998
+  },
+  "base": {
+   "cit_acc_answered": 0.9030303030303031,
+   "C_keep": 1.0,
+   "MIS_fix": 0.0,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "steer:STEER10:2": {
+   "cit_acc_answered": 0.946969696969697,
+   "C_keep": 1.0,
+   "MIS_fix": 0.453125,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "steer:STEER10:5": {
+   "cit_acc_answered": 0.9590909090909091,
+   "C_keep": 1.0,
+   "MIS_fix": 0.578125,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "gate:STEER6:5": {
+   "cit_acc_answered": 0.9454545454545454,
+   "C_keep": 1.0,
+   "MIS_fix": 0.4375,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "gate:STEER10:2": {
+   "cit_acc_answered": 0.943939393939394,
+   "C_keep": 1.0,
+   "MIS_fix": 0.421875,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "oracle:STEER10:5": {
+   "cit_acc_answered": 0.9787878787878788,
+   "C_keep": 1.0,
+   "MIS_fix": 0.78125,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "rewrite": {
+   "cit_acc_answered": 0.9712121212121212,
+   "C_keep": 1.0,
+   "MIS_fix": 0.703125,
+   "n_C": 596,
+   "n_MIS": 64
+  },
+  "rewrite_gated": {
+   "cit_acc_answered": 0.9636363636363636,
+   "C_keep": 1.0,
+   "MIS_fix": 0.625,
+   "n_C": 596,
+   "n_MIS": 64
+  }
+ }
+}

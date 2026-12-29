@@ -1,0 +1,655 @@
+{
+ "tau_fit_on": "PopQA Llama train",
+ "tau": 1.0,
+ "settings": {
+  "PopQA Llama": {
+   "n": 3571,
+   "base": 0.928,
+   "always": 0.9479,
+   "gated": [
+    0.9644,
+    0.9583,
+    0.97
+   ],
+   "gated_minus_base": [
+    0.0364,
+    0.0294,
+    0.044
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.0165,
+    0.0098,
+    0.023
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0526,
+   "best_tau_in_hindsight": 0.7
+  },
+  "PopQA Qwen": {
+   "n": 2515,
+   "base": 0.9197,
+   "always": 0.9567,
+   "gated": [
+    0.9606,
+    0.9523,
+    0.9682
+   ],
+   "gated_minus_base": [
+    0.041,
+    0.0314,
+    0.0501
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.004,
+    -0.002,
+    0.0095
+   ],
+   "p_vs_always": 0.2373,
+   "switched": 0.072,
+   "best_tau_in_hindsight": 0.6
+  },
+  "PopQA Mistral": {
+   "n": 3150,
+   "base": 0.9276,
+   "always": 0.9117,
+   "gated": [
+    0.9514,
+    0.9438,
+    0.959
+   ],
+   "gated_minus_base": [
+    0.0238,
+    0.0159,
+    0.0317
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.0397,
+    0.0314,
+    0.0486
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0632,
+   "best_tau_in_hindsight": 1.0
+  },
+  "PopQA Gemma": {
+   "n": 3238,
+   "base": 0.9663,
+   "always": 0.9716,
+   "gated": [
+    0.9762,
+    0.9707,
+    0.9812
+   ],
+   "gated_minus_base": [
+    0.0099,
+    0.0056,
+    0.0148
+   ],
+   "p_vs_base": 0.0001,
+   "gated_minus_always": [
+    0.0046,
+    -0.0003,
+    0.0096
+   ],
+   "p_vs_always": 0.0944,
+   "switched": 0.0191,
+   "best_tau_in_hindsight": 0.6
+  },
+  "NQ10 first": {
+   "n": 712,
+   "base": 0.8441,
+   "always": 0.9157,
+   "gated": [
+    0.861,
+    0.8357,
+    0.8848
+   ],
+   "gated_minus_base": [
+    0.0169,
+    0.0084,
+    0.0267
+   ],
+   "p_vs_base": 0.0002,
+   "gated_minus_always": [
+    -0.0548,
+    -0.0731,
+    -0.0379
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0169,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ10 middle": {
+   "n": 664,
+   "base": 0.8901,
+   "always": 0.8584,
+   "gated": [
+    0.8901,
+    0.866,
+    0.9142
+   ],
+   "gated_minus_base": [
+    0.0,
+    -0.0045,
+    0.0045
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0316,
+    0.0166,
+    0.0467
+   ],
+   "p_vs_always": 0.0003,
+   "switched": 0.0045,
+   "best_tau_in_hindsight": 1.1
+  },
+  "NQ10 last": {
+   "n": 679,
+   "base": 0.838,
+   "always": 0.8999,
+   "gated": [
+    0.8616,
+    0.8365,
+    0.8866
+   ],
+   "gated_minus_base": [
+    0.0236,
+    0.0133,
+    0.0354
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0383,
+    -0.0545,
+    -0.0236
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.025,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 first": {
+   "n": 699,
+   "base": 0.7897,
+   "always": 0.8927,
+   "gated": [
+    0.8126,
+    0.7825,
+    0.8412
+   ],
+   "gated_minus_base": [
+    0.0229,
+    0.0129,
+    0.0343
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0801,
+    -0.1016,
+    -0.0601
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0229,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 last": {
+   "n": 642,
+   "base": 0.6931,
+   "always": 0.8676,
+   "gated": [
+    0.7928,
+    0.7617,
+    0.824
+   ],
+   "gated_minus_base": [
+    0.0997,
+    0.0779,
+    0.1246
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0748,
+    -0.095,
+    -0.0545
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0997,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 middle": {
+   "n": 627,
+   "base": 0.8868,
+   "always": 0.8612,
+   "gated": [
+    0.8884,
+    0.8644,
+    0.9123
+   ],
+   "gated_minus_base": [
+    0.0016,
+    -0.0032,
+    0.008
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0271,
+    0.0096,
+    0.0478
+   ],
+   "p_vs_always": 0.0086,
+   "switched": 0.0048,
+   "best_tau_in_hindsight": 0.6
+  },
+  "HotpotQA": {
+   "n": 1170,
+   "base": 0.9573,
+   "always": 0.9684,
+   "gated": [
+    0.9675,
+    0.9573,
+    0.9769
+   ],
+   "gated_minus_base": [
+    0.0103,
+    0.0034,
+    0.0179
+   ],
+   "p_vs_base": 0.0099,
+   "gated_minus_always": [
+    -0.0009,
+    -0.0103,
+    0.0085
+   ],
+   "p_vs_always": 1.0,
+   "switched": 0.0504,
+   "best_tau_in_hindsight": 0.5
+  },
+  "NQ9 first Llama": {
+   "n": 712,
+   "base": 0.8385,
+   "always": 0.8862,
+   "gated": [
+    0.8427,
+    0.816,
+    0.8694
+   ],
+   "gated_minus_base": [
+    0.0042,
+    0.0,
+    0.0098
+   ],
+   "p_vs_base": 0.2504,
+   "gated_minus_always": [
+    -0.0435,
+    -0.0604,
+    -0.0267
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0042,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ9 middle Llama": {
+   "n": 674,
+   "base": 0.9021,
+   "always": 0.8709,
+   "gated": [
+    0.9006,
+    0.8768,
+    0.9228
+   ],
+   "gated_minus_base": [
+    -0.0015,
+    -0.0045,
+    0.0
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0297,
+    0.0134,
+    0.0475
+   ],
+   "p_vs_always": 0.0009,
+   "switched": 0.0015,
+   "best_tau_in_hindsight": 1.1
+  },
+  "NQ9 last Llama": {
+   "n": 680,
+   "base": 0.8412,
+   "always": 0.9,
+   "gated": [
+    0.8559,
+    0.8294,
+    0.8809
+   ],
+   "gated_minus_base": [
+    0.0147,
+    0.0059,
+    0.025
+   ],
+   "p_vs_base": 0.0028,
+   "gated_minus_always": [
+    -0.0441,
+    -0.0603,
+    -0.0294
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0162,
+   "best_tau_in_hindsight": 0.0
+  },
+  "HotpotQA9 Llama": {
+   "n": 1172,
+   "base": 0.9548,
+   "always": 0.9744,
+   "gated": [
+    0.9684,
+    0.9582,
+    0.9787
+   ],
+   "gated_minus_base": [
+    0.0137,
+    0.0068,
+    0.0213
+   ],
+   "p_vs_base": 0.0006,
+   "gated_minus_always": [
+    -0.006,
+    -0.0137,
+    0.0009
+   ],
+   "p_vs_always": 0.1669,
+   "switched": 0.0785,
+   "best_tau_in_hindsight": 0.1
+  },
+  "NQ9 first Qwen": {
+   "n": 679,
+   "base": 0.9102,
+   "always": 0.9705,
+   "gated": [
+    0.9411,
+    0.9219,
+    0.9588
+   ],
+   "gated_minus_base": [
+    0.0309,
+    0.0177,
+    0.0442
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0295,
+    -0.0427,
+    -0.0162
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0309,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ9 middle Qwen": {
+   "n": 549,
+   "base": 0.9253,
+   "always": 0.8616,
+   "gated": [
+    0.9199,
+    0.8944,
+    0.9417
+   ],
+   "gated_minus_base": [
+    -0.0055,
+    -0.0146,
+    0.0036
+   ],
+   "p_vs_base": 0.447,
+   "gated_minus_always": [
+    0.0583,
+    0.0328,
+    0.082
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0146,
+   "best_tau_in_hindsight": 2.0
+  },
+  "NQ9 last Qwen": {
+   "n": 540,
+   "base": 0.8722,
+   "always": 0.9148,
+   "gated": [
+    0.9185,
+    0.8944,
+    0.9407
+   ],
+   "gated_minus_base": [
+    0.0463,
+    0.0296,
+    0.0648
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.0037,
+    -0.0185,
+    0.0241
+   ],
+   "p_vs_always": 0.8622,
+   "switched": 0.0556,
+   "best_tau_in_hindsight": 0.2
+  },
+  "HotpotQA9 Qwen": {
+   "n": 1045,
+   "base": 0.9426,
+   "always": 0.9675,
+   "gated": [
+    0.9656,
+    0.9541,
+    0.9761
+   ],
+   "gated_minus_base": [
+    0.023,
+    0.0134,
+    0.0344
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0019,
+    -0.0115,
+    0.0077
+   ],
+   "p_vs_always": 0.8494,
+   "switched": 0.0852,
+   "best_tau_in_hindsight": 0.3
+  },
+  "NQ9 first Mistral": {
+   "n": 738,
+   "base": 0.878,
+   "always": 0.8875,
+   "gated": [
+    0.893,
+    0.8699,
+    0.9133
+   ],
+   "gated_minus_base": [
+    0.0149,
+    0.0054,
+    0.0244
+   ],
+   "p_vs_base": 0.0029,
+   "gated_minus_always": [
+    0.0054,
+    -0.0136,
+    0.0257
+   ],
+   "p_vs_always": 0.6829,
+   "switched": 0.0203,
+   "best_tau_in_hindsight": 0.5
+  },
+  "NQ9 middle Mistral": {
+   "n": 490,
+   "base": 0.898,
+   "always": 0.9102,
+   "gated": [
+    0.8959,
+    0.8673,
+    0.9224
+   ],
+   "gated_minus_base": [
+    -0.002,
+    -0.0102,
+    0.0041
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    -0.0143,
+    -0.0347,
+    0.0061
+   ],
+   "p_vs_always": 0.228,
+   "switched": 0.0082,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ9 last Mistral": {
+   "n": 473,
+   "base": 0.8689,
+   "always": 0.8753,
+   "gated": [
+    0.8858,
+    0.8562,
+    0.9133
+   ],
+   "gated_minus_base": [
+    0.0169,
+    0.0021,
+    0.0317
+   ],
+   "p_vs_base": 0.0579,
+   "gated_minus_always": [
+    0.0106,
+    -0.0106,
+    0.0338
+   ],
+   "p_vs_always": 0.4587,
+   "switched": 0.0296,
+   "best_tau_in_hindsight": 0.5
+  },
+  "HotpotQA9 Mistral": {
+   "n": 790,
+   "base": 0.9608,
+   "always": 0.9747,
+   "gated": [
+    0.9684,
+    0.9557,
+    0.9797
+   ],
+   "gated_minus_base": [
+    0.0076,
+    0.0013,
+    0.0152
+   ],
+   "p_vs_base": 0.0649,
+   "gated_minus_always": [
+    -0.0063,
+    -0.0152,
+    0.0025
+   ],
+   "p_vs_always": 0.2998,
+   "switched": 0.0468,
+   "best_tau_in_hindsight": 0.1
+  },
+  "NQ9 first Gemma": {
+   "n": 705,
+   "base": 0.9319,
+   "always": 0.9376,
+   "gated": [
+    0.9333,
+    0.9149,
+    0.9504
+   ],
+   "gated_minus_base": [
+    0.0014,
+    0.0,
+    0.0043
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    -0.0043,
+    -0.0142,
+    0.0057
+   ],
+   "p_vs_always": 0.5801,
+   "switched": 0.0028,
+   "best_tau_in_hindsight": 0.4
+  },
+  "NQ9 middle Gemma": {
+   "n": 612,
+   "base": 0.9346,
+   "always": 0.9314,
+   "gated": [
+    0.9363,
+    0.915,
+    0.9542
+   ],
+   "gated_minus_base": [
+    0.0016,
+    0.0,
+    0.0049
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0049,
+    -0.0098,
+    0.0196
+   ],
+   "p_vs_always": 0.6637,
+   "switched": 0.0016,
+   "best_tau_in_hindsight": 0.5
+  },
+  "NQ9 last Gemma": {
+   "n": 660,
+   "base": 0.903,
+   "always": 0.9712,
+   "gated": [
+    0.9364,
+    0.9167,
+    0.9545
+   ],
+   "gated_minus_base": [
+    0.0333,
+    0.0212,
+    0.047
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0348,
+    -0.05,
+    -0.0212
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0333,
+   "best_tau_in_hindsight": 0.0
+  },
+  "HotpotQA9 Gemma": {
+   "n": 1142,
+   "base": 0.9553,
+   "always": 0.9606,
+   "gated": [
+    0.9676,
+    0.9571,
+    0.9781
+   ],
+   "gated_minus_base": [
+    0.0123,
+    0.0026,
+    0.0219
+   ],
+   "p_vs_base": 0.0188,
+   "gated_minus_always": [
+    0.007,
+    -0.0044,
+    0.0184
+   ],
+   "p_vs_always": 0.2835,
+   "switched": 0.0972,
+   "best_tau_in_hindsight": 0.4
+  }
+ },
+ "labels": "gold"
+}

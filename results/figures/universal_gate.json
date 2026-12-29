@@ -1,0 +1,271 @@
+{
+ "tau_fit_on": "PopQA Llama train",
+ "tau": 1.0,
+ "settings": {
+  "PopQA Llama": {
+   "n": 3571,
+   "base": 0.928,
+   "always": 0.9479,
+   "gated": [
+    0.9644,
+    0.9583,
+    0.97
+   ],
+   "gated_minus_base": [
+    0.0364,
+    0.0294,
+    0.044
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.0165,
+    0.0098,
+    0.023
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0526,
+   "best_tau_in_hindsight": 0.7
+  },
+  "PopQA Qwen": {
+   "n": 2515,
+   "base": 0.9197,
+   "always": 0.9567,
+   "gated": [
+    0.9606,
+    0.9523,
+    0.9682
+   ],
+   "gated_minus_base": [
+    0.041,
+    0.0314,
+    0.0501
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.004,
+    -0.002,
+    0.0095
+   ],
+   "p_vs_always": 0.2373,
+   "switched": 0.072,
+   "best_tau_in_hindsight": 0.6
+  },
+  "PopQA Mistral": {
+   "n": 3150,
+   "base": 0.9276,
+   "always": 0.9117,
+   "gated": [
+    0.9514,
+    0.9438,
+    0.959
+   ],
+   "gated_minus_base": [
+    0.0238,
+    0.0159,
+    0.0317
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    0.0397,
+    0.0314,
+    0.0486
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0632,
+   "best_tau_in_hindsight": 1.0
+  },
+  "PopQA Gemma": {
+   "n": 3238,
+   "base": 0.9663,
+   "always": 0.9716,
+   "gated": [
+    0.9762,
+    0.9707,
+    0.9812
+   ],
+   "gated_minus_base": [
+    0.0099,
+    0.0056,
+    0.0148
+   ],
+   "p_vs_base": 0.0001,
+   "gated_minus_always": [
+    0.0046,
+    -0.0003,
+    0.0096
+   ],
+   "p_vs_always": 0.0944,
+   "switched": 0.0191,
+   "best_tau_in_hindsight": 0.6
+  },
+  "NQ10 first": {
+   "n": 712,
+   "base": 0.8441,
+   "always": 0.9157,
+   "gated": [
+    0.861,
+    0.8357,
+    0.8848
+   ],
+   "gated_minus_base": [
+    0.0169,
+    0.0084,
+    0.0267
+   ],
+   "p_vs_base": 0.0002,
+   "gated_minus_always": [
+    -0.0548,
+    -0.0731,
+    -0.0379
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0169,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ10 middle": {
+   "n": 664,
+   "base": 0.8901,
+   "always": 0.8584,
+   "gated": [
+    0.8901,
+    0.866,
+    0.9142
+   ],
+   "gated_minus_base": [
+    0.0,
+    -0.0045,
+    0.0045
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0316,
+    0.0166,
+    0.0467
+   ],
+   "p_vs_always": 0.0003,
+   "switched": 0.0045,
+   "best_tau_in_hindsight": 1.1
+  },
+  "NQ10 last": {
+   "n": 679,
+   "base": 0.838,
+   "always": 0.8999,
+   "gated": [
+    0.8616,
+    0.8365,
+    0.8866
+   ],
+   "gated_minus_base": [
+    0.0236,
+    0.0133,
+    0.0354
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0383,
+    -0.0545,
+    -0.0236
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.025,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 first": {
+   "n": 699,
+   "base": 0.7897,
+   "always": 0.8927,
+   "gated": [
+    0.8126,
+    0.7825,
+    0.8412
+   ],
+   "gated_minus_base": [
+    0.0229,
+    0.0129,
+    0.0343
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0801,
+    -0.1016,
+    -0.0601
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0229,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 last": {
+   "n": 642,
+   "base": 0.6931,
+   "always": 0.8676,
+   "gated": [
+    0.7928,
+    0.7617,
+    0.824
+   ],
+   "gated_minus_base": [
+    0.0997,
+    0.0779,
+    0.1246
+   ],
+   "p_vs_base": 0.0,
+   "gated_minus_always": [
+    -0.0748,
+    -0.095,
+    -0.0545
+   ],
+   "p_vs_always": 0.0,
+   "switched": 0.0997,
+   "best_tau_in_hindsight": 0.0
+  },
+  "NQ20 middle": {
+   "n": 627,
+   "base": 0.8868,
+   "always": 0.8612,
+   "gated": [
+    0.8884,
+    0.8644,
+    0.9123
+   ],
+   "gated_minus_base": [
+    0.0016,
+    -0.0032,
+    0.008
+   ],
+   "p_vs_base": 1.0,
+   "gated_minus_always": [
+    0.0271,
+    0.0096,
+    0.0478
+   ],
+   "p_vs_always": 0.0086,
+   "switched": 0.0048,
+   "best_tau_in_hindsight": 0.6
+  },
+  "HotpotQA": {
+   "n": 1170,
+   "base": 0.9573,
+   "always": 0.9684,
+   "gated": [
+    0.9675,
+    0.9573,
+    0.9769
+   ],
+   "gated_minus_base": [
+    0.0103,
+    0.0034,
+    0.0179
+   ],
+   "p_vs_base": 0.0099,
+   "gated_minus_always": [
+    -0.0009,
+    -0.0103,
+    0.0085
+   ],
+   "p_vs_always": 1.0,
+   "switched": 0.0504,
+   "best_tau_in_hindsight": 0.5
+  }
+ },
+ "labels": "gold"
+}

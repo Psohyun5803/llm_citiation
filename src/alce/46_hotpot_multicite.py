@@ -30,6 +30,7 @@ Metrics per response (answered-correct rows): evidence cited, both supporting ci
 import argparse
 import importlib.util
 import json
+import os
 import random
 import re
 import sys
@@ -39,7 +40,9 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-OUT = ROOT / "results/hotpot_multicite"
+OUT = ROOT / os.environ.get("HOTPOT_OUT", "results/hotpot_multicite")
+R = ROOT / os.environ.get("V4_RES", "results/v4")
+NDOC = int(os.environ.get("HOTPOT_NDOC", "10"))   # 9 for models that write 10 as two digit tokens
 sys.path.insert(0, str(ROOT / "src/popqa_v4"))
 import common as cm  # noqa: E402
 
@@ -84,24 +87,28 @@ def run(a):
     off = mod("off", "src/popqa_v4/08_intervene_offline.py")
     READ = off.HEADS["cite"]
     sets = {k: [tuple(int(x) for x in n[1:].split("H")) for n in v]
-            for k, v in json.load(open(ROOT / "results/v4/stage2_sets.json")).items()}
+            for k, v in json.load(open(R / "stage2_sets.json")).items()}
     nec = mod("nec", "src/popqa_v4/19_mover_necessity.py")
-    hs = nec.head_sets(32, 32)
-    sets.update({"READ5": hs["READ5"], "RANDM_0": hs["RANDM_0"]})
-    conds = [(c, c.split(":")[0], sets[c.split(":")[1]], float(c.split(":")[2])) for c in a.conds.split(",")]
 
     from transformer_lens import HookedTransformer
     from transformer_lens.cache.key_value_cache import TransformerLensKeyValueCache as KVC
     p2 = mod("p2", "src/popqa_pilot/07_phase2_decision_state.py")
+    import transformer_lens.loading_from_pretrained as _lp   # e.g. Mistral-7B-Instruct-v0.3 is not listed by name
+    if p2.MODEL_ID not in _lp.OFFICIAL_MODEL_NAMES:
+        _lp.OFFICIAL_MODEL_NAMES.append(p2.MODEL_ID)
+        _lp.MODEL_ALIASES[p2.MODEL_ID] = []
     model = HookedTransformer.from_pretrained_no_processing(p2.MODEL_ID, dtype=p2.model_dtype(), device=a.device,
                                                             n_ctx=8192)
     model.eval()
+    hs = nec.head_sets(model.cfg.n_layers, model.cfg.n_heads)
+    sets.update({"READ5": hs["READ5"], "RANDM_0": hs["RANDM_0"]})
+    conds = [(c, c.split(":")[0], sets[c.split(":")[1]], float(c.split(":")[2])) for c in a.conds.split(",")]
     tok = model.tokenizer
     dev = model.cfg.device
     bracket = {i for i in range(len(tok)) if tok.decode([i]).strip() in ("[", "][")}
-    stop = {tok.eos_token_id} | {tok.convert_tokens_to_ids(t) for t in ("<|eot_id|>", "<|end_of_text|>")
+    stop = {tok.eos_token_id} | {tok.convert_tokens_to_ids(t) for t in ("<|eot_id|>", "<|end_of_text|>", "<|im_end|>", "<end_of_turn>")
                                  if t in tok.get_vocab()}
-    K = 10
+    K = NDOC
     digit_ids = [tok.encode(str(k), add_special_tokens=False)[-1] for k in range(1, K + 1)]
     assert all(tok.decode([d]).strip() == str(k) for k, d in enumerate(digit_ids, 1))
     cm.INSTR = MULTI_INSTR   # build_prompt reads the module-level instruction
@@ -180,7 +187,7 @@ def run(a):
             lg = model(inp, past_kv_cache=cache)
         return tok.decode(gen).strip(), events, gen
 
-    lit_insts = lit.load_hotpot()[: a.limit]
+    lit_insts = lit.load_hotpot(NDOC)[: a.limit]
     insts = [x for i, x in enumerate(lit_insts) if i % a.nshards == a.shard]
     OUT.mkdir(parents=True, exist_ok=True)
     out_p = OUT / f"hotpot_multi.{a.shard}.jsonl"

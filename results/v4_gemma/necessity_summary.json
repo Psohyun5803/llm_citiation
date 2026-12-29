@@ -70,6 +70,50 @@
   "digit_mass_min": 0.9277,
   "top_is_digit": 1.0
  },
+ "steer:QRH10:2:head": {
+  "cit_acc": 0.9688,
+  "C_keep": 0.9984,
+  "MIS_fix": 0.1193,
+  "changed_vs_base": 0.0065,
+  "p_cited_drop_C": -0.0003,
+  "digit_mass": 0.9998,
+  "digit_mass_min": 0.9162,
+  "top_is_digit": 1.0
+ },
+ "steer:QRH10:2:rand": {
+  "cit_acc": 0.9632,
+  "C_keep": 0.9958,
+  "MIS_fix": 0.0275,
+  "changed_vs_base": 0.0062,
+  "p_cited_drop_C": 0.0032,
+  "digit_mass": 0.9997,
+  "digit_mass_min": 0.9149,
+  "top_is_digit": 1.0,
+  "n": 3238,
+  "rand_hit_nontrivial": 0.0022
+ },
+ "steer:QRH10:5:head": {
+  "cit_acc": 0.9716,
+  "C_keep": 0.9958,
+  "MIS_fix": 0.2752,
+  "changed_vs_base": 0.0151,
+  "p_cited_drop_C": 0.0023,
+  "digit_mass": 0.9997,
+  "digit_mass_min": 0.8768,
+  "top_is_digit": 1.0
+ },
+ "steer:QRH10:5:rand": {
+  "cit_acc": 0.9435,
+  "C_keep": 0.9738,
+  "MIS_fix": 0.0734,
+  "changed_vs_base": 0.0324,
+  "p_cited_drop_C": 0.0246,
+  "digit_mass": 0.9995,
+  "digit_mass_min": 0.9161,
+  "top_is_digit": 1.0,
+  "n": 3238,
+  "rand_hit_nontrivial": 0.0081
+ },
  "steer:RANDM_0:2:head": {
   "cit_acc": 0.962,
   "C_keep": 0.9949,
@@ -157,6 +201,50 @@
   "top_is_digit": 1.0,
   "n": 3238,
   "rand_hit_nontrivial": 0.0
+ },
+ "steer:RETR10:2:head": {
+  "cit_acc": 0.9697,
+  "C_keep": 0.9994,
+  "MIS_fix": 0.1193,
+  "changed_vs_base": 0.0053,
+  "p_cited_drop_C": -0.0001,
+  "digit_mass": 0.9998,
+  "digit_mass_min": 0.9415,
+  "top_is_digit": 1.0
+ },
+ "steer:RETR10:2:rand": {
+  "cit_acc": 0.9645,
+  "C_keep": 0.9978,
+  "MIS_fix": 0.0092,
+  "changed_vs_base": 0.0031,
+  "p_cited_drop_C": 0.0017,
+  "digit_mass": 0.9997,
+  "digit_mass_min": 0.9534,
+  "top_is_digit": 1.0,
+  "n": 3238,
+  "rand_hit_nontrivial": 0.0013
+ },
+ "steer:RETR10:5:head": {
+  "cit_acc": 0.9704,
+  "C_keep": 0.9978,
+  "MIS_fix": 0.1835,
+  "changed_vs_base": 0.0093,
+  "p_cited_drop_C": 0.0015,
+  "digit_mass": 0.9997,
+  "digit_mass_min": 0.901,
+  "top_is_digit": 1.0
+ },
+ "steer:RETR10:5:rand": {
+  "cit_acc": 0.9484,
+  "C_keep": 0.9805,
+  "MIS_fix": 0.0275,
+  "changed_vs_base": 0.0216,
+  "p_cited_drop_C": 0.0186,
+  "digit_mass": 0.9997,
+  "digit_mass_min": 0.9196,
+  "top_is_digit": 1.0,
+  "n": 3238,
+  "rand_hit_nontrivial": 0.0141
  },
  "steer:STEER10:2:head": {
   "cit_acc": 0.9734,

@@ -1,0 +1,67 @@
+{
+ "n": 1500,
+ "base": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9131175468483816,
+  "both_cited": 0.47103918228279384,
+  "distractor_cited": 0.16524701873935263,
+  "support_precision": 0.9153796928327643,
+  "n_cited": 1.7223168654173764
+ },
+ "rewrite": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8577512776831345,
+  "both_cited": 0.3270868824531516,
+  "distractor_cited": 0.1524701873935264,
+  "support_precision": 0.9195155479711794,
+  "n_cited": 1.5545144804088586
+ },
+ "replay:STEER10:0": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9148211243611585,
+  "both_cited": 0.4735945485519591,
+  "distractor_cited": 0.16524701873935263,
+  "support_precision": 0.9152943686006825,
+  "n_cited": 1.727427597955707
+ },
+ "steer:STEER10:2": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9114139693356048,
+  "both_cited": 0.4233390119250426,
+  "distractor_cited": 0.15076660988074958,
+  "support_precision": 0.9212762067284251,
+  "n_cited": 1.666098807495741
+ },
+ "steer:STEER10:5": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9071550255536627,
+  "both_cited": 0.4080068143100511,
+  "distractor_cited": 0.14821124361158433,
+  "support_precision": 0.9220014627011213,
+  "n_cited": 1.649914821124361
+ },
+ "oracle:STEER10:5": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9965928449744463,
+  "both_cited": 0.44207836456558774,
+  "distractor_cited": 0.14735945485519591,
+  "support_precision": 0.9248632103580908,
+  "n_cited": 1.6831345826235093
+ },
+ "rand:STEER10:5": {
+  "answer_correct": 0.7826666666666666,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.7180579216354344,
+  "both_cited": 0.3909710391822828,
+  "distractor_cited": 0.807495741056218,
+  "support_precision": 0.5333726095671488,
+  "n_cited": 2.4480408858603067,
+  "rand_hit_per_event": 0.8534136546184738
+ }
+}

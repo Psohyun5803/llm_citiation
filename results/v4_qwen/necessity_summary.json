@@ -70,6 +70,50 @@
   "digit_mass_min": 0.0024,
   "top_is_digit": 0.9952
  },
+ "steer:QRH10:2:head": {
+  "cit_acc": 0.94,
+  "C_keep": 0.9931,
+  "MIS_fix": 0.3317,
+  "changed_vs_base": 0.0358,
+  "p_cited_drop_C": -0.0095,
+  "digit_mass": 0.9968,
+  "digit_mass_min": 0.112,
+  "top_is_digit": 0.9992
+ },
+ "steer:QRH10:2:rand": {
+  "cit_acc": 0.8938,
+  "C_keep": 0.9598,
+  "MIS_fix": 0.1386,
+  "changed_vs_base": 0.0465,
+  "p_cited_drop_C": 0.0233,
+  "digit_mass": 0.994,
+  "digit_mass_min": 0.0209,
+  "top_is_digit": 0.9952,
+  "n": 2515,
+  "rand_hit_nontrivial": 0.041
+ },
+ "steer:QRH10:5:head": {
+  "cit_acc": 0.9555,
+  "C_keep": 0.9883,
+  "MIS_fix": 0.5792,
+  "changed_vs_base": 0.0652,
+  "p_cited_drop_C": -0.0054,
+  "digit_mass": 0.9956,
+  "digit_mass_min": 0.0373,
+  "top_is_digit": 0.998
+ },
+ "steer:QRH10:5:rand": {
+  "cit_acc": 0.7897,
+  "C_keep": 0.8474,
+  "MIS_fix": 0.1287,
+  "changed_vs_base": 0.1746,
+  "p_cited_drop_C": 0.1367,
+  "digit_mass": 0.9911,
+  "digit_mass_min": 0.0298,
+  "top_is_digit": 0.9948,
+  "n": 2515,
+  "rand_hit_nontrivial": 0.1702
+ },
  "steer:RANDM_0:2:head": {
   "cit_acc": 0.9109,
   "C_keep": 0.9814,
@@ -157,6 +201,50 @@
   "top_is_digit": 0.9956,
   "n": 2515,
   "rand_hit_nontrivial": 0.0004
+ },
+ "steer:RETR10:2:head": {
+  "cit_acc": 0.9364,
+  "C_keep": 0.9935,
+  "MIS_fix": 0.2822,
+  "changed_vs_base": 0.0274,
+  "p_cited_drop_C": -0.0094,
+  "digit_mass": 0.9968,
+  "digit_mass_min": 0.0691,
+  "top_is_digit": 0.9976
+ },
+ "steer:RETR10:2:rand": {
+  "cit_acc": 0.8994,
+  "C_keep": 0.9667,
+  "MIS_fix": 0.1287,
+  "changed_vs_base": 0.0358,
+  "p_cited_drop_C": 0.0186,
+  "digit_mass": 0.9947,
+  "digit_mass_min": 0.0072,
+  "top_is_digit": 0.9972,
+  "n": 2515,
+  "rand_hit_nontrivial": 0.0312
+ },
+ "steer:RETR10:5:head": {
+  "cit_acc": 0.9483,
+  "C_keep": 0.9914,
+  "MIS_fix": 0.4554,
+  "changed_vs_base": 0.0477,
+  "p_cited_drop_C": -0.0081,
+  "digit_mass": 0.9944,
+  "digit_mass_min": 0.0634,
+  "top_is_digit": 0.9972
+ },
+ "steer:RETR10:5:rand": {
+  "cit_acc": 0.7988,
+  "C_keep": 0.8591,
+  "MIS_fix": 0.1089,
+  "changed_vs_base": 0.1539,
+  "p_cited_drop_C": 0.1234,
+  "digit_mass": 0.9904,
+  "digit_mass_min": 0.0112,
+  "top_is_digit": 0.9948,
+  "n": 2515,
+  "rand_hit_nontrivial": 0.1518
  },
  "steer:STEER10:2:head": {
   "cit_acc": 0.9575,

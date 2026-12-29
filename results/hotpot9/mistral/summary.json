@@ -1,0 +1,67 @@
+{
+ "n": 1500,
+ "base": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8521303258145363,
+  "both_cited": 0.2807017543859649,
+  "distractor_cited": 0.11779448621553884,
+  "support_precision": 0.9303782399035564,
+  "n_cited": 1.463659147869674
+ },
+ "rewrite": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8045112781954887,
+  "both_cited": 0.22305764411027568,
+  "distractor_cited": 0.10401002506265664,
+  "support_precision": 0.9350723327305607,
+  "n_cited": 1.382205513784461
+ },
+ "replay:STEER10:0": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8521303258145363,
+  "both_cited": 0.2844611528822055,
+  "distractor_cited": 0.11528822055137844,
+  "support_precision": 0.9311055856941933,
+  "n_cited": 1.4761904761904763
+ },
+ "steer:STEER10:2": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8446115288220551,
+  "both_cited": 0.2694235588972431,
+  "distractor_cited": 0.10651629072681704,
+  "support_precision": 0.9373186658629697,
+  "n_cited": 1.4335839598997493
+ },
+ "steer:STEER10:5": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.8270676691729323,
+  "both_cited": 0.24812030075187969,
+  "distractor_cited": 0.11152882205513784,
+  "support_precision": 0.935191882660237,
+  "n_cited": 1.4047619047619047
+ },
+ "oracle:STEER10:5": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.9724310776942355,
+  "both_cited": 0.2781954887218045,
+  "distractor_cited": 0.11528822055137844,
+  "support_precision": 0.9376331123166567,
+  "n_cited": 1.4486215538847118
+ },
+ "rand:STEER10:5": {
+  "answer_correct": 0.532,
+  "answer_changed": 0.0,
+  "evidence_cited": 0.6390977443609023,
+  "both_cited": 0.24436090225563908,
+  "distractor_cited": 0.525062656641604,
+  "support_precision": 0.650665561583283,
+  "n_cited": 1.7105263157894737,
+  "rand_hit_per_event": 0.5539811066126855
+ }
+}

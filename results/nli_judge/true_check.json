@@ -1,0 +1,30 @@
+{
+ "all": {
+  "n": 829,
+  "agreement": 0.778,
+  "kappa": 0.5637,
+  "true_yes_given_llm_yes": 0.6622,
+  "true_yes_given_llm_no": 0.0844
+ },
+ "HotpotQA": {
+  "n": 229,
+  "agreement": 0.5633,
+  "kappa": 0.2461,
+  "true_yes_given_llm_yes": 0.3533,
+  "true_yes_given_llm_no": 0.038
+ },
+ "NQ": {
+  "n": 300,
+  "agreement": 0.8033,
+  "kappa": 0.6067,
+  "true_yes_given_llm_yes": 0.7867,
+  "true_yes_given_llm_no": 0.18
+ },
+ "PopQA": {
+  "n": 300,
+  "agreement": 0.9167,
+  "kappa": 0.8333,
+  "true_yes_given_llm_yes": 0.8467,
+  "true_yes_given_llm_no": 0.0133
+ }
+}
