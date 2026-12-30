@@ -77,6 +77,10 @@ def run(a):
     cite3, pre3 = cm.reader_heads()
     steer = [parse(n) for n in json.load(open(R / "stage2_sets.json"))["STEER10"]]
     groups = {"CITE3": cite3, "PRE3": pre3, "STEER10": steer}
+    if a.ctl:   # controls: same-layer random heads (19_mover_necessity RANDM_0) and the mean over every head
+        nec = mod("nec", "src/popqa_v4/19_mover_necessity.py")
+        L, H = model.cfg.n_layers, model.cfg.n_heads
+        groups = {"RANDM_0": nec.head_sets(L, H)["RANDM_0"], "ALLH": [(l, h) for l in range(L) for h in range(H)]}
     layers = sorted({l for g in groups.values() for l, _ in g})
     base_instr = cm.INSTR
     out_dir = OUT / a.tag
@@ -87,7 +91,7 @@ def run(a):
         if a.limit and n >= a.limit:
             break
         if sname not in files:
-            p = out_dir / f"{sname}.jsonl"
+            p = out_dir / (f"{sname}_ctl.jsonl" if a.ctl else f"{sname}.jsonl")
             done[sname] = cm.done_keys(p)
             files[sname] = open(p, "a")
         if inst["instance_key"] in done[sname]:
@@ -102,17 +106,18 @@ def run(a):
         seq = torch.tensor([ids + rid], device="cuda")
         cap = {}
 
+        K = len(inst["sources"])
+
         def mk(l):
-            def fn(pat, hook):
-                cap[l] = pat[0, :, P - 1: P - 1 + len(rid)].float()   # row i = the query position that predicts token i
+            def fn(pat, hook):   # row i = the query position that predicts token i; keep per-source sums [H, T, K]
+                q = pat[0, :, P - 1: P - 1 + len(rid)]
+                cap[l] = torch.stack([q[:, :, spans[k][0]:spans[k][1]].sum(-1) for k in range(1, K + 1)], -1).float()
                 return pat
             return fn
         model.run_with_hooks(seq, fwd_hooks=[(f"blocks.{l}.attn.hook_pattern", mk(l)) for l in layers])
-        K = len(inst["sources"])
         rec = {"instance_key": inst["instance_key"], "tokens": [tok.decode([t]) for t in rid]}
         for gname, heads in groups.items():
-            M = torch.stack([torch.stack([cap[l][h, :, spans[k][0]:spans[k][1]].sum(-1) for k in range(1, K + 1)], -1)
-                             for l, h in heads]).mean(0)              # [T, K]
+            M = torch.stack([cap[l][h] for l, h in heads]).mean(0)   # [T, K], as before: raw sums averaged, then normalised
             M = M / M.sum(-1, keepdim=True).clamp_min(1e-8)
             rec[gname] = [[round(float(v), 3) for v in row] for row in M]
         files[sname].write(json.dumps(rec) + "\n")
@@ -131,4 +136,5 @@ if __name__ == "__main__":
     ap.add_argument("--tag", required=True)
     ap.add_argument("--sets", default="hotpot9,nq9")
     ap.add_argument("--limit", type=int, default=0, help="smoke test: stop after N new rows")
+    ap.add_argument("--ctl", action="store_true", help="control head groups (RANDM_0, ALLH) -> <set>_ctl.jsonl")
     run(ap.parse_args())
